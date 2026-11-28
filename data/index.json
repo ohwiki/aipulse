@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-11-28T02:49:11Z",
-  "generatedAt": "2026-11-28T02:49:11Z",
-  "count": 200,
-  "total": 200,
+  "generated_at": "2026-11-28T17:04:10Z",
+  "generatedAt": "2026-11-28T17:04:10Z",
+  "count": 201,
+  "total": 201,
   "entries": [
+    {
+      "date": "2026-11-29",
+      "generated_at": "2026-11-28T17:04:10Z",
+      "generatedAt": "2026-11-28T17:04:10Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "47f99015",
+          "title": "产品更新：overads.io",
+          "title_en": "overads.io",
+          "url": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Marketing and GTM that run while you sleep ove",
+          "summary_zh": "Marketing and GTM that run while you sleep ove",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "68ab4d9d",
+          "title": "产品更新：RetainIQ",
+          "title_en": "RetainIQ",
+          "url": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Know which customers need attention, why & wha",
+          "summary_zh": "Know which customers need attention, why & wha",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 183,
+          "featured": true,
+          "topics": [
+            {
+              "id": "55",
+              "name": "Customer Success",
+              "slug": "customer-success"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "db5cad56",
+          "title": "产品更新：GrayPass",
+          "title_en": "GrayPass",
+          "url": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Verify who’s in control before agents make sen",
+          "summary_zh": "Verify who’s in control before agents make sen",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 147,
+          "featured": true,
+          "topics": [
+            {
+              "id": "248",
+              "name": "Privacy",
+              "slug": "privacy"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "865",
+              "name": "Security",
+              "slug": "security"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "generated_at": "2026-11-28T02:49:11Z",

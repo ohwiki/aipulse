@@ -1,0 +1,459 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-28T17:04:10Z",
+  "generatedAt": "2026-11-28T17:04:10Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "47f99015",
+          "title": "产品更新：overads.io",
+          "title_en": "overads.io",
+          "url": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Marketing and GTM that run while you sleep ove",
+          "summary_zh": "Marketing and GTM that run while you sleep ove",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "68ab4d9d",
+          "title": "产品更新：RetainIQ",
+          "title_en": "RetainIQ",
+          "url": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Know which customers need attention, why & wha",
+          "summary_zh": "Know which customers need attention, why & wha",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 183,
+          "featured": true,
+          "topics": [
+            {
+              "id": "55",
+              "name": "Customer Success",
+              "slug": "customer-success"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "db5cad56",
+          "title": "产品更新：GrayPass",
+          "title_en": "GrayPass",
+          "url": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Verify who’s in control before agents make sen",
+          "summary_zh": "Verify who’s in control before agents make sen",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 147,
+          "featured": true,
+          "topics": [
+            {
+              "id": "248",
+              "name": "Privacy",
+              "slug": "privacy"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "865",
+              "name": "Security",
+              "slug": "security"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "2c212d0d",
+          "title": "产品更新：Superrelay",
+          "title_en": "Superrelay",
+          "url": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "One inbox for every app you ship, never priced",
+          "summary_zh": "One inbox for every app you ship, never priced",
+          "publishedAt": "2026-11-28T08:01:00Z",
+          "published_at": "2026-11-28T08:01:00Z",
+          "votes_count": 134,
+          "featured": true,
+          "topics": [
+            {
+              "id": "55",
+              "name": "Customer Success",
+              "slug": "customer-success"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "6935c719",
+          "title": "350万人读过的深度学习教材，被作者",
+          "title_en": "350万人读过的深度学习教材，被作者亲手下架",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "350万人读过的深度学习教材，被作者亲手下架",
+          "summary_zh": "350万人读过的深度学习教材，被作者亲手下架",
+          "publishedAt": "2026-11-28T17:03:22Z",
+          "published_at": "2026-11-28T17:03:22Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "83b6faf4",
+          "title": "AI资讯更新：Michael Niels",
+          "title_en": "Michael Nielsen",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Michael Nielsen",
+          "summary_zh": "Michael Nielsen",
+          "publishedAt": "2026-11-28T17:03:22Z",
+          "published_at": "2026-11-28T17:03:22Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "04a51092",
+          "title": "Karpo开源快思考浏览器Agent",
+          "title_en": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+          "summary_zh": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+          "publishedAt": "2026-11-28T17:03:22Z",
+          "published_at": "2026-11-28T17:03:22Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "47f99015",
+      "title": "产品更新：overads.io",
+      "title_en": "overads.io",
+      "url": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/overads-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Marketing and GTM that run while you sleep ove",
+      "summary_zh": "Marketing and GTM that run while you sleep ove",
+      "publishedAt": "2026-11-28T08:01:00Z",
+      "published_at": "2026-11-28T08:01:00Z",
+      "votes_count": 212,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "68ab4d9d",
+      "title": "产品更新：RetainIQ",
+      "title_en": "RetainIQ",
+      "url": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/retainiq-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Know which customers need attention, why & wha",
+      "summary_zh": "Know which customers need attention, why & wha",
+      "publishedAt": "2026-11-28T08:01:00Z",
+      "published_at": "2026-11-28T08:01:00Z",
+      "votes_count": 183,
+      "featured": true,
+      "topics": [
+        {
+          "id": "55",
+          "name": "Customer Success",
+          "slug": "customer-success"
+        },
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "db5cad56",
+      "title": "产品更新：GrayPass",
+      "title_en": "GrayPass",
+      "url": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/graypass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Verify who’s in control before agents make sen",
+      "summary_zh": "Verify who’s in control before agents make sen",
+      "publishedAt": "2026-11-28T08:01:00Z",
+      "published_at": "2026-11-28T08:01:00Z",
+      "votes_count": 147,
+      "featured": true,
+      "topics": [
+        {
+          "id": "248",
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "865",
+          "name": "Security",
+          "slug": "security"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "2c212d0d",
+      "title": "产品更新：Superrelay",
+      "title_en": "Superrelay",
+      "url": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/superrelay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "One inbox for every app you ship, never priced",
+      "summary_zh": "One inbox for every app you ship, never priced",
+      "publishedAt": "2026-11-28T08:01:00Z",
+      "published_at": "2026-11-28T08:01:00Z",
+      "votes_count": 134,
+      "featured": true,
+      "topics": [
+        {
+          "id": "55",
+          "name": "Customer Success",
+          "slug": "customer-success"
+        },
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "6935c719",
+      "title": "350万人读过的深度学习教材，被作者",
+      "title_en": "350万人读过的深度学习教材，被作者亲手下架",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "350万人读过的深度学习教材，被作者亲手下架",
+      "summary_zh": "350万人读过的深度学习教材，被作者亲手下架",
+      "publishedAt": "2026-11-28T17:03:22Z",
+      "published_at": "2026-11-28T17:03:22Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "83b6faf4",
+      "title": "AI资讯更新：Michael Niels",
+      "title_en": "Michael Nielsen",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Michael Nielsen",
+      "summary_zh": "Michael Nielsen",
+      "publishedAt": "2026-11-28T17:03:22Z",
+      "published_at": "2026-11-28T17:03:22Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "04a51092",
+      "title": "Karpo开源快思考浏览器Agent",
+      "title_en": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+      "summary_zh": "Karpo开源快思考浏览器Agent：旗舰性能，两倍速度，只用8%成本",
+      "publishedAt": "2026-11-28T17:03:22Z",
+      "published_at": "2026-11-28T17:03:22Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
