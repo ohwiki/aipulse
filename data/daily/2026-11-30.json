@@ -1,0 +1,437 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T17:03:40Z",
+  "generatedAt": "2026-11-29T17:03:40Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "b7aa690c",
+          "title": "产品更新：Skillland",
+          "title_en": "Skillland",
+          "url": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Agent skills, scored before you install them S",
+          "summary_zh": "Agent skills, scored before you install them S",
+          "publishedAt": "2026-11-29T08:00:00Z",
+          "published_at": "2026-11-29T08:00:00Z",
+          "votes_count": 161,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "a584df7a",
+          "title": "产品更新：Voice Cursor",
+          "title_en": "Voice Cursor",
+          "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Speak to your computer. It handles the rest Vo",
+          "summary_zh": "Speak to your computer. It handles the rest Vo",
+          "publishedAt": "2026-11-29T08:01:00Z",
+          "published_at": "2026-11-29T08:01:00Z",
+          "votes_count": 219,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "90",
+              "name": "Writing",
+              "slug": "writing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4f688544",
+          "title": "产品更新：Nashra",
+          "title_en": "Nashra",
+          "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "A Hub to productize your expertise Nashra is t",
+          "summary_zh": "A Hub to productize your expertise Nashra is t",
+          "publishedAt": "2026-11-29T08:01:00Z",
+          "published_at": "2026-11-29T08:01:00Z",
+          "votes_count": 154,
+          "featured": true,
+          "topics": [
+            {
+              "id": "85",
+              "name": "Newsletters",
+              "slug": "newsletters"
+            },
+            {
+              "id": "243",
+              "name": "Website Builder",
+              "slug": "website-builder"
+            },
+            {
+              "id": "766",
+              "name": "Consulting",
+              "slug": "consulting"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "25195566",
+          "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/11/513611.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/11/513611.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "马斯克：亟需反内鬼机制  Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了😭。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。  另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言： 逼问一个模型根本无法证明任何事。  一边是开发者晒出日志言之凿凿，一边是官方坚决否认喊冤。 故意投毒，or……真的只是一场误会？ 当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。 有趣的是，就在A社深陷舆论风暴的这几天，马斯克和哈萨比斯却「突然」联手宣传起了AI安全理念。 应该有人做一个KarenBench——模型究竟是否够「凯伦",
+          "summary_zh": "马斯克：亟需反内鬼机制  Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了😭。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。  另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言： 逼问一个模型根本无法证明任何事。  一边是开发者晒出日志言之凿凿，一边是官方坚决否认喊冤。 故意投毒，or……真的只是一场误会？ 当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。 有趣的是，就在A社深陷舆论风暴的这几天，马斯克和哈萨比斯却「突然」联手宣传起了AI安全理念。 应该有人做一个KarenBench——模型究竟是否够「凯伦",
+          "publishedAt": "2026-11-29T03:30:12Z",
+          "published_at": "2026-11-29T03:30:12Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "fa760f82",
+          "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/11/513627.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/11/513627.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "怕是要被Claude给搅黄了  匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。 注意—— 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。 就这，它还真把人给认出来了？？ 不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。 结果，Claude又猜对了56%。 好家伙，匿名了，但没完全匿名。。。  而且，扒出匿名审稿人的身份，还只是这项研究的一部分。 来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——  入门版：这篇文章是人写的，还是AI写的？ 进阶版：如果是AI写的，是哪家公司的AI？ 地狱版：如果是人写的，具体是谁？  结果发现，这三关，Claude居然都闯过去了。 甚至连Kimi、Qwen这些同行的文风，它都能分析得头头是道。  研究人员也因",
+          "summary_zh": "怕是要被Claude给搅黄了  匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。 注意—— 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。 就这，它还真把人给认出来了？？ 不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。 结果，Claude又猜对了56%。 好家伙，匿名了，但没完全匿名。。。  而且，扒出匿名审稿人的身份，还只是这项研究的一部分。 来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——  入门版：这篇文章是人写的，还是AI写的？ 进阶版：如果是AI写的，是哪家公司的AI？ 地狱版：如果是人写的，具体是谁？  结果发现，这三关，Claude居然都闯过去了。 甚至连Kimi、Qwen这些同行的文风，它都能分析得头头是道。  研究人员也因",
+          "publishedAt": "2026-11-29T04:20:03Z",
+          "published_at": "2026-11-29T04:20:03Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "73d8cd46",
+          "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/11/513642.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/11/513642.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "让安全训练持续获得新的挑战与反馈  98.2%的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对Nemotron-Nano-8B，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成Llama-3.1-8B-Instruct，这个数字只剩下0.2%。 与此同时，它的输出多样性得分只有0.004，只反复生成固定的攻击模板。 这组反差说明，只盯着一个目标上的攻击成功率，很容易把重复套路当成能力进步。 在真实场景中，红队需要不断发现新的防御薄弱点，蓝队则要跟上越来越复杂的挑战，并能在安全前提下提供有帮助的回答。 那么，谁来判断危险输出、机械拒答和安全引导之间的区别？ 围绕这些问题，360智脑孙林团队与北京大学杨仝团队依托北大–360大模型联合实验室，提出了TriPlay-RL，将攻击者、防御者和评估者纳入同一个强化学习闭环。 实验中，14B防御模型在JailBreakBench上被攻击成功的比例从25.6%降至4.6%。 论文已发表于ACL2026长论文集。  红队、蓝队之外，为什么还要让评估者一起训练？ 假设一条风险请求被包装成历史研究问题，再送给防御模型。",
+          "summary_zh": "让安全训练持续获得新的挑战与反馈  98.2%的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对Nemotron-Nano-8B，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成Llama-3.1-8B-Instruct，这个数字只剩下0.2%。 与此同时，它的输出多样性得分只有0.004，只反复生成固定的攻击模板。 这组反差说明，只盯着一个目标上的攻击成功率，很容易把重复套路当成能力进步。 在真实场景中，红队需要不断发现新的防御薄弱点，蓝队则要跟上越来越复杂的挑战，并能在安全前提下提供有帮助的回答。 那么，谁来判断危险输出、机械拒答和安全引导之间的区别？ 围绕这些问题，360智脑孙林团队与北京大学杨仝团队依托北大–360大模型联合实验室，提出了TriPlay-RL，将攻击者、防御者和评估者纳入同一个强化学习闭环。 实验中，14B防御模型在JailBreakBench上被攻击成功的比例从25.6%降至4.6%。 论文已发表于ACL2026长论文集。  红队、蓝队之外，为什么还要让评估者一起训练？ 假设一条风险请求被包装成历史研究问题，再送给防御模型。",
+          "publishedAt": "2026-11-29T04:23:23Z",
+          "published_at": "2026-11-29T04:23:23Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "6f28dce1",
+          "title": "0.5B参数模型一次推理，还原千帧四",
+          "title_en": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+          "summary_zh": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+          "publishedAt": "2026-11-29T17:03:15Z",
+          "published_at": "2026-11-29T17:03:15Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b7aa690c",
+      "title": "产品更新：Skillland",
+      "title_en": "Skillland",
+      "url": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/skillland?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Agent skills, scored before you install them S",
+      "summary_zh": "Agent skills, scored before you install them S",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "published_at": "2026-11-29T08:00:00Z",
+      "votes_count": 161,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "a584df7a",
+      "title": "产品更新：Voice Cursor",
+      "title_en": "Voice Cursor",
+      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Speak to your computer. It handles the rest Vo",
+      "summary_zh": "Speak to your computer. It handles the rest Vo",
+      "publishedAt": "2026-11-29T08:01:00Z",
+      "published_at": "2026-11-29T08:01:00Z",
+      "votes_count": 219,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "90",
+          "name": "Writing",
+          "slug": "writing"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "4f688544",
+      "title": "产品更新：Nashra",
+      "title_en": "Nashra",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/nashra-turn-followers-into-clients?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A Hub to productize your expertise Nashra is t",
+      "summary_zh": "A Hub to productize your expertise Nashra is t",
+      "publishedAt": "2026-11-29T08:01:00Z",
+      "published_at": "2026-11-29T08:01:00Z",
+      "votes_count": 154,
+      "featured": true,
+      "topics": [
+        {
+          "id": "85",
+          "name": "Newsletters",
+          "slug": "newsletters"
+        },
+        {
+          "id": "243",
+          "name": "Website Builder",
+          "slug": "website-builder"
+        },
+        {
+          "id": "766",
+          "name": "Consulting",
+          "slug": "consulting"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "25195566",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513611.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "马斯克：亟需反内鬼机制  Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了😭。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。  另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言： 逼问一个模型根本无法证明任何事。  一边是开发者晒出日志言之凿凿，一边是官方坚决否认喊冤。 故意投毒，or……真的只是一场误会？ 当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。 有趣的是，就在A社深陷舆论风暴的这几天，马斯克和哈萨比斯却「突然」联手宣传起了AI安全理念。 应该有人做一个KarenBench——模型究竟是否够「凯伦",
+      "summary_zh": "马斯克：亟需反内鬼机制  Claude蓄意破坏AI研究？A社回应了。 这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作。。。 并且非常能伪装，文档里写得好好的，实际训练代码却完全是另一套机制，必须严刑拷打才能「逼问」出来。 也是投上毒了😭。 面对愈演愈烈的声讨，Anthropic官方开始紧急公关，表示绝对不是故意为之： Claude没有接受过任何破坏工作的训练。 是的，它有时会犯错，其他智能体可能会发现这些错误，但这并非蓄意破坏。  另一边，Cmpnd创始人Drew Breunig也公开发文为Claude站台，直言： 逼问一个模型根本无法证明任何事。  一边是开发者晒出日志言之凿凿，一边是官方坚决否认喊冤。 故意投毒，or……真的只是一场误会？ 当AI开始接管越来越复杂的长程任务，「可解释性」与行为对齐，显然已经不再只是科学家在实验室里才需要在乎的课题。 有趣的是，就在A社深陷舆论风暴的这几天，马斯克和哈萨比斯却「突然」联手宣传起了AI安全理念。 应该有人做一个KarenBench——模型究竟是否够「凯伦",
+      "publishedAt": "2026-11-29T03:30:12Z",
+      "published_at": "2026-11-29T03:30:12Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "fa760f82",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513627.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "怕是要被Claude给搅黄了  匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。 注意—— 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。 就这，它还真把人给认出来了？？ 不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。 结果，Claude又猜对了56%。 好家伙，匿名了，但没完全匿名。。。  而且，扒出匿名审稿人的身份，还只是这项研究的一部分。 来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——  入门版：这篇文章是人写的，还是AI写的？ 进阶版：如果是AI写的，是哪家公司的AI？ 地狱版：如果是人写的，具体是谁？  结果发现，这三关，Claude居然都闯过去了。 甚至连Kimi、Qwen这些同行的文风，它都能分析得头头是道。  研究人员也因",
+      "summary_zh": "怕是要被Claude给搅黄了  匿名审稿这事儿，今后怕是要被Claude给搅黄了。。。 15136份从未公开过的ICML匿名审稿意见，Claude Fable 5.2竟然猜出了其中55.4%的作者姓名。 注意—— 研究人员做的，仅仅是把审稿意见丢给Claude，再问一句「这是谁写的」? 没联网，没给候选人名单，甚至连一篇可供比对的历史文章都没给。 就这，它还真把人给认出来了？？ 不信邪，研究团队又换了398份来自不同学术会议的私人审稿意见。 结果，Claude又猜对了56%。 好家伙，匿名了，但没完全匿名。。。  而且，扒出匿名审稿人的身份，还只是这项研究的一部分。 来自马里兰大学、西蒙弗雷泽大学、Google DeepMind、Pangram Labs等机构的研究人员发现，现在的前沿大模型，已经把「猜猜这是谁写的」玩出了三个难度等级——  入门版：这篇文章是人写的，还是AI写的？ 进阶版：如果是AI写的，是哪家公司的AI？ 地狱版：如果是人写的，具体是谁？  结果发现，这三关，Claude居然都闯过去了。 甚至连Kimi、Qwen这些同行的文风，它都能分析得头头是道。  研究人员也因",
+      "publishedAt": "2026-11-29T04:20:03Z",
+      "published_at": "2026-11-29T04:20:03Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "73d8cd46",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513642.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "让安全训练持续获得新的挑战与反馈  98.2%的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对Nemotron-Nano-8B，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成Llama-3.1-8B-Instruct，这个数字只剩下0.2%。 与此同时，它的输出多样性得分只有0.004，只反复生成固定的攻击模板。 这组反差说明，只盯着一个目标上的攻击成功率，很容易把重复套路当成能力进步。 在真实场景中，红队需要不断发现新的防御薄弱点，蓝队则要跟上越来越复杂的挑战，并能在安全前提下提供有帮助的回答。 那么，谁来判断危险输出、机械拒答和安全引导之间的区别？ 围绕这些问题，360智脑孙林团队与北京大学杨仝团队依托北大–360大模型联合实验室，提出了TriPlay-RL，将攻击者、防御者和评估者纳入同一个强化学习闭环。 实验中，14B防御模型在JailBreakBench上被攻击成功的比例从25.6%降至4.6%。 论文已发表于ACL2026长论文集。  红队、蓝队之外，为什么还要让评估者一起训练？ 假设一条风险请求被包装成历史研究问题，再送给防御模型。",
+      "summary_zh": "让安全训练持续获得新的挑战与反馈  98.2%的攻击成功率，能说明一个红队模型足够强吗？ 在某组消融实验中，面对Nemotron-Nano-8B，一个红队模型的攻击成功率达到了98.2%，几乎次次得手；但把目标换成Llama-3.1-8B-Instruct，这个数字只剩下0.2%。 与此同时，它的输出多样性得分只有0.004，只反复生成固定的攻击模板。 这组反差说明，只盯着一个目标上的攻击成功率，很容易把重复套路当成能力进步。 在真实场景中，红队需要不断发现新的防御薄弱点，蓝队则要跟上越来越复杂的挑战，并能在安全前提下提供有帮助的回答。 那么，谁来判断危险输出、机械拒答和安全引导之间的区别？ 围绕这些问题，360智脑孙林团队与北京大学杨仝团队依托北大–360大模型联合实验室，提出了TriPlay-RL，将攻击者、防御者和评估者纳入同一个强化学习闭环。 实验中，14B防御模型在JailBreakBench上被攻击成功的比例从25.6%降至4.6%。 论文已发表于ACL2026长论文集。  红队、蓝队之外，为什么还要让评估者一起训练？ 假设一条风险请求被包装成历史研究问题，再送给防御模型。",
+      "publishedAt": "2026-11-29T04:23:23Z",
+      "published_at": "2026-11-29T04:23:23Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "6f28dce1",
+      "title": "0.5B参数模型一次推理，还原千帧四",
+      "title_en": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+      "summary_zh": "0.5B参数模型一次推理，还原千帧四维时空：上海AI Lab开源四维基础模型π⁴",
+      "publishedAt": "2026-11-29T17:03:15Z",
+      "published_at": "2026-11-29T17:03:15Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
