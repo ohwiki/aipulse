@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-11-30T02:03:35Z",
-  "generatedAt": "2026-11-30T02:03:35Z",
-  "count": 202,
-  "total": 202,
+  "generated_at": "2026-11-30T21:34:35Z",
+  "generatedAt": "2026-11-30T21:34:35Z",
+  "count": 203,
+  "total": 203,
   "entries": [
+    {
+      "date": "2026-12-01",
+      "generated_at": "2026-11-30T21:34:35Z",
+      "generatedAt": "2026-11-30T21:34:35Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "e82215f0",
+          "title": "AI资讯更新：Episode",
+          "title_en": "Episode",
+          "url": "https://www.producthunt.com/products/episode-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/episode-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Import Claude or Figma pages and A/B test them",
+          "summary_zh": "Import Claude or Figma pages and A/B test them",
+          "publishedAt": "2026-11-30T08:01:00Z",
+          "published_at": "2026-11-30T08:01:00Z",
+          "votes_count": 233,
+          "featured": true,
+          "topics": [
+            {
+              "id": "130",
+              "name": "A/B Testing",
+              "slug": "a-b-testing"
+            },
+            {
+              "id": "243",
+              "name": "Website Builder",
+              "slug": "website-builder"
+            },
+            {
+              "id": "839",
+              "name": "Marketing automation",
+              "slug": "marketing-automation"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "f51116de",
+          "title": "产品更新：fastn",
+          "title_en": "fastn",
+          "url": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/fastn-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "AI agents build integrations your customers ca",
+          "summary_zh": "AI agents build integrations your customers ca",
+          "publishedAt": "2026-11-30T08:01:00Z",
+          "published_at": "2026-11-30T08:01:00Z",
+          "votes_count": 171,
+          "featured": true,
+          "topics": [
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "bfc6a0b3",
+          "title": "产品更新：AEOsome",
+          "title_en": "AEOsome",
+          "url": "https://www.producthunt.com/products/aeosome?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/aeosome?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Helps stores get their products recommended by",
+          "summary_zh": "Helps stores get their products recommended by",
+          "publishedAt": "2026-11-30T08:01:00Z",
+          "published_at": "2026-11-30T08:01:00Z",
+          "votes_count": 156,
+          "featured": true,
+          "topics": [
+            {
+              "id": "231",
+              "name": "SEO",
+              "slug": "seo"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "278",
+              "name": "E-Commerce",
+              "slug": "e-commerce"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "generated_at": "2026-11-30T02:03:35Z",
