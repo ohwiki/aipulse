@@ -1,9 +1,127 @@
 {
-  "generated_at": "2026-12-02T06:00:13Z",
-  "generatedAt": "2026-12-02T06:00:13Z",
-  "count": 204,
-  "total": 204,
+  "generated_at": "2026-12-02T16:16:18Z",
+  "generatedAt": "2026-12-02T16:16:18Z",
+  "count": 205,
+  "total": 205,
   "entries": [
+    {
+      "date": "2026-12-03",
+      "generated_at": "2026-12-02T16:16:18Z",
+      "generatedAt": "2026-12-02T16:16:18Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "401712d0",
+          "title": "AI资讯更新：Wellows 2.0",
+          "title_en": "Wellows 2.0",
+          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Get cited in ChatGPT and Google AI, and stay c",
+          "summary_zh": "Get cited in ChatGPT and Google AI, and stay c",
+          "publishedAt": "2026-12-02T08:01:00Z",
+          "published_at": "2026-12-02T08:01:00Z",
+          "votes_count": 291,
+          "featured": true,
+          "topics": [
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "231",
+              "name": "SEO",
+              "slug": "seo"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "d09bef2b",
+          "title": "产品更新：readywhen",
+          "title_en": "readywhen",
+          "url": "https://www.producthunt.com/products/readywhen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/readywhen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Your personal assistant on your phone readywhe",
+          "summary_zh": "Your personal assistant on your phone readywhe",
+          "publishedAt": "2026-12-02T08:01:00Z",
+          "published_at": "2026-12-02T08:01:00Z",
+          "votes_count": 201,
+          "featured": true,
+          "topics": [
+            {
+              "id": "8",
+              "name": "iOS",
+              "slug": "ios"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "362",
+              "name": "Apple",
+              "slug": "apple"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "185948aa",
+          "title": "产品更新：Thrivea",
+          "title_en": "Thrivea",
+          "url": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Free hiring for startups, HR for every day aft",
+          "summary_zh": "Free hiring for startups, HR for every day aft",
+          "publishedAt": "2026-12-02T08:01:00Z",
+          "published_at": "2026-12-02T08:01:00Z",
+          "votes_count": 183,
+          "featured": true,
+          "topics": [
+            {
+              "id": "41",
+              "name": "Hiring",
+              "slug": "hiring"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "generated_at": "2026-12-02T06:00:13Z",
