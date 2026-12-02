@@ -1,9 +1,127 @@
 {
-  "generated_at": "2026-11-30T21:34:35Z",
-  "generatedAt": "2026-11-30T21:34:35Z",
-  "count": 203,
-  "total": 203,
+  "generated_at": "2026-12-02T06:00:13Z",
+  "generatedAt": "2026-12-02T06:00:13Z",
+  "count": 204,
+  "total": 204,
   "entries": [
+    {
+      "date": "2026-12-02",
+      "generated_at": "2026-12-02T06:00:13Z",
+      "generatedAt": "2026-12-02T06:00:13Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "125a47b4",
+          "title": "产品更新：Obvious",
+          "title_en": "Obvious",
+          "url": "https://www.producthunt.com/products/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Build your dream software factory Obvious is r",
+          "summary_zh": "Build your dream software factory Obvious is r",
+          "publishedAt": "2026-12-01T08:01:00Z",
+          "published_at": "2026-12-01T08:01:00Z",
+          "votes_count": 318,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "9cc06970",
+          "title": "产品更新：One",
+          "title_en": "One",
+          "url": "https://www.producthunt.com/products/one-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/one-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The trust layer for AI agents One gives AI age",
+          "summary_zh": "The trust layer for AI agents One gives AI age",
+          "publishedAt": "2026-12-01T08:01:00Z",
+          "published_at": "2026-12-01T08:01:00Z",
+          "votes_count": 274,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4e450eff",
+          "title": "模型更新：Mistral Clipstr",
+          "title_en": "Mistral Clipstral",
+          "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Mistral's 1.2B open model for multimodal retri",
+          "summary_zh": "Mistral's 1.2B open model for multimodal retri",
+          "publishedAt": "2026-12-01T08:01:00Z",
+          "published_at": "2026-12-01T08:01:00Z",
+          "votes_count": 200,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "generated_at": "2026-11-30T21:34:35Z",
