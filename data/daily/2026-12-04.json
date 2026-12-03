@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T20:36:02Z",
+  "generatedAt": "2026-12-03T20:36:02Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "8800ba31",
+          "title": "产品更新：Grok Build",
+          "title_en": "Grok Build",
+          "url": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Cursor is now Grok Build, rewritten from scrat",
+          "summary_zh": "Cursor is now Grok Build, rewritten from scrat",
+          "publishedAt": "2026-12-03T08:00:00Z",
+          "published_at": "2026-12-03T08:00:00Z",
+          "votes_count": 176,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "1194",
+              "name": "Vibe coding",
+              "slug": "vibe-coding"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "9785bb67",
+          "title": "产品更新：hiCreator",
+          "title_en": "hiCreator",
+          "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Turn a product link into a signed influencer c",
+          "summary_zh": "Turn a product link into a signed influencer c",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 387,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "839",
+              "name": "Marketing automation",
+              "slug": "marketing-automation"
+            },
+            {
+              "id": "842",
+              "name": "Influencer marketing",
+              "slug": "influencer-marketing"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "8763dd06",
+          "title": "产品更新：Rook for Agent",
+          "title_en": "Rook for Agent Assurance",
+          "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Test your AI agents across workflows, tools an",
+          "summary_zh": "Test your AI agents across workflows, tools an",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 325,
+          "featured": true,
+          "topics": [
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "7477797e",
+          "title": "产品更新：CreateOS Sandbo",
+          "title_en": "CreateOS Sandbox OSS",
+          "url": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Open-source sandboxes for AI agents. Fast and",
+          "summary_zh": "Open-source sandboxes for AI agents. Fast and",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 236,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "a6574366",
+          "title": "ChatGPT在科学前沿：58万条科",
+          "title_en": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+          "summary_zh": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+          "publishedAt": "2026-12-03T20:35:28Z",
+          "published_at": "2026-12-03T20:35:28Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "fdf14eff",
+          "title": "AI资讯更新：AI for Scienc",
+          "title_en": "AI for Science（AI4S）",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "AI for Science（AI4S）",
+          "summary_zh": "AI for Science（AI4S）",
+          "publishedAt": "2026-12-03T20:35:28Z",
+          "published_at": "2026-12-03T20:35:28Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "8193fd69",
+          "title": "这届「云计算春晚」，Agent站上C",
+          "title_en": "这届「云计算春晚」，Agent站上C位",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "这届「云计算春晚」，Agent站上C位",
+          "summary_zh": "这届「云计算春晚」，Agent站上C位",
+          "publishedAt": "2026-12-03T20:35:28Z",
+          "published_at": "2026-12-03T20:35:28Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "8800ba31",
+      "title": "产品更新：Grok Build",
+      "title_en": "Grok Build",
+      "url": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Cursor is now Grok Build, rewritten from scrat",
+      "summary_zh": "Cursor is now Grok Build, rewritten from scrat",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "published_at": "2026-12-03T08:00:00Z",
+      "votes_count": 176,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "1194",
+          "name": "Vibe coding",
+          "slug": "vibe-coding"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "9785bb67",
+      "title": "产品更新：hiCreator",
+      "title_en": "hiCreator",
+      "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Turn a product link into a signed influencer c",
+      "summary_zh": "Turn a product link into a signed influencer c",
+      "publishedAt": "2026-12-03T08:01:00Z",
+      "published_at": "2026-12-03T08:01:00Z",
+      "votes_count": 387,
+      "featured": true,
+      "topics": [
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "839",
+          "name": "Marketing automation",
+          "slug": "marketing-automation"
+        },
+        {
+          "id": "842",
+          "name": "Influencer marketing",
+          "slug": "influencer-marketing"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "8763dd06",
+      "title": "产品更新：Rook for Agent",
+      "title_en": "Rook for Agent Assurance",
+      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Test your AI agents across workflows, tools an",
+      "summary_zh": "Test your AI agents across workflows, tools an",
+      "publishedAt": "2026-12-03T08:01:00Z",
+      "published_at": "2026-12-03T08:01:00Z",
+      "votes_count": 325,
+      "featured": true,
+      "topics": [
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "7477797e",
+      "title": "产品更新：CreateOS Sandbo",
+      "title_en": "CreateOS Sandbox OSS",
+      "url": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Open-source sandboxes for AI agents. Fast and",
+      "summary_zh": "Open-source sandboxes for AI agents. Fast and",
+      "publishedAt": "2026-12-03T08:01:00Z",
+      "published_at": "2026-12-03T08:01:00Z",
+      "votes_count": 236,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "a6574366",
+      "title": "ChatGPT在科学前沿：58万条科",
+      "title_en": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+      "summary_zh": "ChatGPT在科学前沿：58万条科研消息分析AI如何协助技术发展",
+      "publishedAt": "2026-12-03T20:35:28Z",
+      "published_at": "2026-12-03T20:35:28Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "fdf14eff",
+      "title": "AI资讯更新：AI for Scienc",
+      "title_en": "AI for Science（AI4S）",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "AI for Science（AI4S）",
+      "summary_zh": "AI for Science（AI4S）",
+      "publishedAt": "2026-12-03T20:35:28Z",
+      "published_at": "2026-12-03T20:35:28Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "8193fd69",
+      "title": "这届「云计算春晚」，Agent站上C",
+      "title_en": "这届「云计算春晚」，Agent站上C位",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "这届「云计算春晚」，Agent站上C位",
+      "summary_zh": "这届「云计算春晚」，Agent站上C位",
+      "publishedAt": "2026-12-03T20:35:28Z",
+      "published_at": "2026-12-03T20:35:28Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}

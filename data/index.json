@@ -1,9 +1,137 @@
 {
-  "generated_at": "2026-12-03T10:28:56Z",
-  "generatedAt": "2026-12-03T10:28:56Z",
-  "count": 205,
-  "total": 205,
+  "generated_at": "2026-12-03T20:36:02Z",
+  "generatedAt": "2026-12-03T20:36:02Z",
+  "count": 206,
+  "total": 206,
   "entries": [
+    {
+      "date": "2026-12-04",
+      "generated_at": "2026-12-03T20:36:02Z",
+      "generatedAt": "2026-12-03T20:36:02Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "9785bb67",
+          "title": "产品更新：hiCreator",
+          "title_en": "hiCreator",
+          "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Turn a product link into a signed influencer c",
+          "summary_zh": "Turn a product link into a signed influencer c",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 387,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "839",
+              "name": "Marketing automation",
+              "slug": "marketing-automation"
+            },
+            {
+              "id": "842",
+              "name": "Influencer marketing",
+              "slug": "influencer-marketing"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "8763dd06",
+          "title": "产品更新：Rook for Agent",
+          "title_en": "Rook for Agent Assurance",
+          "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Test your AI agents across workflows, tools an",
+          "summary_zh": "Test your AI agents across workflows, tools an",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 325,
+          "featured": true,
+          "topics": [
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "7477797e",
+          "title": "产品更新：CreateOS Sandbo",
+          "title_en": "CreateOS Sandbox OSS",
+          "url": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open-source sandboxes for AI agents. Fast and",
+          "summary_zh": "Open-source sandboxes for AI agents. Fast and",
+          "publishedAt": "2026-12-03T08:01:00Z",
+          "published_at": "2026-12-03T08:01:00Z",
+          "votes_count": 236,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "generated_at": "2026-12-03T10:28:56Z",
