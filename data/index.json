@@ -1,123 +1,36 @@
 {
-  "generated_at": "2026-12-02T16:16:18Z",
-  "generatedAt": "2026-12-02T16:16:18Z",
+  "generated_at": "2026-12-03T10:28:56Z",
+  "generatedAt": "2026-12-03T10:28:56Z",
   "count": 205,
   "total": 205,
   "entries": [
     {
       "date": "2026-12-03",
-      "generated_at": "2026-12-02T16:16:18Z",
-      "generatedAt": "2026-12-02T16:16:18Z",
-      "total": 8,
-      "sectionCount": 2,
+      "generated_at": "2026-12-03T10:28:56Z",
+      "generatedAt": "2026-12-03T10:28:56Z",
+      "total": 1,
+      "sectionCount": 1,
       "highlights": [
         {
-          "id": "401712d0",
-          "title": "AI资讯更新：Wellows 2.0",
-          "title_en": "Wellows 2.0",
-          "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "8dc38ba2",
+          "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/514522.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Get cited in ChatGPT and Google AI, and stay c",
-          "summary_zh": "Get cited in ChatGPT and Google AI, and stay c",
-          "publishedAt": "2026-12-02T08:01:00Z",
-          "published_at": "2026-12-02T08:01:00Z",
-          "votes_count": 291,
-          "featured": true,
-          "topics": [
-            {
-              "id": "164",
-              "name": "Marketing",
-              "slug": "marketing"
-            },
-            {
-              "id": "231",
-              "name": "SEO",
-              "slug": "seo"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "d09bef2b",
-          "title": "产品更新：readywhen",
-          "title_en": "readywhen",
-          "url": "https://www.producthunt.com/products/readywhen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/readywhen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Your personal assistant on your phone readywhe",
-          "summary_zh": "Your personal assistant on your phone readywhe",
-          "publishedAt": "2026-12-02T08:01:00Z",
-          "published_at": "2026-12-02T08:01:00Z",
-          "votes_count": 201,
-          "featured": true,
-          "topics": [
-            {
-              "id": "8",
-              "name": "iOS",
-              "slug": "ios"
-            },
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "362",
-              "name": "Apple",
-              "slug": "apple"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "185948aa",
-          "title": "产品更新：Thrivea",
-          "title_en": "Thrivea",
-          "url": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Free hiring for startups, HR for every day aft",
-          "summary_zh": "Free hiring for startups, HR for every day aft",
-          "publishedAt": "2026-12-02T08:01:00Z",
-          "published_at": "2026-12-02T08:01:00Z",
-          "votes_count": 183,
-          "featured": true,
-          "topics": [
-            {
-              "id": "41",
-              "name": "Hiring",
-              "slug": "hiring"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/514522.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "人类不在，AI先替老马小播（ber）一会儿～  henry发自 凹非寺 量子位 | 公众号QbitAI 人类不在，AI先替老马小播（ber）一会儿～ 就在刚刚，马斯克旗下的官方账号SpaceX Super Intelligence（@SpaceXSI）突然冷不丁地开播了。  播的内容既不是火箭发射，也不是新版FSD路测，而是今天刚上线的暴雪《暗黑破坏神IV》第16赛季Tyrael’s Gambit。 画面里，一个41级的角色Groktimus，正在困难（Hard）难度下，和三名ID分别为NotThisAgain、Manen和Teforc的真人玩家组队刷怪。 看这走位、放技能，满屏飘着伤害数字，甚至还顺手做完了「Glints of Hope」任务目标、回城领奖励…… 不知道的，还真以为又是首富本人给40万观众家人直播呢～亏贼！ 有一说一，前几天刷到AI玩《崩坏：星穹铁道》时还觉得挺新鲜，但铁道毕竟是回合制游戏，留给AI思考的时间很充裕，对控制频率和反应速度的要求没那么苛刻。 像《暗黑》这种实打实的实时动作游戏（ARPG），想让AI直接控制键鼠，好像还真有点难？ 而且，明明不是前几天，才刚",
+          "summary_zh": "人类不在，AI先替老马小播（ber）一会儿～  henry发自 凹非寺 量子位 | 公众号QbitAI 人类不在，AI先替老马小播（ber）一会儿～ 就在刚刚，马斯克旗下的官方账号SpaceX Super Intelligence（@SpaceXSI）突然冷不丁地开播了。  播的内容既不是火箭发射，也不是新版FSD路测，而是今天刚上线的暴雪《暗黑破坏神IV》第16赛季Tyrael’s Gambit。 画面里，一个41级的角色Groktimus，正在困难（Hard）难度下，和三名ID分别为NotThisAgain、Manen和Teforc的真人玩家组队刷怪。 看这走位、放技能，满屏飘着伤害数字，甚至还顺手做完了「Glints of Hope」任务目标、回城领奖励…… 不知道的，还真以为又是首富本人给40万观众家人直播呢～亏贼！ 有一说一，前几天刷到AI玩《崩坏：星穹铁道》时还觉得挺新鲜，但铁道毕竟是回合制游戏，留给AI思考的时间很充裕，对控制频率和反应速度的要求没那么苛刻。 像《暗黑》这种实打实的实时动作游戏（ARPG），想让AI直接控制键鼠，好像还真有点难？ 而且，明明不是前几天，才刚",
+          "publishedAt": "2026-12-02T13:14:04Z",
+          "published_at": "2026-12-02T13:14:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
