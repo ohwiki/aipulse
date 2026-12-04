@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-03T20:36:02Z",
-  "generatedAt": "2026-12-03T20:36:02Z",
-  "count": 206,
-  "total": 206,
+  "generated_at": "2026-12-04T17:13:38Z",
+  "generatedAt": "2026-12-04T17:13:38Z",
+  "count": 207,
+  "total": 207,
   "entries": [
+    {
+      "date": "2026-12-05",
+      "generated_at": "2026-12-04T17:13:38Z",
+      "generatedAt": "2026-12-04T17:13:38Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "27f359f2",
+          "title": "产品更新：finerd split",
+          "title_en": "finerd split",
+          "url": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "An AI agent for splitting expenses in your gro",
+          "summary_zh": "An AI agent for splitting expenses in your gro",
+          "publishedAt": "2026-12-04T08:01:00Z",
+          "published_at": "2026-12-04T08:01:00Z",
+          "votes_count": 270,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "792",
+              "name": "Personal Finance",
+              "slug": "personal-finance"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "31b3883c",
+          "title": "产品更新：SoduWork",
+          "title_en": "SoduWork",
+          "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "AI that works for every role SoduWork is an op",
+          "summary_zh": "AI that works for every role SoduWork is an op",
+          "publishedAt": "2026-12-04T08:01:00Z",
+          "published_at": "2026-12-04T08:01:00Z",
+          "votes_count": 241,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "28fe6a74",
+          "title": "AI资讯更新：Otari by Mozi",
+          "title_en": "Otari by Mozilla AI",
+          "url": "https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mozilla-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Every model and tool your agents need Otari is",
+          "summary_zh": "Every model and tool your agents need Otari is",
+          "publishedAt": "2026-12-04T08:01:00Z",
+          "published_at": "2026-12-04T08:01:00Z",
+          "votes_count": 205,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "generated_at": "2026-12-03T20:36:02Z",
