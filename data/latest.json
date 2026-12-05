@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T17:13:38Z",
-  "generatedAt": "2026-12-04T17:13:38Z",
+  "generated_at": "2026-12-05T02:32:23Z",
+  "generatedAt": "2026-12-05T02:32:23Z",
   "days": 7,
   "total": 8,
   "count": 8,
@@ -22,7 +22,7 @@
       "summary_zh": "An AI agent for splitting expenses in your gro",
       "publishedAt": "2026-12-04T08:01:00Z",
       "published_at": "2026-12-04T08:01:00Z",
-      "votes_count": 270,
+      "votes_count": 305,
       "featured": true,
       "topics": [
         {
@@ -55,7 +55,7 @@
       "summary_zh": "AI that works for every role SoduWork is an op",
       "publishedAt": "2026-12-04T08:01:00Z",
       "published_at": "2026-12-04T08:01:00Z",
-      "votes_count": 241,
+      "votes_count": 280,
       "featured": true,
       "topics": [
         {
@@ -98,7 +98,7 @@
       "summary_zh": "Every model and tool your agents need Otari is",
       "publishedAt": "2026-12-04T08:01:00Z",
       "published_at": "2026-12-04T08:01:00Z",
-      "votes_count": 205,
+      "votes_count": 237,
       "featured": true,
       "topics": [
         {
@@ -136,7 +136,7 @@
       "summary_zh": "Make complete videos in Pictory, Claude, or Ch",
       "publishedAt": "2026-12-04T08:01:00Z",
       "published_at": "2026-12-04T08:01:00Z",
-      "votes_count": 145,
+      "votes_count": 187,
       "featured": true,
       "topics": [
         {
@@ -155,28 +155,6 @@
           "slug": "video"
         }
       ],
-      "score_details": null
-    },
-    {
-      "id": "12278f0f",
-      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-      "title_en": null,
-      "url": "https://www.qbitai.com/2026/12/514888.html",
-      "source": "量子位",
-      "source_type": null,
-      "sourceName": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/514888.html",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "让认知与“感知行动”高效协作  让具身智能体（智能机器人）在开放环境中围绕外部任务与内在需求连续自主运行，需要兼顾持续感知、认知能力、响应速度与计算成本。 为此，腾讯Robotics X、福田实验室与混元团队联合发布Hy-Embodied-Apexio-1.0（简称Apexio，即Always-on Perceptual Embodied X-agent for Interactive Operations）。 Apexio是一个分层具身架构（Stratified Embodied AI Architecture）：  Always-On的感知行动层（Perception Action，简称PerAction）持续感知外部环境与自身内部状态，并执行动作、预测后果； On-Demand（按需介入）的快、慢认知层（Cognition）负责复杂任务理解、推理与规划； Reflexive（反射式）的肢体执行层（Execution）则承担高频肢体控制与物理反馈。面对外部任务与内在需求，系统结合预测偏差与任务进度，动态调配不同层级的能力，形成持续运行的分层协作闭环。  团队通过真机与仿真实验验证了",
-      "summary_zh": "让认知与“感知行动”高效协作  让具身智能体（智能机器人）在开放环境中围绕外部任务与内在需求连续自主运行，需要兼顾持续感知、认知能力、响应速度与计算成本。 为此，腾讯Robotics X、福田实验室与混元团队联合发布Hy-Embodied-Apexio-1.0（简称Apexio，即Always-on Perceptual Embodied X-agent for Interactive Operations）。 Apexio是一个分层具身架构（Stratified Embodied AI Architecture）：  Always-On的感知行动层（Perception Action，简称PerAction）持续感知外部环境与自身内部状态，并执行动作、预测后果； On-Demand（按需介入）的快、慢认知层（Cognition）负责复杂任务理解、推理与规划； Reflexive（反射式）的肢体执行层（Execution）则承担高频肢体控制与物理反馈。面对外部任务与内在需求，系统结合预测偏差与任务进度，动态调配不同层级的能力，形成持续运行的分层协作闭环。  团队通过真机与仿真实验验证了",
-      "publishedAt": "2026-12-04T01:39:44Z",
-      "published_at": "2026-12-04T01:39:44Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
       "score_details": null
     },
     {
@@ -224,6 +202,28 @@
       "score_details": null
     },
     {
+      "id": "2ecc3555",
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/514932.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资  近日，国内头部科技创新基础设施服务商开源中国完成D轮融资，学大教育、广投资本、上海半导体产投、瑞福资本、相兴私募、艾想投资、青创伯乐、瀚海投资等多家机构联合投资。至此，公司累计融资规模突破25亿元，年内完成股份制改造，下一步将推进Pre-IPO融资、冲刺A股，目标打造“开源AI第一股”。  据介绍，历经十八年深耕开源赛道，开源中国穿越多轮技术与资本周期，沉淀出国内稀缺的开发者生态底座。同时，经过多轮融资，开源中国已经形成兼具政策引导力、市场化活力与长期战略连续性的股东结构。对照A股现行上市标准，公司可适用的路径已从2025年的第四套标准，扩展至第一、第二、第四套标准，申报弹性与确定性显著提升。针对开源中国此次D轮融资落定，分析人士表示，多路资本同步布局，代表产业与资本市场对开源中国在国产信创、AI基础设施等领域的技术能力、商业化路径与长期产业价值形成共识。 开源中国表示，本轮募集的资金将持续迭代Gitee-DevSecOps信创研发平台、MoArk模力方舟AI平台，夯实国产自主研发底座，同时将集中资源推进“供给-交付-联盟”三",
+      "summary_zh": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资  近日，国内头部科技创新基础设施服务商开源中国完成D轮融资，学大教育、广投资本、上海半导体产投、瑞福资本、相兴私募、艾想投资、青创伯乐、瀚海投资等多家机构联合投资。至此，公司累计融资规模突破25亿元，年内完成股份制改造，下一步将推进Pre-IPO融资、冲刺A股，目标打造“开源AI第一股”。  据介绍，历经十八年深耕开源赛道，开源中国穿越多轮技术与资本周期，沉淀出国内稀缺的开发者生态底座。同时，经过多轮融资，开源中国已经形成兼具政策引导力、市场化活力与长期战略连续性的股东结构。对照A股现行上市标准，公司可适用的路径已从2025年的第四套标准，扩展至第一、第二、第四套标准，申报弹性与确定性显著提升。针对开源中国此次D轮融资落定，分析人士表示，多路资本同步布局，代表产业与资本市场对开源中国在国产信创、AI基础设施等领域的技术能力、商业化路径与长期产业价值形成共识。 开源中国表示，本轮募集的资金将持续迭代Gitee-DevSecOps信创研发平台、MoArk模力方舟AI平台，夯实国产自主研发底座，同时将集中资源推进“供给-交付-联盟”三",
+      "publishedAt": "2026-12-04T06:17:48Z",
+      "published_at": "2026-12-04T06:17:48Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
       "id": "9fe5601f",
       "title": "康奈尔教授劝退：2027年，多数人没",
       "title_en": "康奈尔教授劝退：2027年，多数人没必要读AI博士",
@@ -238,8 +238,8 @@
       "rankingScore": 5.0,
       "summary": "康奈尔教授劝退：2027年，多数人没必要读AI博士",
       "summary_zh": "康奈尔教授劝退：2027年，多数人没必要读AI博士",
-      "publishedAt": "2026-12-04T17:13:03Z",
-      "published_at": "2026-12-04T17:13:03Z",
+      "publishedAt": "2026-12-05T02:31:57Z",
+      "published_at": "2026-12-05T02:31:57Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
