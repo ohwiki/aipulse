@@ -1,9 +1,112 @@
 {
-  "generated_at": "2026-12-05T02:32:23Z",
-  "generatedAt": "2026-12-05T02:32:23Z",
-  "count": 207,
-  "total": 207,
+  "generated_at": "2026-12-05T17:23:28Z",
+  "generatedAt": "2026-12-05T17:23:28Z",
+  "count": 208,
+  "total": 208,
   "entries": [
+    {
+      "date": "2026-12-06",
+      "generated_at": "2026-12-05T17:23:28Z",
+      "generatedAt": "2026-12-05T17:23:28Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "5a30f3b3",
+          "title": "产品更新：Clipjack",
+          "title_en": "Clipjack",
+          "url": "https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/clipjack?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Turn GTA VI streams into clips people replay P",
+          "summary_zh": "Turn GTA VI streams into clips people replay P",
+          "publishedAt": "2026-12-05T08:01:00Z",
+          "published_at": "2026-12-05T08:01:00Z",
+          "votes_count": 181,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "353",
+              "name": "Games",
+              "slug": "games"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b95538a6",
+          "title": "产品更新：Wispr Flow Cant",
+          "title_en": "Wispr Flow Canto-2",
+          "url": "https://www.producthunt.com/products/wisprflow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/wisprflow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Wispr Flow's new speech model, 10x bigger than",
+          "summary_zh": "Wispr Flow's new speech model, 10x bigger than",
+          "publishedAt": "2026-12-05T08:01:00Z",
+          "published_at": "2026-12-05T08:01:00Z",
+          "votes_count": 163,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "0b8b15a0",
+          "title": "产品更新：Notion Notetake",
+          "title_en": "Notion Notetaker",
+          "url": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/notion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Meeting memory for you, your team and your AI",
+          "summary_zh": "Meeting memory for you, your team and your AI",
+          "publishedAt": "2026-12-05T08:01:00Z",
+          "published_at": "2026-12-05T08:01:00Z",
+          "votes_count": 157,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "generated_at": "2026-12-05T02:32:23Z",
