@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-06T01:48:24Z",
-  "generatedAt": "2026-12-06T01:48:24Z",
-  "count": 208,
-  "total": 208,
+  "generated_at": "2026-12-06T17:21:06Z",
+  "generatedAt": "2026-12-06T17:21:06Z",
+  "count": 209,
+  "total": 209,
   "entries": [
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-06T17:21:06Z",
+      "generatedAt": "2026-12-06T17:21:06Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "942d5f05",
+          "title": "产品更新：Mira",
+          "title_en": "Mira",
+          "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The agent workspace for builders who can't sto",
+          "summary_zh": "The agent workspace for builders who can't sto",
+          "publishedAt": "2026-12-06T08:01:00Z",
+          "published_at": "2026-12-06T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "090a5178",
+          "title": "产品更新：2026 Year in Co",
+          "title_en": "2026 Year in Code",
+          "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Your coding year summarized with GitHub Wrappe",
+          "summary_zh": "Your coding year summarized with GitHub Wrappe",
+          "publishedAt": "2026-12-06T08:01:00Z",
+          "published_at": "2026-12-06T08:01:00Z",
+          "votes_count": 190,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "75bb5cf7",
+          "title": "产品更新：PandaProbe",
+          "title_en": "PandaProbe",
+          "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Help your agents make fewer mistakes. PandaPro",
+          "summary_zh": "Help your agents make fewer mistakes. PandaPro",
+          "publishedAt": "2026-12-06T08:00:00Z",
+          "published_at": "2026-12-06T08:00:00Z",
+          "votes_count": 174,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "generated_at": "2026-12-06T01:48:24Z",

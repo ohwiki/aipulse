@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T17:21:06Z",
+  "generatedAt": "2026-12-06T17:21:06Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "75bb5cf7",
+          "title": "产品更新：PandaProbe",
+          "title_en": "PandaProbe",
+          "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Help your agents make fewer mistakes. PandaPro",
+          "summary_zh": "Help your agents make fewer mistakes. PandaPro",
+          "publishedAt": "2026-12-06T08:00:00Z",
+          "published_at": "2026-12-06T08:00:00Z",
+          "votes_count": 174,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "942d5f05",
+          "title": "产品更新：Mira",
+          "title_en": "Mira",
+          "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "The agent workspace for builders who can't sto",
+          "summary_zh": "The agent workspace for builders who can't sto",
+          "publishedAt": "2026-12-06T08:01:00Z",
+          "published_at": "2026-12-06T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "090a5178",
+          "title": "产品更新：2026 Year in Co",
+          "title_en": "2026 Year in Code",
+          "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Your coding year summarized with GitHub Wrappe",
+          "summary_zh": "Your coding year summarized with GitHub Wrappe",
+          "publishedAt": "2026-12-06T08:01:00Z",
+          "published_at": "2026-12-06T08:01:00Z",
+          "votes_count": 190,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "fef59ed3",
+          "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/515585.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/515585.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "皮衣换成了夹克，没变的是面临的危机。  老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率又飙到了50%。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。 以至于就算在他最如日中天的时候，预测市场上都有人在赌他何时会失去CEO之位。 原因很简单，英伟达这样一个4万亿美元市值的帝国，黄仁勋只有3.58%的股权。 还是同股、同权。 手握3%股权的创始人 黄仁勋的股权一开始没这么少。 仔细看一下会发现，他手里所剩不多的股份在最近10年里变化很小，一直在3.5%-4%间浮动，大的降幅主要出现在这之前。  △黄仁勋股份变化折线图｜AI制图 1993年2月17日，黄仁勋在自己30岁的生日当天和另外两位工程师开启创业，担任CEO。据他回忆，他们三人各掏出了200美元，每人大约拿到了20%的股份。 随后很快，硅谷顶级VC红杉资本和Sutter Hill Ventures各投了100万美元，各拿",
+          "summary_zh": "皮衣换成了夹克，没变的是面临的危机。  老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率又飙到了50%。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。 以至于就算在他最如日中天的时候，预测市场上都有人在赌他何时会失去CEO之位。 原因很简单，英伟达这样一个4万亿美元市值的帝国，黄仁勋只有3.58%的股权。 还是同股、同权。 手握3%股权的创始人 黄仁勋的股权一开始没这么少。 仔细看一下会发现，他手里所剩不多的股份在最近10年里变化很小，一直在3.5%-4%间浮动，大的降幅主要出现在这之前。  △黄仁勋股份变化折线图｜AI制图 1993年2月17日，黄仁勋在自己30岁的生日当天和另外两位工程师开启创业，担任CEO。据他回忆，他们三人各掏出了200美元，每人大约拿到了20%的股份。 随后很快，硅谷顶级VC红杉资本和Sutter Hill Ventures各投了100万美元，各拿",
+          "publishedAt": "2026-12-06T04:01:42Z",
+          "published_at": "2026-12-06T04:01:42Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "bdb49b1c",
+          "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/515599.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/515599.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Agent框架也有苦涩的教训  把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness—— Freehand。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。 在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。  目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以",
+          "summary_zh": "Agent框架也有苦涩的教训  把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness—— Freehand。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。 在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。  目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以",
+          "publishedAt": "2026-12-06T04:13:24Z",
+          "published_at": "2026-12-06T04:13:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "9638f809",
+          "title": "删掉Linux和CUDA！纯汇编让R",
+          "title_en": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+          "summary_zh": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+          "publishedAt": "2026-12-06T17:20:39Z",
+          "published_at": "2026-12-06T17:20:39Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "b85c9cd6",
+          "title": "全栈国产、模型开源、训练直播，一家央",
+          "title_en": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+          "summary_zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+          "publishedAt": "2026-12-06T17:20:39Z",
+          "published_at": "2026-12-06T17:20:39Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "75bb5cf7",
+      "title": "产品更新：PandaProbe",
+      "title_en": "PandaProbe",
+      "url": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/pandaprobe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Help your agents make fewer mistakes. PandaPro",
+      "summary_zh": "Help your agents make fewer mistakes. PandaPro",
+      "publishedAt": "2026-12-06T08:00:00Z",
+      "published_at": "2026-12-06T08:00:00Z",
+      "votes_count": 174,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "942d5f05",
+      "title": "产品更新：Mira",
+      "title_en": "Mira",
+      "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "The agent workspace for builders who can't sto",
+      "summary_zh": "The agent workspace for builders who can't sto",
+      "publishedAt": "2026-12-06T08:01:00Z",
+      "published_at": "2026-12-06T08:01:00Z",
+      "votes_count": 212,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "090a5178",
+      "title": "产品更新：2026 Year in Co",
+      "title_en": "2026 Year in Code",
+      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your coding year summarized with GitHub Wrappe",
+      "summary_zh": "Your coding year summarized with GitHub Wrappe",
+      "publishedAt": "2026-12-06T08:01:00Z",
+      "published_at": "2026-12-06T08:01:00Z",
+      "votes_count": 190,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "fef59ed3",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515585.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "皮衣换成了夹克，没变的是面临的危机。  老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率又飙到了50%。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。 以至于就算在他最如日中天的时候，预测市场上都有人在赌他何时会失去CEO之位。 原因很简单，英伟达这样一个4万亿美元市值的帝国，黄仁勋只有3.58%的股权。 还是同股、同权。 手握3%股权的创始人 黄仁勋的股权一开始没这么少。 仔细看一下会发现，他手里所剩不多的股份在最近10年里变化很小，一直在3.5%-4%间浮动，大的降幅主要出现在这之前。  △黄仁勋股份变化折线图｜AI制图 1993年2月17日，黄仁勋在自己30岁的生日当天和另外两位工程师开启创业，担任CEO。据他回忆，他们三人各掏出了200美元，每人大约拿到了20%的股份。 随后很快，硅谷顶级VC红杉资本和Sutter Hill Ventures各投了100万美元，各拿",
+      "summary_zh": "皮衣换成了夹克，没变的是面临的危机。  老黄回了英伟达。 有变化的是穿搭：皮衣换成了夹克。没变的是面临的危机。 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7.8%，盘后又跌了3.5%。 预测市场Polymarket上，黄仁勋在2027年底前再次失去CEO之位的概率又飙到了50%。 不是没可能。抛开眼下的危机不谈，老黄在英伟达的「根基」一直以来都太过脆弱了。 以至于就算在他最如日中天的时候，预测市场上都有人在赌他何时会失去CEO之位。 原因很简单，英伟达这样一个4万亿美元市值的帝国，黄仁勋只有3.58%的股权。 还是同股、同权。 手握3%股权的创始人 黄仁勋的股权一开始没这么少。 仔细看一下会发现，他手里所剩不多的股份在最近10年里变化很小，一直在3.5%-4%间浮动，大的降幅主要出现在这之前。  △黄仁勋股份变化折线图｜AI制图 1993年2月17日，黄仁勋在自己30岁的生日当天和另外两位工程师开启创业，担任CEO。据他回忆，他们三人各掏出了200美元，每人大约拿到了20%的股份。 随后很快，硅谷顶级VC红杉资本和Sutter Hill Ventures各投了100万美元，各拿",
+      "publishedAt": "2026-12-06T04:01:42Z",
+      "published_at": "2026-12-06T04:01:42Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "bdb49b1c",
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515599.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Agent框架也有苦涩的教训  把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness—— Freehand。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。 在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。  目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以",
+      "summary_zh": "Agent框架也有苦涩的教训  把精心设计的Agent脚手架全拆了，只留一个bash终端，居然比OpenAI、Anthropic和Google官方的原生框架还能打！ 最近，来自微软亚洲研究院（MSRA）联合西安交通大学、浙江大学、复旦大学的研究团队，推出了一款开源Agent Harness—— Freehand。 在Freehand中，团队去掉了动辄几千词的系统提示词规矩、几十个预设专用工具，以及固定阈值的自动上下文压缩。 取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘。 在横跨5大领域基准、3大前沿模型（GPT-6-astra、Claude Opus 5.5、Gemini 4 Carbon）的全面评测中，Freehand的平均得分不仅高出各家官方Harness（Codex、Claude Code、Gemini CLI）5.1%，还将单任务平均成本砍掉了49%，更在同机同步复测中跑出了最快的平均速度。  目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可以",
+      "publishedAt": "2026-12-06T04:13:24Z",
+      "published_at": "2026-12-06T04:13:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "9638f809",
+      "title": "删掉Linux和CUDA！纯汇编让R",
+      "title_en": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+      "summary_zh": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
+      "publishedAt": "2026-12-06T17:20:39Z",
+      "published_at": "2026-12-06T17:20:39Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "b85c9cd6",
+      "title": "全栈国产、模型开源、训练直播，一家央",
+      "title_en": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "summary_zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
+      "publishedAt": "2026-12-06T17:20:39Z",
+      "published_at": "2026-12-06T17:20:39Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
