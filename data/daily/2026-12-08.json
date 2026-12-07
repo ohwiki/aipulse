@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-07T22:01:53Z",
+  "generatedAt": "2026-12-07T22:01:53Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "361d813f",
+          "title": "产品更新：Featurebase",
+          "title_en": "Featurebase",
+          "url": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "All your customer-facing tools in one place Yo",
+          "summary_zh": "All your customer-facing tools in one place Yo",
+          "publishedAt": "2026-12-07T08:01:00Z",
+          "published_at": "2026-12-07T08:01:00Z",
+          "votes_count": 227,
+          "featured": true,
+          "topics": [
+            {
+              "id": "55",
+              "name": "Customer Success",
+              "slug": "customer-success"
+            },
+            {
+              "id": "123",
+              "name": "Customer Communication",
+              "slug": "customer-communication"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "7558550e",
+          "title": "产品更新：Gemini 4 Live &",
+          "title_en": "Gemini 4 Live & Live Translate",
+          "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Faster live voice AI and speech translation in",
+          "summary_zh": "Faster live voice AI and speech translation in",
+          "publishedAt": "2026-12-07T08:01:00Z",
+          "published_at": "2026-12-07T08:01:00Z",
+          "votes_count": 194,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "6c03155e",
+          "title": "产品更新：OpenPencil",
+          "title_en": "OpenPencil",
+          "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Open-source, self-hostable Figma-compatible de",
+          "summary_zh": "Open-source, self-hostable Figma-compatible de",
+          "publishedAt": "2026-12-07T08:01:00Z",
+          "published_at": "2026-12-07T08:01:00Z",
+          "votes_count": 176,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ad8f8698",
+          "title": "产品更新：Human Context M",
+          "title_en": "Human Context MCP",
+          "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Insights & icebreakers for every contact from",
+          "summary_zh": "Insights & icebreakers for every contact from",
+          "publishedAt": "2026-12-07T08:01:00Z",
+          "published_at": "2026-12-07T08:01:00Z",
+          "votes_count": 149,
+          "featured": true,
+          "topics": [
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
+            },
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "7f017841",
+          "title": "第三届“兴智杯”全国人工智能创新应用",
+          "title_en": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+          "summary_zh": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+          "publishedAt": "2026-12-07T22:00:54Z",
+          "published_at": "2026-12-07T22:00:54Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "f95e0f99",
+          "title": "刚刚，NeurIPS 2026最佳论",
+          "title_en": "刚刚，NeurIPS 2026最佳论文出炉！",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "刚刚，NeurIPS 2026最佳论文出炉！",
+          "summary_zh": "刚刚，NeurIPS 2026最佳论文出炉！",
+          "publishedAt": "2026-12-07T22:00:54Z",
+          "published_at": "2026-12-07T22:00:54Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "a05e3403",
+          "title": "一张显卡即可实现实时证明，蚂蚁链开源",
+          "title_en": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+          "summary_zh": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+          "publishedAt": "2026-12-07T22:00:54Z",
+          "published_at": "2026-12-07T22:00:54Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "361d813f",
+      "title": "产品更新：Featurebase",
+      "title_en": "Featurebase",
+      "url": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/featurebase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "All your customer-facing tools in one place Yo",
+      "summary_zh": "All your customer-facing tools in one place Yo",
+      "publishedAt": "2026-12-07T08:01:00Z",
+      "published_at": "2026-12-07T08:01:00Z",
+      "votes_count": 227,
+      "featured": true,
+      "topics": [
+        {
+          "id": "55",
+          "name": "Customer Success",
+          "slug": "customer-success"
+        },
+        {
+          "id": "123",
+          "name": "Customer Communication",
+          "slug": "customer-communication"
+        },
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "7558550e",
+      "title": "产品更新：Gemini 4 Live &",
+      "title_en": "Gemini 4 Live & Live Translate",
+      "url": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/gemini-6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Faster live voice AI and speech translation in",
+      "summary_zh": "Faster live voice AI and speech translation in",
+      "publishedAt": "2026-12-07T08:01:00Z",
+      "published_at": "2026-12-07T08:01:00Z",
+      "votes_count": 194,
+      "featured": true,
+      "topics": [
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "6c03155e",
+      "title": "产品更新：OpenPencil",
+      "title_en": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Open-source, self-hostable Figma-compatible de",
+      "summary_zh": "Open-source, self-hostable Figma-compatible de",
+      "publishedAt": "2026-12-07T08:01:00Z",
+      "published_at": "2026-12-07T08:01:00Z",
+      "votes_count": 176,
+      "featured": true,
+      "topics": [
+        {
+          "id": "44",
+          "name": "Design Tools",
+          "slug": "design-tools"
+        },
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ad8f8698",
+      "title": "产品更新：Human Context M",
+      "title_en": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Insights & icebreakers for every contact from",
+      "summary_zh": "Insights & icebreakers for every contact from",
+      "publishedAt": "2026-12-07T08:01:00Z",
+      "published_at": "2026-12-07T08:01:00Z",
+      "votes_count": 149,
+      "featured": true,
+      "topics": [
+        {
+          "id": "39",
+          "name": "Email",
+          "slug": "email"
+        },
+        {
+          "id": "71",
+          "name": "Sales",
+          "slug": "sales"
+        },
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "7f017841",
+      "title": "第三届“兴智杯”全国人工智能创新应用",
+      "title_en": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+      "summary_zh": "第三届“兴智杯”全国人工智能创新应用大赛总决赛及配套活动在深圳龙岗成功举办",
+      "publishedAt": "2026-12-07T22:00:54Z",
+      "published_at": "2026-12-07T22:00:54Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "f95e0f99",
+      "title": "刚刚，NeurIPS 2026最佳论",
+      "title_en": "刚刚，NeurIPS 2026最佳论文出炉！",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "刚刚，NeurIPS 2026最佳论文出炉！",
+      "summary_zh": "刚刚，NeurIPS 2026最佳论文出炉！",
+      "publishedAt": "2026-12-07T22:00:54Z",
+      "published_at": "2026-12-07T22:00:54Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "a05e3403",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源",
+      "title_en": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "summary_zh": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "publishedAt": "2026-12-07T22:00:54Z",
+      "published_at": "2026-12-07T22:00:54Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
