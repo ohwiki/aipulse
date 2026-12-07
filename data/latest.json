@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T17:21:06Z",
-  "generatedAt": "2026-12-06T17:21:06Z",
+  "generated_at": "2026-12-07T01:57:15Z",
+  "generatedAt": "2026-12-07T01:57:15Z",
   "days": 7,
-  "total": 7,
-  "count": 7,
+  "total": 8,
+  "count": 8,
   "items": [
     {
       "id": "75bb5cf7",
@@ -22,7 +22,7 @@
       "summary_zh": "Help your agents make fewer mistakes. PandaPro",
       "publishedAt": "2026-12-06T08:00:00Z",
       "published_at": "2026-12-06T08:00:00Z",
-      "votes_count": 174,
+      "votes_count": 201,
       "featured": true,
       "topics": [
         {
@@ -49,6 +49,39 @@
       "score_details": null
     },
     {
+      "id": "090a5178",
+      "title": "产品更新：2026 Year in Co",
+      "title_en": "2026 Year in Code",
+      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your coding year summarized with GitHub Wrappe",
+      "summary_zh": "Your coding year summarized with GitHub Wrappe",
+      "publishedAt": "2026-12-06T08:01:00Z",
+      "published_at": "2026-12-06T08:01:00Z",
+      "votes_count": 233,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
       "id": "942d5f05",
       "title": "产品更新：Mira",
       "title_en": "Mira",
@@ -65,7 +98,7 @@
       "summary_zh": "The agent workspace for builders who can't sto",
       "publishedAt": "2026-12-06T08:01:00Z",
       "published_at": "2026-12-06T08:01:00Z",
-      "votes_count": 212,
+      "votes_count": 231,
       "featured": true,
       "topics": [
         {
@@ -87,34 +120,39 @@
       "score_details": null
     },
     {
-      "id": "090a5178",
-      "title": "产品更新：2026 Year in Co",
-      "title_en": "2026 Year in Code",
-      "url": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "id": "8e5baaa6",
+      "title": "产品更新：Rex by Superlog",
+      "title_en": "Rex by Superlogical",
+      "url": "https://www.producthunt.com/products/superlogical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
       "source": "Product Hunt AI",
       "source_type": null,
       "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/2026-year-in-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "sourceUrl": "https://www.producthunt.com/products/superlogical?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
       "category": "ai-products",
       "score": 7,
       "rank_score": 8.0,
       "rankingScore": 8.0,
-      "summary": "Your coding year summarized with GitHub Wrappe",
-      "summary_zh": "Your coding year summarized with GitHub Wrappe",
+      "summary": "The magical, modern terminal Meet Rex. Rex is",
+      "summary_zh": "The magical, modern terminal Meet Rex. Rex is",
       "publishedAt": "2026-12-06T08:01:00Z",
       "published_at": "2026-12-06T08:01:00Z",
-      "votes_count": 190,
+      "votes_count": 126,
       "featured": true,
       "topics": [
+        {
+          "id": "8",
+          "name": "iOS",
+          "slug": "ios"
+        },
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
         {
           "id": "267",
           "name": "Developer Tools",
           "slug": "developer-tools"
-        },
-        {
-          "id": "272",
-          "name": "GitHub",
-          "slug": "github"
         }
       ],
       "score_details": null
@@ -178,8 +216,8 @@
       "rankingScore": 5.0,
       "summary": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
       "summary_zh": "删掉Linux和CUDA！纯汇编让RTX 3090「裸机」跑起35B大模型",
-      "publishedAt": "2026-12-06T17:20:39Z",
-      "published_at": "2026-12-06T17:20:39Z",
+      "publishedAt": "2026-12-07T01:56:51Z",
+      "published_at": "2026-12-07T01:56:51Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -200,8 +238,8 @@
       "rankingScore": 5.0,
       "summary": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
       "summary_zh": "全栈国产、模型开源、训练直播，一家央企的大模型新玩法",
-      "publishedAt": "2026-12-06T17:20:39Z",
-      "published_at": "2026-12-06T17:20:39Z",
+      "publishedAt": "2026-12-07T01:56:51Z",
+      "published_at": "2026-12-07T01:56:51Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
