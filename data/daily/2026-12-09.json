@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08T20:42:06Z",
+  "generatedAt": "2026-12-08T20:42:06Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "120bc2dd",
+          "title": "产品更新：OfinTech Desk 2",
+          "title_en": "OfinTech Desk 2.0",
+          "url": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Accounting workspace for computing based on yo",
+          "summary_zh": "Accounting workspace for computing based on yo",
+          "publishedAt": "2026-12-08T08:00:00Z",
+          "published_at": "2026-12-08T08:00:00Z",
+          "votes_count": 162,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "94",
+              "name": "Fintech",
+              "slug": "fintech"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "2291a6f7",
+          "title": "AI资讯更新：Evals by Agno",
+          "title_en": "Evals by Agnost AI",
+          "url": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Self-maintaining evals for your AI agents Full",
+          "summary_zh": "Self-maintaining evals for your AI agents Full",
+          "publishedAt": "2026-12-08T08:01:00Z",
+          "published_at": "2026-12-08T08:01:00Z",
+          "votes_count": 303,
+          "featured": true,
+          "topics": [
+            {
+              "id": "108",
+              "name": "Analytics",
+              "slug": "analytics"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "649a3d14",
+          "title": "产品更新：Concourse",
+          "title_en": "Concourse",
+          "url": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Build proactive finance AI agents on your data",
+          "summary_zh": "Build proactive finance AI agents on your data",
+          "publishedAt": "2026-12-08T08:01:00Z",
+          "published_at": "2026-12-08T08:01:00Z",
+          "votes_count": 234,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "611",
+              "name": "Finance",
+              "slug": "finance"
+            },
+            {
+              "id": "764",
+              "name": "Accounting",
+              "slug": "accounting"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "a70afc13",
+          "title": "产品更新：Buffy by Freebu",
+          "title_en": "Buffy by Freebuff",
+          "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Your 100% free, unlimited personal AI assistan",
+          "summary_zh": "Your 100% free, unlimited personal AI assistan",
+          "publishedAt": "2026-12-08T08:01:00Z",
+          "published_at": "2026-12-08T08:01:00Z",
+          "votes_count": 221,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "1194",
+              "name": "Vibe coding",
+              "slug": "vibe-coding"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "8b7186b9",
+          "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/515899.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/515899.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长  12月1日，多家车企陆续公布11月销量成绩。在行业终端需求承压、市场竞争激烈的背景下，比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长，年内首次突破50万辆，创年内单月销量新高，位居中国车企销量榜首，整体走势稳中有进。1-11月累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。  纯电销量持续攀升，高端品牌加速向上 比亚迪王朝、海洋11月合计销售427512辆，元、宋、海狮等家族产品持续热销，覆盖多元用车需求，继续构成集团销量的基本盘。 高端品牌方面，方程豹11月销售50258辆，同比增长34.4%，年内首次突破5万辆；腾势销售15044辆，同比增长13.5%；仰望销售273辆。三大品牌合计销售65575辆，高端及个性化产品矩阵持续完善。11月，仰望U9 Xtreme在阿布扎比取得503.17公里/小时极速成绩，首款轿车鼎曜同步在阿布扎比全球首发，展现品牌向上的技术实力。  全球销量位居第四，海外市场持续增长 11月，比亚迪",
+          "summary_zh": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长  12月1日，多家车企陆续公布11月销量成绩。在行业终端需求承压、市场竞争激烈的背景下，比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长，年内首次突破50万辆，创年内单月销量新高，位居中国车企销量榜首，整体走势稳中有进。1-11月累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。  纯电销量持续攀升，高端品牌加速向上 比亚迪王朝、海洋11月合计销售427512辆，元、宋、海狮等家族产品持续热销，覆盖多元用车需求，继续构成集团销量的基本盘。 高端品牌方面，方程豹11月销售50258辆，同比增长34.4%，年内首次突破5万辆；腾势销售15044辆，同比增长13.5%；仰望销售273辆。三大品牌合计销售65575辆，高端及个性化产品矩阵持续完善。11月，仰望U9 Xtreme在阿布扎比取得503.17公里/小时极速成绩，首款轿车鼎曜同步在阿布扎比全球首发，展现品牌向上的技术实力。  全球销量位居第四，海外市场持续增长 11月，比亚迪",
+          "publishedAt": "2026-12-08T02:34:04Z",
+          "published_at": "2026-12-08T02:34:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "35d3093f",
+          "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/515904.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/515904.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作  当地时间2026年12月2日，比亚迪董事长兼总裁王传福在布达佩斯与匈牙利总理毛焦尔·彼得（Péter Magyar）会面。双方围绕比亚迪在匈牙利的产业布局、本地化运营、供应链合作及未来发展规划等议题进行了交流，稳步推进匈牙利本地化发展。匈牙利副总理兼总理府部长鲁夫·巴林特（Bálint Ruff）、经济与能源部长卡皮塔尼·伊什特万（István Kapitány）、交通与投资部长维泰齐·达维德（Dávid Vitézy）出席会面。比亚迪执行副总裁李柯等陪同参加。  比亚迪高度重视匈牙利市场。多年来，公司坚持本地化经营，持续完善在匈牙利的产业布局，并依托技术创新、供应链建设和人才培养，为当地产业发展和就业创造贡献力量。 自2005年进入匈牙利市场以来，比亚迪从早期手机零部件业务起步，逐步形成覆盖商用车、乘用车、研发及欧洲总部的多元化产业布局。2017年起，比亚迪在科马罗姆生产电动巴士及卡车；2025年，公司在布达佩斯设立欧洲总部及研发中心；更值得关注的是，比亚迪与匈牙利政府携手推进赛格德工厂建设，规划年产能为30万辆。双方将",
+          "summary_zh": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作  当地时间2026年12月2日，比亚迪董事长兼总裁王传福在布达佩斯与匈牙利总理毛焦尔·彼得（Péter Magyar）会面。双方围绕比亚迪在匈牙利的产业布局、本地化运营、供应链合作及未来发展规划等议题进行了交流，稳步推进匈牙利本地化发展。匈牙利副总理兼总理府部长鲁夫·巴林特（Bálint Ruff）、经济与能源部长卡皮塔尼·伊什特万（István Kapitány）、交通与投资部长维泰齐·达维德（Dávid Vitézy）出席会面。比亚迪执行副总裁李柯等陪同参加。  比亚迪高度重视匈牙利市场。多年来，公司坚持本地化经营，持续完善在匈牙利的产业布局，并依托技术创新、供应链建设和人才培养，为当地产业发展和就业创造贡献力量。 自2005年进入匈牙利市场以来，比亚迪从早期手机零部件业务起步，逐步形成覆盖商用车、乘用车、研发及欧洲总部的多元化产业布局。2017年起，比亚迪在科马罗姆生产电动巴士及卡车；2025年，公司在布达佩斯设立欧洲总部及研发中心；更值得关注的是，比亚迪与匈牙利政府携手推进赛格德工厂建设，规划年产能为30万辆。双方将",
+          "publishedAt": "2026-12-08T02:39:47Z",
+          "published_at": "2026-12-08T02:39:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "cf3c0944",
+          "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/515914.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/515914.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更必须具备高频、快速、低成本的判断能力。这意味着，物理世界的快速决策，高度依赖高效的实时感知、理解与推理。 今日，OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide。作为 VLX 模型矩阵的最新成员，它的加入补齐了物理 AI 的关键一环：决策。至此，VLX 正式完成了从“感知、定位”到“决策、行动”的完整闭环。这不仅标志着 AI 决策模型从“纯文本交互”迈入“物理具身世界”，更意味着 OmAI联汇依托端侧流式多模态技术，构筑起物理世界的通用大脑底座，真正让物理 AI 实现了“从看见，到行动”的跨越。 不同于传统大模型“逐字生成文本”的慢动作，VLX-Decide 创新采用“直接打分”机制，单次计算即可完成最优解输出，将端侧决策延迟从2000 毫秒以上极限压降至 97",
+          "summary_zh": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更必须具备高频、快速、低成本的判断能力。这意味着，物理世界的快速决策，高度依赖高效的实时感知、理解与推理。 今日，OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide。作为 VLX 模型矩阵的最新成员，它的加入补齐了物理 AI 的关键一环：决策。至此，VLX 正式完成了从“感知、定位”到“决策、行动”的完整闭环。这不仅标志着 AI 决策模型从“纯文本交互”迈入“物理具身世界”，更意味着 OmAI联汇依托端侧流式多模态技术，构筑起物理世界的通用大脑底座，真正让物理 AI 实现了“从看见，到行动”的跨越。 不同于传统大模型“逐字生成文本”的慢动作，VLX-Decide 创新采用“直接打分”机制，单次计算即可完成最优解输出，将端侧决策延迟从2000 毫秒以上极限压降至 97",
+          "publishedAt": "2026-12-08T02:50:12Z",
+          "published_at": "2026-12-08T02:50:12Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "baddc7ce",
+          "title": "千问创作上线HappyWan，首次生",
+          "title_en": "千问创作上线HappyWan，首次生成限时免费",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "千问创作上线HappyWan，首次生成限时免费",
+          "summary_zh": "千问创作上线HappyWan，首次生成限时免费",
+          "publishedAt": "2026-12-08T20:41:32Z",
+          "published_at": "2026-12-08T20:41:32Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "120bc2dd",
+      "title": "产品更新：OfinTech Desk 2",
+      "title_en": "OfinTech Desk 2.0",
+      "url": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/ofintech-desk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Accounting workspace for computing based on yo",
+      "summary_zh": "Accounting workspace for computing based on yo",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "published_at": "2026-12-08T08:00:00Z",
+      "votes_count": 162,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "94",
+          "name": "Fintech",
+          "slug": "fintech"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "2291a6f7",
+      "title": "AI资讯更新：Evals by Agno",
+      "title_en": "Evals by Agnost AI",
+      "url": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/agnost-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Self-maintaining evals for your AI agents Full",
+      "summary_zh": "Self-maintaining evals for your AI agents Full",
+      "publishedAt": "2026-12-08T08:01:00Z",
+      "published_at": "2026-12-08T08:01:00Z",
+      "votes_count": 303,
+      "featured": true,
+      "topics": [
+        {
+          "id": "108",
+          "name": "Analytics",
+          "slug": "analytics"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "649a3d14",
+      "title": "产品更新：Concourse",
+      "title_en": "Concourse",
+      "url": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/concourse-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Build proactive finance AI agents on your data",
+      "summary_zh": "Build proactive finance AI agents on your data",
+      "publishedAt": "2026-12-08T08:01:00Z",
+      "published_at": "2026-12-08T08:01:00Z",
+      "votes_count": 234,
+      "featured": true,
+      "topics": [
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "611",
+          "name": "Finance",
+          "slug": "finance"
+        },
+        {
+          "id": "764",
+          "name": "Accounting",
+          "slug": "accounting"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "a70afc13",
+      "title": "产品更新：Buffy by Freebu",
+      "title_en": "Buffy by Freebuff",
+      "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your 100% free, unlimited personal AI assistan",
+      "summary_zh": "Your 100% free, unlimited personal AI assistan",
+      "publishedAt": "2026-12-08T08:01:00Z",
+      "published_at": "2026-12-08T08:01:00Z",
+      "votes_count": 221,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "1194",
+          "name": "Vibe coding",
+          "slug": "vibe-coding"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "8b7186b9",
+      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/515899.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515899.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长  12月1日，多家车企陆续公布11月销量成绩。在行业终端需求承压、市场竞争激烈的背景下，比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长，年内首次突破50万辆，创年内单月销量新高，位居中国车企销量榜首，整体走势稳中有进。1-11月累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。  纯电销量持续攀升，高端品牌加速向上 比亚迪王朝、海洋11月合计销售427512辆，元、宋、海狮等家族产品持续热销，覆盖多元用车需求，继续构成集团销量的基本盘。 高端品牌方面，方程豹11月销售50258辆，同比增长34.4%，年内首次突破5万辆；腾势销售15044辆，同比增长13.5%；仰望销售273辆。三大品牌合计销售65575辆，高端及个性化产品矩阵持续完善。11月，仰望U9 Xtreme在阿布扎比取得503.17公里/小时极速成绩，首款轿车鼎曜同步在阿布扎比全球首发，展现品牌向上的技术实力。  全球销量位居第四，海外市场持续增长 11月，比亚迪",
+      "summary_zh": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长  12月1日，多家车企陆续公布11月销量成绩。在行业终端需求承压、市场竞争激烈的背景下，比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长，年内首次突破50万辆，创年内单月销量新高，位居中国车企销量榜首，整体走势稳中有进。1-11月累计销售超412万辆，显示出强劲的市场号召力和品牌韧性，筑牢行业头部地位。  纯电销量持续攀升，高端品牌加速向上 比亚迪王朝、海洋11月合计销售427512辆，元、宋、海狮等家族产品持续热销，覆盖多元用车需求，继续构成集团销量的基本盘。 高端品牌方面，方程豹11月销售50258辆，同比增长34.4%，年内首次突破5万辆；腾势销售15044辆，同比增长13.5%；仰望销售273辆。三大品牌合计销售65575辆，高端及个性化产品矩阵持续完善。11月，仰望U9 Xtreme在阿布扎比取得503.17公里/小时极速成绩，首款轿车鼎曜同步在阿布扎比全球首发，展现品牌向上的技术实力。  全球销量位居第四，海外市场持续增长 11月，比亚迪",
+      "publishedAt": "2026-12-08T02:34:04Z",
+      "published_at": "2026-12-08T02:34:04Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "35d3093f",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/515904.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515904.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作  当地时间2026年12月2日，比亚迪董事长兼总裁王传福在布达佩斯与匈牙利总理毛焦尔·彼得（Péter Magyar）会面。双方围绕比亚迪在匈牙利的产业布局、本地化运营、供应链合作及未来发展规划等议题进行了交流，稳步推进匈牙利本地化发展。匈牙利副总理兼总理府部长鲁夫·巴林特（Bálint Ruff）、经济与能源部长卡皮塔尼·伊什特万（István Kapitány）、交通与投资部长维泰齐·达维德（Dávid Vitézy）出席会面。比亚迪执行副总裁李柯等陪同参加。  比亚迪高度重视匈牙利市场。多年来，公司坚持本地化经营，持续完善在匈牙利的产业布局，并依托技术创新、供应链建设和人才培养，为当地产业发展和就业创造贡献力量。 自2005年进入匈牙利市场以来，比亚迪从早期手机零部件业务起步，逐步形成覆盖商用车、乘用车、研发及欧洲总部的多元化产业布局。2017年起，比亚迪在科马罗姆生产电动巴士及卡车；2025年，公司在布达佩斯设立欧洲总部及研发中心；更值得关注的是，比亚迪与匈牙利政府携手推进赛格德工厂建设，规划年产能为30万辆。双方将",
+      "summary_zh": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作  当地时间2026年12月2日，比亚迪董事长兼总裁王传福在布达佩斯与匈牙利总理毛焦尔·彼得（Péter Magyar）会面。双方围绕比亚迪在匈牙利的产业布局、本地化运营、供应链合作及未来发展规划等议题进行了交流，稳步推进匈牙利本地化发展。匈牙利副总理兼总理府部长鲁夫·巴林特（Bálint Ruff）、经济与能源部长卡皮塔尼·伊什特万（István Kapitány）、交通与投资部长维泰齐·达维德（Dávid Vitézy）出席会面。比亚迪执行副总裁李柯等陪同参加。  比亚迪高度重视匈牙利市场。多年来，公司坚持本地化经营，持续完善在匈牙利的产业布局，并依托技术创新、供应链建设和人才培养，为当地产业发展和就业创造贡献力量。 自2005年进入匈牙利市场以来，比亚迪从早期手机零部件业务起步，逐步形成覆盖商用车、乘用车、研发及欧洲总部的多元化产业布局。2017年起，比亚迪在科马罗姆生产电动巴士及卡车；2025年，公司在布达佩斯设立欧洲总部及研发中心；更值得关注的是，比亚迪与匈牙利政府携手推进赛格德工厂建设，规划年产能为30万辆。双方将",
+      "publishedAt": "2026-12-08T02:39:47Z",
+      "published_at": "2026-12-08T02:39:47Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "cf3c0944",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515914.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更必须具备高频、快速、低成本的判断能力。这意味着，物理世界的快速决策，高度依赖高效的实时感知、理解与推理。 今日，OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide。作为 VLX 模型矩阵的最新成员，它的加入补齐了物理 AI 的关键一环：决策。至此，VLX 正式完成了从“感知、定位”到“决策、行动”的完整闭环。这不仅标志着 AI 决策模型从“纯文本交互”迈入“物理具身世界”，更意味着 OmAI联汇依托端侧流式多模态技术，构筑起物理世界的通用大脑底座，真正让物理 AI 实现了“从看见，到行动”的跨越。 不同于传统大模型“逐字生成文本”的慢动作，VLX-Decide 创新采用“直接打分”机制，单次计算即可完成最优解输出，将端侧决策延迟从2000 毫秒以上极限压降至 97",
+      "summary_zh": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide  当前，AI的演进正从内容生成与理解，大步迈向结构化的判断与任务决策。 而在真实的物理世界中，环境连续动态且算力资源受限，它不会因为模型正在推理而停止变化。机器人、无人机等智能设备面临的判断窗口往往只有几百毫秒，这让AI不仅要“看懂”环境，更必须具备高频、快速、低成本的判断能力。这意味着，物理世界的快速决策，高度依赖高效的实时感知、理解与推理。 今日，OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide。作为 VLX 模型矩阵的最新成员，它的加入补齐了物理 AI 的关键一环：决策。至此，VLX 正式完成了从“感知、定位”到“决策、行动”的完整闭环。这不仅标志着 AI 决策模型从“纯文本交互”迈入“物理具身世界”，更意味着 OmAI联汇依托端侧流式多模态技术，构筑起物理世界的通用大脑底座，真正让物理 AI 实现了“从看见，到行动”的跨越。 不同于传统大模型“逐字生成文本”的慢动作，VLX-Decide 创新采用“直接打分”机制，单次计算即可完成最优解输出，将端侧决策延迟从2000 毫秒以上极限压降至 97",
+      "publishedAt": "2026-12-08T02:50:12Z",
+      "published_at": "2026-12-08T02:50:12Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "baddc7ce",
+      "title": "千问创作上线HappyWan，首次生",
+      "title_en": "千问创作上线HappyWan，首次生成限时免费",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "千问创作上线HappyWan，首次生成限时免费",
+      "summary_zh": "千问创作上线HappyWan，首次生成限时免费",
+      "publishedAt": "2026-12-08T20:41:32Z",
+      "published_at": "2026-12-08T20:41:32Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
