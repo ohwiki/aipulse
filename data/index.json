@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T22:01:53Z",
-  "generatedAt": "2026-12-07T22:01:53Z",
+  "generated_at": "2026-12-08T06:48:24Z",
+  "generatedAt": "2026-12-08T06:48:24Z",
   "count": 210,
   "total": 210,
   "entries": [
     {
       "date": "2026-12-08",
-      "generated_at": "2026-12-07T22:01:53Z",
-      "generatedAt": "2026-12-07T22:01:53Z",
+      "generated_at": "2026-12-08T06:48:24Z",
+      "generatedAt": "2026-12-08T06:48:24Z",
       "total": 7,
       "sectionCount": 2,
       "highlights": [
@@ -28,7 +28,7 @@
           "summary_zh": "All your customer-facing tools in one place Yo",
           "publishedAt": "2026-12-07T08:01:00Z",
           "published_at": "2026-12-07T08:01:00Z",
-          "votes_count": 227,
+          "votes_count": 256,
           "featured": true,
           "topics": [
             {
@@ -66,7 +66,7 @@
           "summary_zh": "Faster live voice AI and speech translation in",
           "publishedAt": "2026-12-07T08:01:00Z",
           "published_at": "2026-12-07T08:01:00Z",
-          "votes_count": 194,
+          "votes_count": 219,
           "featured": true,
           "topics": [
             {
@@ -78,44 +78,39 @@
           "score_details": null
         },
         {
-          "id": "6c03155e",
-          "title": "产品更新：OpenPencil",
-          "title_en": "OpenPencil",
-          "url": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "ad8f8698",
+          "title": "产品更新：Human Context M",
+          "title_en": "Human Context MCP",
+          "url": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/openpencil-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/socialprofiler?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Open-source, self-hostable Figma-compatible de",
-          "summary_zh": "Open-source, self-hostable Figma-compatible de",
+          "summary": "Insights & icebreakers for every contact from",
+          "summary_zh": "Insights & icebreakers for every contact from",
           "publishedAt": "2026-12-07T08:01:00Z",
           "published_at": "2026-12-07T08:01:00Z",
-          "votes_count": 176,
+          "votes_count": 218,
           "featured": true,
           "topics": [
             {
-              "id": "44",
-              "name": "Design Tools",
-              "slug": "design-tools"
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
             },
             {
-              "id": "89",
-              "name": "Open Source",
-              "slug": "open-source"
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
             },
             {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "272",
-              "name": "GitHub",
-              "slug": "github"
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
             }
           ],
           "score_details": null
