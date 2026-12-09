@@ -1,9 +1,127 @@
 {
-  "generated_at": "2026-12-09T04:55:11Z",
-  "generatedAt": "2026-12-09T04:55:11Z",
-  "count": 211,
-  "total": 211,
+  "generated_at": "2026-12-09T23:36:02Z",
+  "generatedAt": "2026-12-09T23:36:02Z",
+  "count": 212,
+  "total": 212,
   "entries": [
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-09T23:36:02Z",
+      "generatedAt": "2026-12-09T23:36:02Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "aae70a50",
+          "title": "产品更新：Solid",
+          "title_en": "Solid",
+          "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Autonomymaxxing your business. Start autonomym",
+          "summary_zh": "Autonomymaxxing your business. Start autonomym",
+          "publishedAt": "2026-12-09T08:01:00Z",
+          "published_at": "2026-12-09T08:01:00Z",
+          "votes_count": 273,
+          "featured": true,
+          "topics": [
+            {
+              "id": "279",
+              "name": "YouTube",
+              "slug": "youtube"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "1b8eca5e",
+          "title": "AI资讯更新：Switch AI",
+          "title_en": "Switch AI",
+          "url": "https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/switch-11?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Your AI agents are now teammates in Slack or T",
+          "summary_zh": "Your AI agents are now teammates in Slack or T",
+          "publishedAt": "2026-12-09T08:01:00Z",
+          "published_at": "2026-12-09T08:01:00Z",
+          "votes_count": 254,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "6807c92f",
+          "title": "产品更新：Viktor Jobs",
+          "title_en": "Viktor Jobs",
+          "url": "https://www.producthunt.com/products/viktor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/viktor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Delegate outcomes, not tasks Hand Viktor, your",
+          "summary_zh": "Delegate outcomes, not tasks Hand Viktor, your",
+          "publishedAt": "2026-12-09T08:01:00Z",
+          "published_at": "2026-12-09T08:01:00Z",
+          "votes_count": 223,
+          "featured": true,
+          "topics": [
+            {
+              "id": "22",
+              "name": "Slack",
+              "slug": "slack"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "generated_at": "2026-12-09T04:55:11Z",
