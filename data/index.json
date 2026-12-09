@@ -1,16 +1,54 @@
 {
-  "generated_at": "2026-12-08T20:42:06Z",
-  "generatedAt": "2026-12-08T20:42:06Z",
+  "generated_at": "2026-12-09T04:55:11Z",
+  "generatedAt": "2026-12-09T04:55:11Z",
   "count": 211,
   "total": 211,
   "entries": [
     {
       "date": "2026-12-09",
-      "generated_at": "2026-12-08T20:42:06Z",
-      "generatedAt": "2026-12-08T20:42:06Z",
+      "generated_at": "2026-12-09T04:55:11Z",
+      "generatedAt": "2026-12-09T04:55:11Z",
       "total": 8,
       "sectionCount": 2,
       "highlights": [
+        {
+          "id": "a70afc13",
+          "title": "产品更新：Buffy by Freebu",
+          "title_en": "Buffy by Freebuff",
+          "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Your 100% free, unlimited personal AI assistan",
+          "summary_zh": "Your 100% free, unlimited personal AI assistan",
+          "publishedAt": "2026-12-08T08:01:00Z",
+          "published_at": "2026-12-08T08:01:00Z",
+          "votes_count": 371,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "1194",
+              "name": "Vibe coding",
+              "slug": "vibe-coding"
+            }
+          ],
+          "score_details": null
+        },
         {
           "id": "2291a6f7",
           "title": "AI资讯更新：Evals by Agno",
@@ -28,7 +66,7 @@
           "summary_zh": "Self-maintaining evals for your AI agents Full",
           "publishedAt": "2026-12-08T08:01:00Z",
           "published_at": "2026-12-08T08:01:00Z",
-          "votes_count": 303,
+          "votes_count": 351,
           "featured": true,
           "topics": [
             {
@@ -66,7 +104,7 @@
           "summary_zh": "Build proactive finance AI agents on your data",
           "publishedAt": "2026-12-08T08:01:00Z",
           "published_at": "2026-12-08T08:01:00Z",
-          "votes_count": 234,
+          "votes_count": 283,
           "featured": true,
           "topics": [
             {
@@ -83,44 +121,6 @@
               "id": "764",
               "name": "Accounting",
               "slug": "accounting"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "a70afc13",
-          "title": "产品更新：Buffy by Freebu",
-          "title_en": "Buffy by Freebuff",
-          "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Your 100% free, unlimited personal AI assistan",
-          "summary_zh": "Your 100% free, unlimited personal AI assistan",
-          "publishedAt": "2026-12-08T08:01:00Z",
-          "published_at": "2026-12-08T08:01:00Z",
-          "votes_count": 221,
-          "featured": true,
-          "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "1194",
-              "name": "Vibe coding",
-              "slug": "vibe-coding"
             }
           ],
           "score_details": null
