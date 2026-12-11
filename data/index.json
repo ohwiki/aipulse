@@ -1,128 +1,80 @@
 {
-  "generated_at": "2026-12-11T01:47:30Z",
-  "generatedAt": "2026-12-11T01:47:30Z",
+  "generated_at": "2026-12-11T10:27:32Z",
+  "generatedAt": "2026-12-11T10:27:32Z",
   "count": 213,
   "total": 213,
   "entries": [
     {
       "date": "2026-12-11",
-      "generated_at": "2026-12-11T01:47:30Z",
-      "generatedAt": "2026-12-11T01:47:30Z",
-      "total": 8,
-      "sectionCount": 2,
+      "generated_at": "2026-12-11T10:27:32Z",
+      "generatedAt": "2026-12-11T10:27:32Z",
+      "total": 4,
+      "sectionCount": 1,
       "highlights": [
         {
-          "id": "b3294c09",
-          "title": "产品更新：Kilo Desktop",
-          "title_en": "Kilo Desktop",
-          "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "9a65a043",
+          "title": "33B大模型装进一张游戏显卡：北大与",
+          "title_en": "33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Run coding agents side by side in one window T",
-          "summary_zh": "Run coding agents side by side in one window T",
-          "publishedAt": "2026-12-10T08:01:00Z",
-          "published_at": "2026-12-10T08:01:00Z",
-          "votes_count": 351,
-          "featured": true,
-          "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "89",
-              "name": "Open Source",
-              "slug": "open-source"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer",
+          "summary_zh": "33B大模型装进一张游戏显卡：北大与阿里开源流式音视频生成加速框架SparkStreamer",
+          "publishedAt": "2026-12-11T10:26:23Z",
+          "published_at": "2026-12-11T10:26:23Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "ee3bf8f4",
-          "title": "产品更新：Bond",
-          "title_en": "Bond",
-          "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "5dbeb487",
+          "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516452.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "The AI manager for your work Never worry about",
-          "summary_zh": "The AI manager for your work Never worry about",
-          "publishedAt": "2026-12-10T08:01:00Z",
-          "published_at": "2026-12-10T08:01:00Z",
-          "votes_count": 315,
-          "featured": true,
-          "topics": [
-            {
-              "id": "39",
-              "name": "Email",
-              "slug": "email"
-            },
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516452.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "通用智能正在从屏幕走向物理世界  编辑部 整理自 MEET2027 量子位 | 公众号 QbitAI 当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空间走向物理世界。 但物理世界不会等待AI完成思考，目标在移动、环境在变化，风险也在实时发生。 如何让AI在有限的端侧算力下，持续感知环境、快速决策并实时执行，成为物理AI规模化落地的关键。 在本次量子位MEET2027智能未来大会上，OmAI联汇CEO兼首席科学家赵天成给出了一个明确的行业判断：  物理AI是通用智能的下一个主战场，流式多模态与分层大脑架构是实现「一脑多形」的关键。  这一判断背后，是物理AI对模型能力与大脑架构的重新定义。 通过分层大脑架构与流式多模态模型的结合，通用智能有望实现跨本体泛化，进一步释放物理世界的产业价值。 围绕这一技术路径，赵天成基于VLX端侧流式多模态矩阵从四个层面展开了系统拆解—— 在模型层面，将世界模型划分为环境世界模型和决策模型两大类，分别聚焦物理空间重建与空间决策。 在架构层面，System 2、System 1、System 0三层大脑架构，分别承担0.1",
+          "summary_zh": "通用智能正在从屏幕走向物理世界  编辑部 整理自 MEET2027 量子位 | 公众号 QbitAI 当大模型在云端不断攻克复杂的数学、编程难题，通用智能的另一条演进路径也在加速：从数字空间走向物理世界。 但物理世界不会等待AI完成思考，目标在移动、环境在变化，风险也在实时发生。 如何让AI在有限的端侧算力下，持续感知环境、快速决策并实时执行，成为物理AI规模化落地的关键。 在本次量子位MEET2027智能未来大会上，OmAI联汇CEO兼首席科学家赵天成给出了一个明确的行业判断：  物理AI是通用智能的下一个主战场，流式多模态与分层大脑架构是实现「一脑多形」的关键。  这一判断背后，是物理AI对模型能力与大脑架构的重新定义。 通过分层大脑架构与流式多模态模型的结合，通用智能有望实现跨本体泛化，进一步释放物理世界的产业价值。 围绕这一技术路径，赵天成基于VLX端侧流式多模态矩阵从四个层面展开了系统拆解—— 在模型层面，将世界模型划分为环境世界模型和决策模型两大类，分别聚焦物理空间重建与空间决策。 在架构层面，System 2、System 1、System 0三层大脑架构，分别承担0.1",
+          "publishedAt": "2026-12-11T01:35:42Z",
+          "published_at": "2026-12-11T01:35:42Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "b314a8d4",
-          "title": "产品更新：AI Search Conso",
-          "title_en": "AI Search Console by Writesonic",
-          "url": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "584f50b5",
+          "title": "开源社区骂开了！****“开源模型下载要实名登记”",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516434.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Search Console for ChatGPT: from mention to co",
-          "summary_zh": "Search Console for ChatGPT: from mention to co",
-          "publishedAt": "2026-12-10T08:01:00Z",
-          "published_at": "2026-12-10T08:01:00Z",
-          "votes_count": 196,
-          "featured": true,
-          "topics": [
-            {
-              "id": "108",
-              "name": "Analytics",
-              "slug": "analytics"
-            },
-            {
-              "id": "164",
-              "name": "Marketing",
-              "slug": "marketing"
-            },
-            {
-              "id": "231",
-              "name": "SEO",
-              "slug": "seo"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516434.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "“抓紧时间囤模型”  🙂一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了？！ 美国国会刚刚联合提出一项名为TRACE Act的法案，要求Hugging Face、GitHub等平台对上传和下载特定开源AI模型的用户实行实名登记， 一众前沿开源大模型们赫然在列。 除了登记个人身份，平台还得记录每次上传、下载模型的时间、IP地址和具体模型…… 你就说无语不无语吧（呵呵，献上一个清晨的蜜汁微笑.jpg）  消息一出，海外开源社区炸锅了。 Reddit上，开发者们已经不无嘲讽地给Hugging Face的潜在替代品起起了名字。 Hugging Pirate和Pirate Face，哪个更好听？ Hugging Face的联合创始人兼CEO Clément Delangue也第一时间公开呼吁大家为开源AI发声。  以及不少海外网友已经开始研究换个地方下载了。 比如，中国的魔搭社区（ModelScope）。  不只管原版模型，量化、蒸馏、微调也在列 整份法案草案共11页，核心思路是将金融行业的KYC（Know Your Customer，了解你的客户）机制引入AI模型分发领域。 虽然",
+          "summary_zh": "“抓紧时间囤模型”  🙂一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了？！ 美国国会刚刚联合提出一项名为TRACE Act的法案，要求Hugging Face、GitHub等平台对上传和下载特定开源AI模型的用户实行实名登记， 一众前沿开源大模型们赫然在列。 除了登记个人身份，平台还得记录每次上传、下载模型的时间、IP地址和具体模型…… 你就说无语不无语吧（呵呵，献上一个清晨的蜜汁微笑.jpg）  消息一出，海外开源社区炸锅了。 Reddit上，开发者们已经不无嘲讽地给Hugging Face的潜在替代品起起了名字。 Hugging Pirate和Pirate Face，哪个更好听？ Hugging Face的联合创始人兼CEO Clément Delangue也第一时间公开呼吁大家为开源AI发声。  以及不少海外网友已经开始研究换个地方下载了。 比如，中国的魔搭社区（ModelScope）。  不只管原版模型，量化、蒸馏、微调也在列 整份法案草案共11页，核心思路是将金融行业的KYC（Know Your Customer，了解你的客户）机制引入AI模型分发领域。 虽然",
+          "publishedAt": "2026-12-11T00:26:16Z",
+          "published_at": "2026-12-11T00:26:16Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
