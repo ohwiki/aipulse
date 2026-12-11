@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-10T08:55:42Z",
-  "generatedAt": "2026-12-10T08:55:42Z",
-  "count": 212,
-  "total": 212,
+  "generated_at": "2026-12-11T01:47:30Z",
+  "generatedAt": "2026-12-11T01:47:30Z",
+  "count": 213,
+  "total": 213,
   "entries": [
+    {
+      "date": "2026-12-11",
+      "generated_at": "2026-12-11T01:47:30Z",
+      "generatedAt": "2026-12-11T01:47:30Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "b3294c09",
+          "title": "产品更新：Kilo Desktop",
+          "title_en": "Kilo Desktop",
+          "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Run coding agents side by side in one window T",
+          "summary_zh": "Run coding agents side by side in one window T",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 351,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ee3bf8f4",
+          "title": "产品更新：Bond",
+          "title_en": "Bond",
+          "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The AI manager for your work Never worry about",
+          "summary_zh": "The AI manager for your work Never worry about",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 315,
+          "featured": true,
+          "topics": [
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b314a8d4",
+          "title": "产品更新：AI Search Conso",
+          "title_en": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Search Console for ChatGPT: from mention to co",
+          "summary_zh": "Search Console for ChatGPT: from mention to co",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 196,
+          "featured": true,
+          "topics": [
+            {
+              "id": "108",
+              "name": "Analytics",
+              "slug": "analytics"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "231",
+              "name": "SEO",
+              "slug": "seo"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "generated_at": "2026-12-10T08:55:42Z",

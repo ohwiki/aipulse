@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:47:30Z",
+  "generatedAt": "2026-12-11T01:47:30Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "b3294c09",
+          "title": "产品更新：Kilo Desktop",
+          "title_en": "Kilo Desktop",
+          "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Run coding agents side by side in one window T",
+          "summary_zh": "Run coding agents side by side in one window T",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 351,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ee3bf8f4",
+          "title": "产品更新：Bond",
+          "title_en": "Bond",
+          "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "The AI manager for your work Never worry about",
+          "summary_zh": "The AI manager for your work Never worry about",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 315,
+          "featured": true,
+          "topics": [
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b314a8d4",
+          "title": "产品更新：AI Search Conso",
+          "title_en": "AI Search Console by Writesonic",
+          "url": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Search Console for ChatGPT: from mention to co",
+          "summary_zh": "Search Console for ChatGPT: from mention to co",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 196,
+          "featured": true,
+          "topics": [
+            {
+              "id": "108",
+              "name": "Analytics",
+              "slug": "analytics"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "231",
+              "name": "SEO",
+              "slug": "seo"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "7f98b2ad",
+          "title": "产品更新：Tavus PAL Porta",
+          "title_en": "Tavus PAL Portal",
+          "url": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "In-person AI kiosk that talks, listens and tak",
+          "summary_zh": "In-person AI kiosk that talks, listens and tak",
+          "publishedAt": "2026-12-10T08:01:00Z",
+          "published_at": "2026-12-10T08:01:00Z",
+          "votes_count": 131,
+          "featured": true,
+          "topics": [
+            {
+              "id": "123",
+              "name": "Customer Communication",
+              "slug": "customer-communication"
+            },
+            {
+              "id": "125",
+              "name": "Hardware",
+              "slug": "hardware"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "c9e1fcbb",
+          "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516244.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516244.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.  一周之内，一家清华系国产具身大脑公司，接连打穿了两张国际顶尖机器人评测榜单。 12月9日，千诀科技研发的机器人操作智能体PoliAct-CA1，以49.81%的综合成绩直接登顶国际机器人记忆泛化评测RoboMME-Plus官网总榜。    这可是具身智能圈出了名难啃的评测，由密歇根大学与斯坦福大学团队联合推出。 不少曾经在其他榜单拿过90%左右成功率的前沿AI模型，在这里，成绩直接跌到了个位数。 千诀却在时间记忆、物体记忆、动作模仿三大核心类别里包揽第一，16项具体任务中，14项杀入前三。 而就在一周前，千诀的PoliAct1-Preview才以75.7%的成功率，拿下了英伟达与INSAIT联合推出的机器人长程操作评测LADDER-Lite最高公开成绩。 但LADDER-Lite考的是长程执行，看机器人能不能把一件步骤繁琐的活儿从头干到尾。 RoboMME-Plus则把难度系数拉高：环境变了、操作工具换了，甚至连任务规则都临时改了，看机器人还能否把以前攒下的经验用上。    从长程执行到记忆泛化，千诀连续攻克两个维",
+          "summary_zh": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.  一周之内，一家清华系国产具身大脑公司，接连打穿了两张国际顶尖机器人评测榜单。 12月9日，千诀科技研发的机器人操作智能体PoliAct-CA1，以49.81%的综合成绩直接登顶国际机器人记忆泛化评测RoboMME-Plus官网总榜。    这可是具身智能圈出了名难啃的评测，由密歇根大学与斯坦福大学团队联合推出。 不少曾经在其他榜单拿过90%左右成功率的前沿AI模型，在这里，成绩直接跌到了个位数。 千诀却在时间记忆、物体记忆、动作模仿三大核心类别里包揽第一，16项具体任务中，14项杀入前三。 而就在一周前，千诀的PoliAct1-Preview才以75.7%的成功率，拿下了英伟达与INSAIT联合推出的机器人长程操作评测LADDER-Lite最高公开成绩。 但LADDER-Lite考的是长程执行，看机器人能不能把一件步骤繁琐的活儿从头干到尾。 RoboMME-Plus则把难度系数拉高：环境变了、操作工具换了，甚至连任务规则都临时改了，看机器人还能否把以前攒下的经验用上。    从长程执行到记忆泛化，千诀连续攻克两个维",
+          "publishedAt": "2026-12-10T03:56:41Z",
+          "published_at": "2026-12-10T03:56:41Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "b125bbb3",
+          "title": "破译Astra级通用具身能力密码，邱",
+          "title_en": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+          "summary_zh": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+          "publishedAt": "2026-12-11T01:46:47Z",
+          "published_at": "2026-12-11T01:46:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "4e2c87d4",
+          "title": "罕见！Anthropic CEO承认",
+          "title_en": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+          "summary_zh": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+          "publishedAt": "2026-12-11T01:46:47Z",
+          "published_at": "2026-12-11T01:46:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "7d301060",
+          "title": "具身智能竞争换挡！行业还在卷参数，这",
+          "title_en": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+          "summary_zh": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+          "publishedAt": "2026-12-11T01:46:47Z",
+          "published_at": "2026-12-11T01:46:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "b3294c09",
+      "title": "产品更新：Kilo Desktop",
+      "title_en": "Kilo Desktop",
+      "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Run coding agents side by side in one window T",
+      "summary_zh": "Run coding agents side by side in one window T",
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "published_at": "2026-12-10T08:01:00Z",
+      "votes_count": 351,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ee3bf8f4",
+      "title": "产品更新：Bond",
+      "title_en": "Bond",
+      "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "The AI manager for your work Never worry about",
+      "summary_zh": "The AI manager for your work Never worry about",
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "published_at": "2026-12-10T08:01:00Z",
+      "votes_count": 315,
+      "featured": true,
+      "topics": [
+        {
+          "id": "39",
+          "name": "Email",
+          "slug": "email"
+        },
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "b314a8d4",
+      "title": "产品更新：AI Search Conso",
+      "title_en": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/writesonic-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Search Console for ChatGPT: from mention to co",
+      "summary_zh": "Search Console for ChatGPT: from mention to co",
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "published_at": "2026-12-10T08:01:00Z",
+      "votes_count": 196,
+      "featured": true,
+      "topics": [
+        {
+          "id": "108",
+          "name": "Analytics",
+          "slug": "analytics"
+        },
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "231",
+          "name": "SEO",
+          "slug": "seo"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "7f98b2ad",
+      "title": "产品更新：Tavus PAL Porta",
+      "title_en": "Tavus PAL Portal",
+      "url": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/tavus?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "In-person AI kiosk that talks, listens and tak",
+      "summary_zh": "In-person AI kiosk that talks, listens and tak",
+      "publishedAt": "2026-12-10T08:01:00Z",
+      "published_at": "2026-12-10T08:01:00Z",
+      "votes_count": 131,
+      "featured": true,
+      "topics": [
+        {
+          "id": "123",
+          "name": "Customer Communication",
+          "slug": "customer-communication"
+        },
+        {
+          "id": "125",
+          "name": "Hardware",
+          "slug": "hardware"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "c9e1fcbb",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516244.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.  一周之内，一家清华系国产具身大脑公司，接连打穿了两张国际顶尖机器人评测榜单。 12月9日，千诀科技研发的机器人操作智能体PoliAct-CA1，以49.81%的综合成绩直接登顶国际机器人记忆泛化评测RoboMME-Plus官网总榜。    这可是具身智能圈出了名难啃的评测，由密歇根大学与斯坦福大学团队联合推出。 不少曾经在其他榜单拿过90%左右成功率的前沿AI模型，在这里，成绩直接跌到了个位数。 千诀却在时间记忆、物体记忆、动作模仿三大核心类别里包揽第一，16项具体任务中，14项杀入前三。 而就在一周前，千诀的PoliAct1-Preview才以75.7%的成功率，拿下了英伟达与INSAIT联合推出的机器人长程操作评测LADDER-Lite最高公开成绩。 但LADDER-Lite考的是长程执行，看机器人能不能把一件步骤繁琐的活儿从头干到尾。 RoboMME-Plus则把难度系数拉高：环境变了、操作工具换了，甚至连任务规则都临时改了，看机器人还能否把以前攒下的经验用上。    从长程执行到记忆泛化，千诀连续攻克两个维",
+      "summary_zh": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.  一周之内，一家清华系国产具身大脑公司，接连打穿了两张国际顶尖机器人评测榜单。 12月9日，千诀科技研发的机器人操作智能体PoliAct-CA1，以49.81%的综合成绩直接登顶国际机器人记忆泛化评测RoboMME-Plus官网总榜。    这可是具身智能圈出了名难啃的评测，由密歇根大学与斯坦福大学团队联合推出。 不少曾经在其他榜单拿过90%左右成功率的前沿AI模型，在这里，成绩直接跌到了个位数。 千诀却在时间记忆、物体记忆、动作模仿三大核心类别里包揽第一，16项具体任务中，14项杀入前三。 而就在一周前，千诀的PoliAct1-Preview才以75.7%的成功率，拿下了英伟达与INSAIT联合推出的机器人长程操作评测LADDER-Lite最高公开成绩。 但LADDER-Lite考的是长程执行，看机器人能不能把一件步骤繁琐的活儿从头干到尾。 RoboMME-Plus则把难度系数拉高：环境变了、操作工具换了，甚至连任务规则都临时改了，看机器人还能否把以前攒下的经验用上。    从长程执行到记忆泛化，千诀连续攻克两个维",
+      "publishedAt": "2026-12-10T03:56:41Z",
+      "published_at": "2026-12-10T03:56:41Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "b125bbb3",
+      "title": "破译Astra级通用具身能力密码，邱",
+      "title_en": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+      "summary_zh": "破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署",
+      "publishedAt": "2026-12-11T01:46:47Z",
+      "published_at": "2026-12-11T01:46:47Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "4e2c87d4",
+      "title": "罕见！Anthropic CEO承认",
+      "title_en": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+      "summary_zh": "罕见！Anthropic CEO承认亲手批准盗版，出版商索赔一亿美金",
+      "publishedAt": "2026-12-11T01:46:47Z",
+      "published_at": "2026-12-11T01:46:47Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "7d301060",
+      "title": "具身智能竞争换挡！行业还在卷参数，这",
+      "title_en": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+      "summary_zh": "具身智能竞争换挡！行业还在卷参数，这家公司已将目标转向「技能规模化」",
+      "publishedAt": "2026-12-11T01:46:47Z",
+      "published_at": "2026-12-11T01:46:47Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
