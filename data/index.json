@@ -1,128 +1,80 @@
 {
-  "generated_at": "2026-12-12T01:45:00Z",
-  "generatedAt": "2026-12-12T01:45:00Z",
+  "generated_at": "2026-12-12T10:38:34Z",
+  "generatedAt": "2026-12-12T10:38:34Z",
   "count": 214,
   "total": 214,
   "entries": [
     {
       "date": "2026-12-12",
-      "generated_at": "2026-12-12T01:45:00Z",
-      "generatedAt": "2026-12-12T01:45:00Z",
-      "total": 8,
-      "sectionCount": 2,
+      "generated_at": "2026-12-12T10:38:34Z",
+      "generatedAt": "2026-12-12T10:38:34Z",
+      "total": 4,
+      "sectionCount": 1,
       "highlights": [
         {
-          "id": "bddad34f",
-          "title": "产品更新：Altertable.ai",
-          "title_en": "Altertable.ai",
-          "url": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "ab1b81d4",
+          "title": "MolReJev：如何让决策模型利用",
+          "title_en": "MolReJev：如何让决策模型利用实验示例做分子预测？",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "The agentic platform that puts your company da",
-          "summary_zh": "The agentic platform that puts your company da",
-          "publishedAt": "2026-12-11T08:01:00Z",
-          "published_at": "2026-12-11T08:01:00Z",
-          "votes_count": 313,
-          "featured": true,
-          "topics": [
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "772",
-              "name": "Database",
-              "slug": "database"
-            },
-            {
-              "id": "778",
-              "name": "SDK",
-              "slug": "sdk"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "MolReJev：如何让决策模型利用实验示例做分子预测？",
+          "summary_zh": "MolReJev：如何让决策模型利用实验示例做分子预测？",
+          "publishedAt": "2026-12-12T10:37:34Z",
+          "published_at": "2026-12-12T10:37:34Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "dd71eb86",
-          "title": "产品更新：Claude Duet",
-          "title_en": "Claude Duet",
-          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "414b313d",
+          "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516661.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Proactive AI agent for work Make room for your",
-          "summary_zh": "Proactive AI agent for work Make room for your",
-          "publishedAt": "2026-12-11T08:01:00Z",
-          "published_at": "2026-12-11T08:01:00Z",
-          "votes_count": 298,
-          "featured": true,
-          "topics": [
-            {
-              "id": "60",
-              "name": "Messaging",
-              "slug": "messaging"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "342",
-              "name": "Bots",
-              "slug": "bots"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516661.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "两款语音模型，一并放送  henry 发自 凹非寺  量子位 | 公众号 QbitAI 我们美国「豆包」，有他自己的节奏！ 就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音文件转写和实时语音转录），以及DeepMind的新分子生物学模型AlphaFold Kinome。  先说一个我个人最关心的，也是最直观的升级： YouTube最恶心的自动字幕，从今天起已经开始（包括Shorts）由新模型生成，大快人心！ 生产力方面，Gemini Transcribe 1单次最长支持8小时音频，播客、访谈、长会议记录都能直接丢进去，不用再切成一段段处理。 价格上，一小时录音转录也只消0.19美元（约合人民币1.4元）。 不仅比上一代便宜了近37%、速度还快了30%。 主打实时语音和电话流的Live 1也直接站上了Voice Arena流式榜第1。  对于国内家人们，两款模型都原生支持普通话和粤语。据透露，普通话",
+          "summary_zh": "两款语音模型，一并放送  henry 发自 凹非寺  量子位 | 公众号 QbitAI 我们美国「豆包」，有他自己的节奏！ 就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音文件转写和实时语音转录），以及DeepMind的新分子生物学模型AlphaFold Kinome。  先说一个我个人最关心的，也是最直观的升级： YouTube最恶心的自动字幕，从今天起已经开始（包括Shorts）由新模型生成，大快人心！ 生产力方面，Gemini Transcribe 1单次最长支持8小时音频，播客、访谈、长会议记录都能直接丢进去，不用再切成一段段处理。 价格上，一小时录音转录也只消0.19美元（约合人民币1.4元）。 不仅比上一代便宜了近37%、速度还快了30%。 主打实时语音和电话流的Live 1也直接站上了Voice Arena流式榜第1。  对于国内家人们，两款模型都原生支持普通话和粤语。据透露，普通话",
+          "publishedAt": "2026-12-11T14:12:47Z",
+          "published_at": "2026-12-11T14:12:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "eeb2a144",
-          "title": "AI资讯更新：Nico",
-          "title_en": "Nico",
-          "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "81c896ac",
+          "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516571.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "AI desktop buddy. Share your screen, talk abou",
-          "summary_zh": "AI desktop buddy. Share your screen, talk abou",
-          "publishedAt": "2026-12-11T08:01:00Z",
-          "published_at": "2026-12-11T08:01:00Z",
-          "votes_count": 233,
-          "featured": true,
-          "topics": [
-            {
-              "id": "19",
-              "name": "Mac",
-              "slug": "mac"
-            },
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516571.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "SenseNova Realita  AI生成视频这事儿，现在都已经可以边播边改了！ 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的。 而我们一开始交给AI的，也就只有一张照片。     视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 更有意思的是，在她说话的过程中，我们还能随时给AI发去新的动作指令—— 让她打个招呼，她就抬起手挥一挥；让她比个心，她也能在镜头前做出相应的动作。 整个过程不需要停下来重新生成视频，画面可以接着往下播，颇有种在屏幕另一端跟人视频聊天的感觉。 而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API。     据了解，这次的新模型可以做到24fps实时视频生成，动作指令最快每0.7秒更新一次。 而且，在商汤的长时生成测试中，仅在开场进行一次初始化，模型就能连续稳定生成超过24小时，人物的长相、穿着以及背景环境仍能保持高度一致。 甚至，画面中的",
+          "summary_zh": "SenseNova Realita  AI生成视频这事儿，现在都已经可以边播边改了！ 就比如下面这段视频，坐在咖啡厅里的小姐姐，从开口说话到做各种肢体动作，都是AI实时生成的。 而我们一开始交给AI的，也就只有一张照片。     视频地址： https://mp.weixin.qq.com/s/vKaHYWAEEVmQquNjZESFgA 更有意思的是，在她说话的过程中，我们还能随时给AI发去新的动作指令—— 让她打个招呼，她就抬起手挥一挥；让她比个心，她也能在镜头前做出相应的动作。 整个过程不需要停下来重新生成视频，画面可以接着往下播，颇有种在屏幕另一端跟人视频聊天的感觉。 而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API。     据了解，这次的新模型可以做到24fps实时视频生成，动作指令最快每0.7秒更新一次。 而且，在商汤的长时生成测试中，仅在开场进行一次初始化，模型就能连续稳定生成超过24小时，人物的长相、穿着以及背景环境仍能保持高度一致。 甚至，画面中的",
+          "publishedAt": "2026-12-11T13:53:48Z",
+          "published_at": "2026-12-11T13:53:48Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
