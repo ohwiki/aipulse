@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:45:00Z",
+  "generatedAt": "2026-12-12T01:45:00Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "bddad34f",
+          "title": "产品更新：Altertable.ai",
+          "title_en": "Altertable.ai",
+          "url": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "The agentic platform that puts your company da",
+          "summary_zh": "The agentic platform that puts your company da",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 313,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "772",
+              "name": "Database",
+              "slug": "database"
+            },
+            {
+              "id": "778",
+              "name": "SDK",
+              "slug": "sdk"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Duet",
+          "title_en": "Claude Duet",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Proactive AI agent for work Make room for your",
+          "summary_zh": "Proactive AI agent for work Make room for your",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 298,
+          "featured": true,
+          "topics": [
+            {
+              "id": "60",
+              "name": "Messaging",
+              "slug": "messaging"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "342",
+              "name": "Bots",
+              "slug": "bots"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "eeb2a144",
+          "title": "AI资讯更新：Nico",
+          "title_en": "Nico",
+          "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "AI desktop buddy. Share your screen, talk abou",
+          "summary_zh": "AI desktop buddy. Share your screen, talk abou",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 233,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "a1c47058",
+          "title": "产品更新：Claude Explore",
+          "title_en": "Claude Explore",
+          "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Find, remix, and share what people make with C",
+          "summary_zh": "Find, remix, and share what people make with C",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 181,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "470",
+              "name": "No-Code",
+              "slug": "no-code"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "9844160b",
+          "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516501.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516501.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域  12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000 Gen2智能工作站等新品，系统展示企业从AI能力建设到业务价值转化的完整路径。  当前，智能体正在加速进入全球产业现场。企业关注的重点，正从“AI能做什么”，转向“AI如何真正进入业务、稳定执行并持续创造价值”。当AI进入研发、客服、营销、办公、运维和业务流程，企业面对的已不只是模型能力问题，而是系统能力问题：AI能否进入核心经营系统，智能体能否稳定执行，Token消耗能否被管理，最终又能否转化为可衡量的业务价值。 01 智企进化路径 在GITEX进一步展开 这是超聚变继2026国际探索者大会之后，对“智企”业务逻辑的又一次延展。超聚变提出“智企是智能体时代企业的必然进化”，并指出智企建设需要",
+          "summary_zh": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域  12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000 Gen2智能工作站等新品，系统展示企业从AI能力建设到业务价值转化的完整路径。  当前，智能体正在加速进入全球产业现场。企业关注的重点，正从“AI能做什么”，转向“AI如何真正进入业务、稳定执行并持续创造价值”。当AI进入研发、客服、营销、办公、运维和业务流程，企业面对的已不只是模型能力问题，而是系统能力问题：AI能否进入核心经营系统，智能体能否稳定执行，Token消耗能否被管理，最终又能否转化为可衡量的业务价值。 01 智企进化路径 在GITEX进一步展开 这是超聚变继2026国际探索者大会之后，对“智企”业务逻辑的又一次延展。超聚变提出“智企是智能体时代企业的必然进化”，并指出智企建设需要",
+          "publishedAt": "2026-12-11T02:35:21Z",
+          "published_at": "2026-12-11T02:35:21Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "67f42c73",
+          "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516515.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516515.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "接入1.5万插件  唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体Claude Duet全面结束研究预览（Research Preview），向Pro、Max、Ultra以及Team订阅用户开放，彻底取消排队等待名单。  入口方面，它直接作为一个独立应用登场，一次性覆盖iOS、Android、Mac和网页端，并且默认跑在Anthropic目前最强的日常主力模型Claude Opus 5.5之上。 是的，又有一级入口，又是Opus 5.5原生，我都不知道GPT dots要拿头打😭。  功能方面和其他Personal Agent大差不差，Duet在云端拥有一台专属的独立电脑和远程浏览器，哪怕你合上电脑下班离开，它依然在后台全天候盯盘你的邮箱、日历和工作群聊，不用等你开口，自己就能把活儿捡起来干完。 下面这是A社的宣传片。 视频来源 一个永远不下班的「秘书长」 在职场里，高管通常有专门的助理负责人或秘书团队来帮他们盯进度、改文档、跨软件协调，而绝大多数普通打工人只能自己硬扛这些琐碎的信息过载。Claude Duet瞄准的，正是充当每个人",
+          "summary_zh": "接入1.5万插件  唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体Claude Duet全面结束研究预览（Research Preview），向Pro、Max、Ultra以及Team订阅用户开放，彻底取消排队等待名单。  入口方面，它直接作为一个独立应用登场，一次性覆盖iOS、Android、Mac和网页端，并且默认跑在Anthropic目前最强的日常主力模型Claude Opus 5.5之上。 是的，又有一级入口，又是Opus 5.5原生，我都不知道GPT dots要拿头打😭。  功能方面和其他Personal Agent大差不差，Duet在云端拥有一台专属的独立电脑和远程浏览器，哪怕你合上电脑下班离开，它依然在后台全天候盯盘你的邮箱、日历和工作群聊，不用等你开口，自己就能把活儿捡起来干完。 下面这是A社的宣传片。 视频来源 一个永远不下班的「秘书长」 在职场里，高管通常有专门的助理负责人或秘书团队来帮他们盯进度、改文档、跨软件协调，而绝大多数普通打工人只能自己硬扛这些琐碎的信息过载。Claude Duet瞄准的，正是充当每个人",
+          "publishedAt": "2026-12-11T02:50:22Z",
+          "published_at": "2026-12-11T02:50:22Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "e8cf1226",
+          "title": "13万间房、380万个物体，代码世界",
+          "title_en": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+          "summary_zh": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+          "publishedAt": "2026-12-12T01:44:18Z",
+          "published_at": "2026-12-12T01:44:18Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "f11a2997",
+          "title": "刚刚，商汤这个新产品，让大肥鱼活过来",
+          "title_en": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+          "summary_zh": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+          "publishedAt": "2026-12-12T01:44:18Z",
+          "published_at": "2026-12-12T01:44:18Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "bddad34f",
+      "title": "产品更新：Altertable.ai",
+      "title_en": "Altertable.ai",
+      "url": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "The agentic platform that puts your company da",
+      "summary_zh": "The agentic platform that puts your company da",
+      "publishedAt": "2026-12-11T08:01:00Z",
+      "published_at": "2026-12-11T08:01:00Z",
+      "votes_count": 313,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "772",
+          "name": "Database",
+          "slug": "database"
+        },
+        {
+          "id": "778",
+          "name": "SDK",
+          "slug": "sdk"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "dd71eb86",
+      "title": "产品更新：Claude Duet",
+      "title_en": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Proactive AI agent for work Make room for your",
+      "summary_zh": "Proactive AI agent for work Make room for your",
+      "publishedAt": "2026-12-11T08:01:00Z",
+      "published_at": "2026-12-11T08:01:00Z",
+      "votes_count": 298,
+      "featured": true,
+      "topics": [
+        {
+          "id": "60",
+          "name": "Messaging",
+          "slug": "messaging"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "342",
+          "name": "Bots",
+          "slug": "bots"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "eeb2a144",
+      "title": "AI资讯更新：Nico",
+      "title_en": "Nico",
+      "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "AI desktop buddy. Share your screen, talk abou",
+      "summary_zh": "AI desktop buddy. Share your screen, talk abou",
+      "publishedAt": "2026-12-11T08:01:00Z",
+      "published_at": "2026-12-11T08:01:00Z",
+      "votes_count": 233,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "a1c47058",
+      "title": "产品更新：Claude Explore",
+      "title_en": "Claude Explore",
+      "url": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/claude-explore?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Find, remix, and share what people make with C",
+      "summary_zh": "Find, remix, and share what people make with C",
+      "publishedAt": "2026-12-11T08:01:00Z",
+      "published_at": "2026-12-11T08:01:00Z",
+      "votes_count": 181,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "470",
+          "name": "No-Code",
+          "slug": "no-code"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "9844160b",
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516501.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域  12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000 Gen2智能工作站等新品，系统展示企业从AI能力建设到业务价值转化的完整路径。  当前，智能体正在加速进入全球产业现场。企业关注的重点，正从“AI能做什么”，转向“AI如何真正进入业务、稳定执行并持续创造价值”。当AI进入研发、客服、营销、办公、运维和业务流程，企业面对的已不只是模型能力问题，而是系统能力问题：AI能否进入核心经营系统，智能体能否稳定执行，Token消耗能否被管理，最终又能否转化为可衡量的业务价值。 01 智企进化路径 在GITEX进一步展开 这是超聚变继2026国际探索者大会之后，对“智企”业务逻辑的又一次延展。超聚变提出“智企是智能体时代企业的必然进化”，并指出智企建设需要",
+      "summary_zh": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域  12月8日，GITEX Global 2026在迪拜开幕。超聚变以“共建智能体时代”为主题连续第四年亮相大会，围绕智能体时代企业AI落地与智企进化，发布FusionServer V9系列、TokenBox™本地AI超级工作站、FusionXpark M495桌面AI超级计算机、FusionXtation X3 8000 Gen2智能工作站等新品，系统展示企业从AI能力建设到业务价值转化的完整路径。  当前，智能体正在加速进入全球产业现场。企业关注的重点，正从“AI能做什么”，转向“AI如何真正进入业务、稳定执行并持续创造价值”。当AI进入研发、客服、营销、办公、运维和业务流程，企业面对的已不只是模型能力问题，而是系统能力问题：AI能否进入核心经营系统，智能体能否稳定执行，Token消耗能否被管理，最终又能否转化为可衡量的业务价值。 01 智企进化路径 在GITEX进一步展开 这是超聚变继2026国际探索者大会之后，对“智企”业务逻辑的又一次延展。超聚变提出“智企是智能体时代企业的必然进化”，并指出智企建设需要",
+      "publishedAt": "2026-12-11T02:35:21Z",
+      "published_at": "2026-12-11T02:35:21Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "67f42c73",
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516515.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "接入1.5万插件  唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体Claude Duet全面结束研究预览（Research Preview），向Pro、Max、Ultra以及Team订阅用户开放，彻底取消排队等待名单。  入口方面，它直接作为一个独立应用登场，一次性覆盖iOS、Android、Mac和网页端，并且默认跑在Anthropic目前最强的日常主力模型Claude Opus 5.5之上。 是的，又有一级入口，又是Opus 5.5原生，我都不知道GPT dots要拿头打😭。  功能方面和其他Personal Agent大差不差，Duet在云端拥有一台专属的独立电脑和远程浏览器，哪怕你合上电脑下班离开，它依然在后台全天候盯盘你的邮箱、日历和工作群聊，不用等你开口，自己就能把活儿捡起来干完。 下面这是A社的宣传片。 视频来源 一个永远不下班的「秘书长」 在职场里，高管通常有专门的助理负责人或秘书团队来帮他们盯进度、改文档、跨软件协调，而绝大多数普通打工人只能自己硬扛这些琐碎的信息过载。Claude Duet瞄准的，正是充当每个人",
+      "summary_zh": "接入1.5万插件  唉，A社正式下场斩杀Personal Agent了。 刚刚，Anthropic宣布旗下主动式工作智能体Claude Duet全面结束研究预览（Research Preview），向Pro、Max、Ultra以及Team订阅用户开放，彻底取消排队等待名单。  入口方面，它直接作为一个独立应用登场，一次性覆盖iOS、Android、Mac和网页端，并且默认跑在Anthropic目前最强的日常主力模型Claude Opus 5.5之上。 是的，又有一级入口，又是Opus 5.5原生，我都不知道GPT dots要拿头打😭。  功能方面和其他Personal Agent大差不差，Duet在云端拥有一台专属的独立电脑和远程浏览器，哪怕你合上电脑下班离开，它依然在后台全天候盯盘你的邮箱、日历和工作群聊，不用等你开口，自己就能把活儿捡起来干完。 下面这是A社的宣传片。 视频来源 一个永远不下班的「秘书长」 在职场里，高管通常有专门的助理负责人或秘书团队来帮他们盯进度、改文档、跨软件协调，而绝大多数普通打工人只能自己硬扛这些琐碎的信息过载。Claude Duet瞄准的，正是充当每个人",
+      "publishedAt": "2026-12-11T02:50:22Z",
+      "published_at": "2026-12-11T02:50:22Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "e8cf1226",
+      "title": "13万间房、380万个物体，代码世界",
+      "title_en": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+      "summary_zh": "13万间房、380万个物体，代码世界模型终于有了自己的ImageNet",
+      "publishedAt": "2026-12-12T01:44:18Z",
+      "published_at": "2026-12-12T01:44:18Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "f11a2997",
+      "title": "刚刚，商汤这个新产品，让大肥鱼活过来",
+      "title_en": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+      "summary_zh": "刚刚，商汤这个新产品，让大肥鱼活过来了",
+      "publishedAt": "2026-12-12T01:44:18Z",
+      "published_at": "2026-12-12T01:44:18Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}

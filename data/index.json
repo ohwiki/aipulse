@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-11T10:27:32Z",
-  "generatedAt": "2026-12-11T10:27:32Z",
-  "count": 213,
-  "total": 213,
+  "generated_at": "2026-12-12T01:45:00Z",
+  "generatedAt": "2026-12-12T01:45:00Z",
+  "count": 214,
+  "total": 214,
   "entries": [
+    {
+      "date": "2026-12-12",
+      "generated_at": "2026-12-12T01:45:00Z",
+      "generatedAt": "2026-12-12T01:45:00Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "bddad34f",
+          "title": "产品更新：Altertable.ai",
+          "title_en": "Altertable.ai",
+          "url": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The agentic platform that puts your company da",
+          "summary_zh": "The agentic platform that puts your company da",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 313,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "772",
+              "name": "Database",
+              "slug": "database"
+            },
+            {
+              "id": "778",
+              "name": "SDK",
+              "slug": "sdk"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Duet",
+          "title_en": "Claude Duet",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Proactive AI agent for work Make room for your",
+          "summary_zh": "Proactive AI agent for work Make room for your",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 298,
+          "featured": true,
+          "topics": [
+            {
+              "id": "60",
+              "name": "Messaging",
+              "slug": "messaging"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "342",
+              "name": "Bots",
+              "slug": "bots"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "eeb2a144",
+          "title": "AI资讯更新：Nico",
+          "title_en": "Nico",
+          "url": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/nico-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "AI desktop buddy. Share your screen, talk abou",
+          "summary_zh": "AI desktop buddy. Share your screen, talk abou",
+          "publishedAt": "2026-12-11T08:01:00Z",
+          "published_at": "2026-12-11T08:01:00Z",
+          "votes_count": 233,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "generated_at": "2026-12-11T10:27:32Z",
