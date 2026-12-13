@@ -1,9 +1,137 @@
 {
-  "generated_at": "2026-12-13T08:46:35Z",
-  "generatedAt": "2026-12-13T08:46:35Z",
-  "count": 215,
-  "total": 215,
+  "generated_at": "2026-12-13T23:58:39Z",
+  "generatedAt": "2026-12-13T23:58:39Z",
+  "count": 216,
+  "total": 216,
   "entries": [
+    {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-13T23:58:39Z",
+      "generatedAt": "2026-12-13T23:58:39Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "6bf48ab3",
+          "title": "产品更新：SoftSync",
+          "title_en": "SoftSync",
+          "url": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The all-in-one AI CRM for growth You’re a foun",
+          "summary_zh": "The all-in-one AI CRM for growth You’re a foun",
+          "publishedAt": "2026-12-13T08:01:00Z",
+          "published_at": "2026-12-13T08:01:00Z",
+          "votes_count": 216,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "769",
+              "name": "CRM",
+              "slug": "crm"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "471145a9",
+          "title": "产品更新：CabinCRM",
+          "title_en": "CabinCRM",
+          "url": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "A simple CRM that lives on your Mac. Pay once",
+          "summary_zh": "A simple CRM that lives on your Mac. Pay once",
+          "publishedAt": "2026-12-13T08:01:00Z",
+          "published_at": "2026-12-13T08:01:00Z",
+          "votes_count": 149,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "248",
+              "name": "Privacy",
+              "slug": "privacy"
+            },
+            {
+              "id": "769",
+              "name": "CRM",
+              "slug": "crm"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "137c6f34",
+          "title": "产品更新：Nimbra",
+          "title_en": "Nimbra",
+          "url": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "A fast, native email client for Mac, Windows a",
+          "summary_zh": "A fast, native email client for Mac, Windows a",
+          "publishedAt": "2026-12-13T08:01:00Z",
+          "published_at": "2026-12-13T08:01:00Z",
+          "votes_count": 135,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "generated_at": "2026-12-13T08:46:35Z",

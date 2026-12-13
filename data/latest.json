@@ -1,10 +1,129 @@
 {
-  "generated_at": "2026-12-13T08:46:35Z",
-  "generatedAt": "2026-12-13T08:46:35Z",
+  "generated_at": "2026-12-13T23:58:39Z",
+  "generatedAt": "2026-12-13T23:58:39Z",
   "days": 7,
-  "total": 4,
-  "count": 4,
+  "total": 7,
+  "count": 7,
   "items": [
+    {
+      "id": "6bf48ab3",
+      "title": "产品更新：SoftSync",
+      "title_en": "SoftSync",
+      "url": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "The all-in-one AI CRM for growth You’re a foun",
+      "summary_zh": "The all-in-one AI CRM for growth You’re a foun",
+      "publishedAt": "2026-12-13T08:01:00Z",
+      "published_at": "2026-12-13T08:01:00Z",
+      "votes_count": 216,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "769",
+          "name": "CRM",
+          "slug": "crm"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "471145a9",
+      "title": "产品更新：CabinCRM",
+      "title_en": "CabinCRM",
+      "url": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A simple CRM that lives on your Mac. Pay once",
+      "summary_zh": "A simple CRM that lives on your Mac. Pay once",
+      "publishedAt": "2026-12-13T08:01:00Z",
+      "published_at": "2026-12-13T08:01:00Z",
+      "votes_count": 149,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "248",
+          "name": "Privacy",
+          "slug": "privacy"
+        },
+        {
+          "id": "769",
+          "name": "CRM",
+          "slug": "crm"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "137c6f34",
+      "title": "产品更新：Nimbra",
+      "title_en": "Nimbra",
+      "url": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A fast, native email client for Mac, Windows a",
+      "summary_zh": "A fast, native email client for Mac, Windows a",
+      "publishedAt": "2026-12-13T08:01:00Z",
+      "published_at": "2026-12-13T08:01:00Z",
+      "votes_count": 135,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "39",
+          "name": "Email",
+          "slug": "email"
+        },
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
     {
       "id": "2db018a1",
       "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
@@ -72,9 +191,9 @@
       "score_details": null
     },
     {
-      "id": "851b9a64",
-      "title": "机器人不只是执行指令！Agentic",
-      "title_en": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
+      "id": "5d2c0257",
+      "title": "Astra成功率不足5%！人形机器人",
+      "title_en": "Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」",
       "url": "https://www.jiqizhixin.com/articles",
       "source": "机器之心",
       "source_type": null,
@@ -84,10 +203,10 @@
       "score": 5,
       "rank_score": 5.0,
       "rankingScore": 5.0,
-      "summary": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
-      "summary_zh": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
-      "publishedAt": "2026-12-13T08:45:54Z",
-      "published_at": "2026-12-13T08:45:54Z",
+      "summary": "Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」",
+      "summary_zh": "Astra成功率不足5%！人形机器人迎来全身操作「硬核大考」",
+      "publishedAt": "2026-12-13T23:58:12Z",
+      "published_at": "2026-12-13T23:58:12Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
