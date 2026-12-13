@@ -1,9 +1,127 @@
 {
-  "generated_at": "2026-12-12T10:38:34Z",
-  "generatedAt": "2026-12-12T10:38:34Z",
-  "count": 214,
-  "total": 214,
+  "generated_at": "2026-12-13T00:43:45Z",
+  "generatedAt": "2026-12-13T00:43:45Z",
+  "count": 215,
+  "total": 215,
   "entries": [
+    {
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T00:43:45Z",
+      "generatedAt": "2026-12-13T00:43:45Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "f950d8e2",
+          "title": "产品更新：Weaver",
+          "title_en": "Weaver",
+          "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Your proactive AI agent for email and message",
+          "summary_zh": "Your proactive AI agent for email and message",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 253,
+          "featured": true,
+          "topics": [
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "6e212fcf",
+          "title": "产品更新：GPT-6.3 Astra",
+          "title_en": "GPT-6.3 Astra",
+          "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "OpenAI's new flagship that sees, hears and wor",
+          "summary_zh": "OpenAI's new flagship that sees, hears and wor",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "faad1b32",
+          "title": "产品更新：Tabifai",
+          "title_en": "Tabifai",
+          "url": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "AI builds and repairs your web scrapers Tell T",
+          "summary_zh": "AI builds and repairs your web scrapers Tell T",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 141,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "582",
+              "name": "Data & Analytics",
+              "slug": "data-analytics"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "generated_at": "2026-12-12T10:38:34Z",

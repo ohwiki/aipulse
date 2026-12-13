@@ -1,0 +1,473 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:43:45Z",
+  "generatedAt": "2026-12-13T00:43:45Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "f950d8e2",
+          "title": "产品更新：Weaver",
+          "title_en": "Weaver",
+          "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Your proactive AI agent for email and message",
+          "summary_zh": "Your proactive AI agent for email and message",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 253,
+          "featured": true,
+          "topics": [
+            {
+              "id": "39",
+              "name": "Email",
+              "slug": "email"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "6e212fcf",
+          "title": "产品更新：GPT-6.3 Astra",
+          "title_en": "GPT-6.3 Astra",
+          "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "OpenAI's new flagship that sees, hears and wor",
+          "summary_zh": "OpenAI's new flagship that sees, hears and wor",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "faad1b32",
+          "title": "产品更新：Tabifai",
+          "title_en": "Tabifai",
+          "url": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "AI builds and repairs your web scrapers Tell T",
+          "summary_zh": "AI builds and repairs your web scrapers Tell T",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 141,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "582",
+              "name": "Data & Analytics",
+              "slug": "data-analytics"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "702e0182",
+          "title": "产品更新：Amazon Trainium",
+          "title_en": "Amazon Trainium3SR",
+          "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "AWS's two-chip inference system for faster tok",
+          "summary_zh": "AWS's two-chip inference system for faster tok",
+          "publishedAt": "2026-12-12T08:01:00Z",
+          "published_at": "2026-12-12T08:01:00Z",
+          "votes_count": 125,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "d4f1d553",
+          "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516677.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516677.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "把自家生态整闭环了…  梦瑶 发自 凹非寺 量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg） 讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。  本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？  买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。 索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了： 交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？  更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：  然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：  既能跨平台办事、打电话沟通、持续推进",
+          "summary_zh": "把自家生态整闭环了…  梦瑶 发自 凹非寺 量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg） 讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。  本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？  买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。 索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了： 交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？  更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：  然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：  既能跨平台办事、打电话沟通、持续推进",
+          "publishedAt": "2026-12-12T02:40:24Z",
+          "published_at": "2026-12-12T02:40:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "5f9d92ab",
+          "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/516705.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/516705.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”  允中 发自 凹非寺 量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic（智能体）推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的生产端问题。 但一条完整的Token经济链条有两端：生产端决定Token有多便宜，应用端决定Token有多值钱。 当云端每Token成本以十倍级速度下降时，应用端的一个结构性缺口反而被放大：Token从数据中心出发，还要穿过“最后一米”才能变成用户可感知的服务，而这一米恰恰是全链路上极贵、极不确定的一段。 这一米的成本由四项构成：时延、功耗、隐私、带宽。 云端可以靠规模化集群摊薄前三项；家庭终端不能，它只有一颗功耗被约束在几瓦以内的SoC、一块容量有限的内存、一条可能并不稳定的上行链路，以及一枚必须被严格保护的摄像头。 于是",
+          "summary_zh": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”  允中 发自 凹非寺 量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic（智能体）推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的生产端问题。 但一条完整的Token经济链条有两端：生产端决定Token有多便宜，应用端决定Token有多值钱。 当云端每Token成本以十倍级速度下降时，应用端的一个结构性缺口反而被放大：Token从数据中心出发，还要穿过“最后一米”才能变成用户可感知的服务，而这一米恰恰是全链路上极贵、极不确定的一段。 这一米的成本由四项构成：时延、功耗、隐私、带宽。 云端可以靠规模化集群摊薄前三项；家庭终端不能，它只有一颗功耗被约束在几瓦以内的SoC、一块容量有限的内存、一条可能并不稳定的上行链路，以及一枚必须被严格保护的摄像头。 于是",
+          "publishedAt": "2026-12-12T02:52:20Z",
+          "published_at": "2026-12-12T02:52:20Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "3e2b1876",
+          "title": "北大唐浩团队提出PoolBot：分层",
+          "title_en": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+          "summary_zh": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+          "publishedAt": "2026-12-13T00:22:27Z",
+          "published_at": "2026-12-13T00:22:27Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "f73a591a",
+          "title": "AI扫描百万论文，揪出500篇数据是",
+          "title_en": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+          "summary_zh": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+          "publishedAt": "2026-12-13T00:22:27Z",
+          "published_at": "2026-12-13T00:22:27Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "f950d8e2",
+      "title": "产品更新：Weaver",
+      "title_en": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/weaver-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your proactive AI agent for email and message",
+      "summary_zh": "Your proactive AI agent for email and message",
+      "publishedAt": "2026-12-12T08:01:00Z",
+      "published_at": "2026-12-12T08:01:00Z",
+      "votes_count": 253,
+      "featured": true,
+      "topics": [
+        {
+          "id": "39",
+          "name": "Email",
+          "slug": "email"
+        },
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "6e212fcf",
+      "title": "产品更新：GPT-6.3 Astra",
+      "title_en": "GPT-6.3 Astra",
+      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "OpenAI's new flagship that sees, hears and wor",
+      "summary_zh": "OpenAI's new flagship that sees, hears and wor",
+      "publishedAt": "2026-12-12T08:01:00Z",
+      "published_at": "2026-12-12T08:01:00Z",
+      "votes_count": 212,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "faad1b32",
+      "title": "产品更新：Tabifai",
+      "title_en": "Tabifai",
+      "url": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/tabifai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "AI builds and repairs your web scrapers Tell T",
+      "summary_zh": "AI builds and repairs your web scrapers Tell T",
+      "publishedAt": "2026-12-12T08:01:00Z",
+      "published_at": "2026-12-12T08:01:00Z",
+      "votes_count": 141,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "582",
+          "name": "Data & Analytics",
+          "slug": "data-analytics"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "702e0182",
+      "title": "产品更新：Amazon Trainium",
+      "title_en": "Amazon Trainium3SR",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/amazon-trainium3sr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "AWS's two-chip inference system for faster tok",
+      "summary_zh": "AWS's two-chip inference system for faster tok",
+      "publishedAt": "2026-12-12T08:01:00Z",
+      "published_at": "2026-12-12T08:01:00Z",
+      "votes_count": 125,
+      "featured": true,
+      "topics": [
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "d4f1d553",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516677.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "把自家生态整闭环了…  梦瑶 发自 凹非寺 量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg） 讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。  本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？  买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。 索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了： 交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？  更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：  然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：  既能跨平台办事、打电话沟通、持续推进",
+      "summary_zh": "把自家生态整闭环了…  梦瑶 发自 凹非寺 量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名！！（开玩笑啦.jpg） 讲真，其实自打Personal Agent概念火了以后，我一直没啥体感，到底啥样的产品算是好的个人Agent。 直到前几天生活给了我一记重拳，让我意识到现在市面上一些牛的产品，已经进化到能替我尽孝了。。。  本来年底写稿忙到飞起的我，突然接到母亲大人发来的北京到访预告，我：？？？  买往返车票、订酒店、抢景区门票……待办事项瞬间+10086，我是真顾不过来。 索性心一横，把这一摊子事儿全部外包给Agent，一股脑甩过去一箩筐要求，然后事情朝着我没想到的方向发展了： 交通、酒店、景点统统安排到位，甚至连12306上的往返车票都给我订好了，全程愣是没让我切一次App？？  更神的是，这玩意儿还化身成我的数字分身，帮我打电话订餐厅，连通话纪要都整理好了，全程没让我张一次嘴：  然后，我又顺嘴让它买套一次性床上用品，隔天就送到了，全程我连京东软件都没打开过，这是真·Personal：  既能跨平台办事、打电话沟通、持续推进",
+      "publishedAt": "2026-12-12T02:40:24Z",
+      "published_at": "2026-12-12T02:40:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "5f9d92ab",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516705.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”  允中 发自 凹非寺 量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic（智能体）推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的生产端问题。 但一条完整的Token经济链条有两端：生产端决定Token有多便宜，应用端决定Token有多值钱。 当云端每Token成本以十倍级速度下降时，应用端的一个结构性缺口反而被放大：Token从数据中心出发，还要穿过“最后一米”才能变成用户可感知的服务，而这一米恰恰是全链路上极贵、极不确定的一段。 这一米的成本由四项构成：时延、功耗、隐私、带宽。 云端可以靠规模化集群摊薄前三项；家庭终端不能，它只有一颗功耗被约束在几瓦以内的SoC、一块容量有限的内存、一条可能并不稳定的上行链路，以及一枚必须被严格保护的摄像头。 于是",
+      "summary_zh": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”  允中 发自 凹非寺 量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜。 据国家数据局数据，2024到2026年，中国日均Token调用量两年增长1400倍，推理取代训练成为主战场；在Agentic（智能体）推理中，解码环节占到全部工作量的75%–97%。 围绕这条主线，产业的注意力高度集中在超节点、集群、互联与光模块上——这些主要解决的是Token的生产端问题。 但一条完整的Token经济链条有两端：生产端决定Token有多便宜，应用端决定Token有多值钱。 当云端每Token成本以十倍级速度下降时，应用端的一个结构性缺口反而被放大：Token从数据中心出发，还要穿过“最后一米”才能变成用户可感知的服务，而这一米恰恰是全链路上极贵、极不确定的一段。 这一米的成本由四项构成：时延、功耗、隐私、带宽。 云端可以靠规模化集群摊薄前三项；家庭终端不能，它只有一颗功耗被约束在几瓦以内的SoC、一块容量有限的内存、一条可能并不稳定的上行链路，以及一枚必须被严格保护的摄像头。 于是",
+      "publishedAt": "2026-12-12T02:52:20Z",
+      "published_at": "2026-12-12T02:52:20Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "3e2b1876",
+      "title": "北大唐浩团队提出PoolBot：分层",
+      "title_en": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+      "summary_zh": "北大唐浩团队提出PoolBot：分层大小脑架构结合残差强化学习，人形机器人边走边打完整局台球",
+      "publishedAt": "2026-12-13T00:22:27Z",
+      "published_at": "2026-12-13T00:22:27Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "f73a591a",
+      "title": "AI扫描百万论文，揪出500篇数据是",
+      "title_en": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+      "summary_zh": "AI扫描百万论文，揪出500篇数据是「随机数」，Nature也中招",
+      "publishedAt": "2026-12-13T00:22:27Z",
+      "published_at": "2026-12-13T00:22:27Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
