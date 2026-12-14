@@ -1,133 +1,80 @@
 {
-  "generated_at": "2026-12-13T23:58:39Z",
-  "generatedAt": "2026-12-13T23:58:39Z",
+  "generated_at": "2026-12-14T09:01:35Z",
+  "generatedAt": "2026-12-14T09:01:35Z",
   "count": 216,
   "total": 216,
   "entries": [
     {
       "date": "2026-12-14",
-      "generated_at": "2026-12-13T23:58:39Z",
-      "generatedAt": "2026-12-13T23:58:39Z",
-      "total": 7,
-      "sectionCount": 2,
+      "generated_at": "2026-12-14T09:01:35Z",
+      "generatedAt": "2026-12-14T09:01:35Z",
+      "total": 3,
+      "sectionCount": 1,
       "highlights": [
         {
-          "id": "6bf48ab3",
-          "title": "产品更新：SoftSync",
-          "title_en": "SoftSync",
-          "url": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "21cd36d2",
+          "title": "仅2.4B参数，也能练出强大的VLA",
+          "title_en": "仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/softsync?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "The all-in-one AI CRM for growth You’re a foun",
-          "summary_zh": "The all-in-one AI CRM for growth You’re a foun",
-          "publishedAt": "2026-12-13T08:01:00Z",
-          "published_at": "2026-12-13T08:01:00Z",
-          "votes_count": 216,
-          "featured": true,
-          "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "769",
-              "name": "CRM",
-              "slug": "crm"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教",
+          "summary_zh": "仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教",
+          "publishedAt": "2026-12-14T09:00:26Z",
+          "published_at": "2026-12-14T09:00:26Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "471145a9",
-          "title": "产品更新：CabinCRM",
-          "title_en": "CabinCRM",
-          "url": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "188a4a09",
+          "title": "墨奇智能MoRA-World：机器人",
+          "title_en": "墨奇智能MoRA-World：机器人自己的「虚拟练兵场」",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/cabincrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "A simple CRM that lives on your Mac. Pay once",
-          "summary_zh": "A simple CRM that lives on your Mac. Pay once",
-          "publishedAt": "2026-12-13T08:01:00Z",
-          "published_at": "2026-12-13T08:01:00Z",
-          "votes_count": 149,
-          "featured": true,
-          "topics": [
-            {
-              "id": "19",
-              "name": "Mac",
-              "slug": "mac"
-            },
-            {
-              "id": "248",
-              "name": "Privacy",
-              "slug": "privacy"
-            },
-            {
-              "id": "769",
-              "name": "CRM",
-              "slug": "crm"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "墨奇智能MoRA-World：机器人自己的「虚拟练兵场」",
+          "summary_zh": "墨奇智能MoRA-World：机器人自己的「虚拟练兵场」",
+          "publishedAt": "2026-12-14T09:00:26Z",
+          "published_at": "2026-12-14T09:00:26Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "137c6f34",
-          "title": "产品更新：Nimbra",
-          "title_en": "Nimbra",
-          "url": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "800bb465",
+          "title": "B站AI创造公开赛S2赛季公布新榜单",
+          "title_en": "B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/nimbra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "A fast, native email client for Mac, Windows a",
-          "summary_zh": "A fast, native email client for Mac, Windows a",
-          "publishedAt": "2026-12-13T08:01:00Z",
-          "published_at": "2026-12-13T08:01:00Z",
-          "votes_count": 135,
-          "featured": true,
-          "topics": [
-            {
-              "id": "19",
-              "name": "Mac",
-              "slug": "mac"
-            },
-            {
-              "id": "39",
-              "name": "Email",
-              "slug": "email"
-            },
-            {
-              "id": "89",
-              "name": "Open Source",
-              "slug": "open-source"
-            },
-            {
-              "id": "272",
-              "name": "GitHub",
-              "slug": "github"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万",
+          "summary_zh": "B站AI创造公开赛S2赛季公布新榜单，单月近7000名创作者参赛、投稿量突破1.5万",
+          "publishedAt": "2026-12-14T09:00:26Z",
+          "published_at": "2026-12-14T09:00:26Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
