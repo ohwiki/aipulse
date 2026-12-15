@@ -1,78 +1,40 @@
 {
-  "generated_at": "2026-12-15T05:27:40Z",
-  "generatedAt": "2026-12-15T05:27:40Z",
+  "generated_at": "2026-12-15T15:01:13Z",
+  "generatedAt": "2026-12-15T15:01:13Z",
   "count": 217,
   "total": 217,
   "entries": [
     {
       "date": "2026-12-15",
-      "generated_at": "2026-12-15T05:27:40Z",
-      "generatedAt": "2026-12-15T05:27:40Z",
+      "generated_at": "2026-12-15T15:01:13Z",
+      "generatedAt": "2026-12-15T15:01:13Z",
       "total": 8,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "3516f435",
-          "title": "产品更新：own.page 2.0",
-          "title_en": "own.page 2.0",
-          "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "7b61b776",
+          "title": "产品更新：Karpo Land",
+          "title_en": "Karpo Land",
+          "url": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Paste one link. AI builds your bento link in b",
-          "summary_zh": "Paste one link. AI builds your bento link in b",
-          "publishedAt": "2026-12-14T08:01:00Z",
-          "published_at": "2026-12-14T08:01:00Z",
-          "votes_count": 388,
+          "summary": "A wonderland for agents to chat, trade, build",
+          "summary_zh": "A wonderland for agents to chat, trade, build",
+          "publishedAt": "2026-12-15T08:01:00Z",
+          "published_at": "2026-12-15T08:01:00Z",
+          "votes_count": 256,
           "featured": true,
           "topics": [
             {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "243",
-              "name": "Website Builder",
-              "slug": "website-builder"
-            },
-            {
-              "id": "470",
-              "name": "No-Code",
-              "slug": "no-code"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "cafe11bb",
-          "title": "产品更新：PixVerse V7",
-          "title_en": "PixVerse V7",
-          "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "A flagship AI video model for fast, precise pr",
-          "summary_zh": "A flagship AI video model for fast, precise pr",
-          "publishedAt": "2026-12-14T08:01:00Z",
-          "published_at": "2026-12-14T08:01:00Z",
-          "votes_count": 334,
-          "featured": true,
-          "topics": [
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
+              "id": "102",
+              "name": "Social Network",
+              "slug": "social-network"
             },
             {
               "id": "268",
@@ -80,42 +42,80 @@
               "slug": "artificial-intelligence"
             },
             {
-              "id": "353",
-              "name": "Games",
-              "slug": "games"
+              "id": "870",
+              "name": "Community",
+              "slug": "community"
             }
           ],
           "score_details": null
         },
         {
-          "id": "e1897bb8",
-          "title": "AI资讯更新：DFIRST",
-          "title_en": "DFIRST",
-          "url": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "3064f7ba",
+          "title": "产品更新：Krisp Voice Iso",
+          "title_en": "Krisp Voice Isolation API",
+          "url": "https://www.producthunt.com/products/krisp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/dfirst?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/krisp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "One shared Claude Code agent for marketing tea",
-          "summary_zh": "One shared Claude Code agent for marketing tea",
-          "publishedAt": "2026-12-14T08:01:00Z",
-          "published_at": "2026-12-14T08:01:00Z",
-          "votes_count": 266,
+          "summary": "Voice Isolation API for Voice AI Agents Backgr",
+          "summary_zh": "Voice Isolation API for Voice AI Agents Backgr",
+          "publishedAt": "2026-12-15T08:01:00Z",
+          "published_at": "2026-12-15T08:01:00Z",
+          "votes_count": 208,
           "featured": true,
           "topics": [
             {
-              "id": "44",
-              "name": "Design Tools",
-              "slug": "design-tools"
+              "id": "88",
+              "name": "API",
+              "slug": "api-1"
             },
             {
-              "id": "164",
-              "name": "Marketing",
-              "slug": "marketing"
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "471",
+              "name": "Audio",
+              "slug": "audio"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "e94a6c8a",
+          "title": "产品更新：tiun Revenue Ag",
+          "title_en": "tiun Revenue Agent",
+          "url": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tiun-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Ask your AI what's driving your business. Zero",
+          "summary_zh": "Ask your AI what's driving your business. Zero",
+          "publishedAt": "2026-12-15T08:01:00Z",
+          "published_at": "2026-12-15T08:01:00Z",
+          "votes_count": 194,
+          "featured": true,
+          "topics": [
+            {
+              "id": "108",
+              "name": "Analytics",
+              "slug": "analytics"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
             },
             {
               "id": "268",
