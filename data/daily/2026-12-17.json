@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-16T19:03:30Z",
+  "generatedAt": "2026-12-16T19:03:30Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "7252d832",
+          "title": "产品更新：G-MOS",
+          "title_en": "G-MOS",
+          "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Create self-updating ad creatives from your pr",
+          "summary_zh": "Create self-updating ad creatives from your pr",
+          "publishedAt": "2026-12-16T08:01:00Z",
+          "published_at": "2026-12-16T08:01:00Z",
+          "votes_count": 244,
+          "featured": true,
+          "topics": [
+            {
+              "id": "207",
+              "name": "Advertising",
+              "slug": "advertising"
+            },
+            {
+              "id": "278",
+              "name": "E-Commerce",
+              "slug": "e-commerce"
+            },
+            {
+              "id": "839",
+              "name": "Marketing automation",
+              "slug": "marketing-automation"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b8c3c80f",
+          "title": "产品更新：Kea by Heard La",
+          "title_en": "Kea by Heard Labs",
+          "url": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "The platform for real-time conversational agen",
+          "summary_zh": "The platform for real-time conversational agen",
+          "publishedAt": "2026-12-16T08:01:00Z",
+          "published_at": "2026-12-16T08:01:00Z",
+          "votes_count": 221,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "1142bd24",
+          "title": "产品更新：Willow Notetake",
+          "title_en": "Willow Notetaker",
+          "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Take meeting notes without inviting a bot Will",
+          "summary_zh": "Take meeting notes without inviting a bot Will",
+          "publishedAt": "2026-12-16T08:01:00Z",
+          "published_at": "2026-12-16T08:01:00Z",
+          "votes_count": 180,
+          "featured": true,
+          "topics": [
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "471",
+              "name": "Audio",
+              "slug": "audio"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b0073fb2",
+          "title": "产品更新：SparrowCRM",
+          "title_en": "SparrowCRM",
+          "url": "https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Unified context AI CRM to research, reach & re",
+          "summary_zh": "Unified context AI CRM to research, reach & re",
+          "publishedAt": "2026-12-16T08:01:00Z",
+          "published_at": "2026-12-16T08:01:00Z",
+          "votes_count": 169,
+          "featured": true,
+          "topics": [
+            {
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "c7656f70",
+          "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/517503.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/517503.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "重塑算力分配  过去十年，大模型习惯用堆叠参数回答一切。 参数量，似乎就是一切。 但如今，随着Scaling边际成本逐渐增加，一些藏在神经网络底层的Trick开始浮出水面。 2026年，OpenAI在GPT-6 Astra中引入循环深度；智谱也在11月23日发布的GLM-5.4中，将LoopTransformer放进750B模型。 Loop，已然成为影响LLM智能的重要变量。 在这个架构转向的节点上，FaceMind开发者生态负责人钱金阳，在MEET2027智能未来大会现场给出了一个核心判断： 大模型Scaling正在把算力重心放到计算深度上，通过权重复用与隐空间迭代，智能增长第一次有机会与参数规模解绑。  从1750亿参数的GPT-3到如今的数万亿参数模型，传统堆叠参数、数据与算力的增长曲线正变得越发昂贵缓慢。 显存与电力，成为了新的硬性瓶颈。 循环计算（Loop）正是破局手段之一。 它只保留一组中间循环块权重并反复计算次，将模型的深度从「堆了多少层」改写为「算了多少遍」，并让推理过程从显式写出思维链，转向在隐状态内部完成计算。 在HBM价格预计同比增长的背景下，向计算深度要效率，将",
+          "summary_zh": "重塑算力分配  过去十年，大模型习惯用堆叠参数回答一切。 参数量，似乎就是一切。 但如今，随着Scaling边际成本逐渐增加，一些藏在神经网络底层的Trick开始浮出水面。 2026年，OpenAI在GPT-6 Astra中引入循环深度；智谱也在11月23日发布的GLM-5.4中，将LoopTransformer放进750B模型。 Loop，已然成为影响LLM智能的重要变量。 在这个架构转向的节点上，FaceMind开发者生态负责人钱金阳，在MEET2027智能未来大会现场给出了一个核心判断： 大模型Scaling正在把算力重心放到计算深度上，通过权重复用与隐空间迭代，智能增长第一次有机会与参数规模解绑。  从1750亿参数的GPT-3到如今的数万亿参数模型，传统堆叠参数、数据与算力的增长曲线正变得越发昂贵缓慢。 显存与电力，成为了新的硬性瓶颈。 循环计算（Loop）正是破局手段之一。 它只保留一组中间循环块权重并反复计算次，将模型的深度从「堆了多少层」改写为「算了多少遍」，并让推理过程从显式写出思维链，转向在隐状态内部完成计算。 在HBM价格预计同比增长的背景下，向计算深度要效率，将",
+          "publishedAt": "2026-12-16T00:30:35Z",
+          "published_at": "2026-12-16T00:30:35Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "d2da9223",
+          "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/517511.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/517511.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "“每瓦吞吐量就是收入。”  OpenAI自研芯片，性能真超过英伟达了。 刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño（墨西哥辣椒）的首份AgentX成绩。 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。 但在这个延迟水平下，按数据中心每兆瓦供电容量折算，OpenAI每秒能处理2210万Token，英伟达Vera Rubin NVL72则是129万。 就是说，Jalapeño的每瓦性能最高可达Vera Rubin NVL72的17倍。  此前，黄仁勋曾表示：每瓦吞吐量就是收入。 现在，OpenAI的最新战绩意味着，在老黄最看重的这项指标上，OpenAI靠自己造的芯片，也能跟英伟达掰一掰手腕了。 每瓦性能高达英伟达17倍 今年6月，OpenAI和博通合作亮出了首款自研推理芯片Jalapeño。 OpenAI从头设计芯片，博通负责芯片实现和网络等技术，Celestica参与板卡和机架系统集成。从最初设计到流片，整个过程只用了9个月。 发布之初，OpenAI就称此款芯片的每瓦性能刷新SOTA。2个",
+          "summary_zh": "“每瓦吞吐量就是收入。”  OpenAI自研芯片，性能真超过英伟达了。 刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño（墨西哥辣椒）的首份AgentX成绩。 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。 但在这个延迟水平下，按数据中心每兆瓦供电容量折算，OpenAI每秒能处理2210万Token，英伟达Vera Rubin NVL72则是129万。 就是说，Jalapeño的每瓦性能最高可达Vera Rubin NVL72的17倍。  此前，黄仁勋曾表示：每瓦吞吐量就是收入。 现在，OpenAI的最新战绩意味着，在老黄最看重的这项指标上，OpenAI靠自己造的芯片，也能跟英伟达掰一掰手腕了。 每瓦性能高达英伟达17倍 今年6月，OpenAI和博通合作亮出了首款自研推理芯片Jalapeño。 OpenAI从头设计芯片，博通负责芯片实现和网络等技术，Celestica参与板卡和机架系统集成。从最初设计到流片，整个过程只用了9个月。 发布之初，OpenAI就称此款芯片的每瓦性能刷新SOTA。2个",
+          "publishedAt": "2026-12-16T01:18:27Z",
+          "published_at": "2026-12-16T01:18:27Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "0c7a7141",
+          "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/517519.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/517519.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "怎么开的？没准你也能自己搓一个  Skydive：计算机操控被我解决了！ 一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI发布全新电脑操作Agent Skydive 刚爆火不到24小之际，复制忍者们就火速到达现场了： 有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替—— Freefall！  你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版Skydive还在不断涌现。 比如，就有直接在名字上就给OpenAI原地“Open（打开）”的Opensky。  它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。 什么动动嘴帮你在网页上买东西、逛购物网站了： 替你翻浏览器、接管整个桌面操作了，全都能搞定： 乖乖，人OpenAI为了明年上市冲估值放大招，大伙倒好，反手就是一顿狠开。 只能说，建议",
+          "summary_zh": "怎么开的？没准你也能自己搓一个  Skydive：计算机操控被我解决了！ 一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI发布全新电脑操作Agent Skydive 刚爆火不到24小之际，复制忍者们就火速到达现场了： 有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替—— Freefall！  你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版Skydive还在不断涌现。 比如，就有直接在名字上就给OpenAI原地“Open（打开）”的Opensky。  它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。 什么动动嘴帮你在网页上买东西、逛购物网站了： 替你翻浏览器、接管整个桌面操作了，全都能搞定： 乖乖，人OpenAI为了明年上市冲估值放大招，大伙倒好，反手就是一顿狠开。 只能说，建议",
+          "publishedAt": "2026-12-16T01:45:06Z",
+          "published_at": "2026-12-16T01:45:06Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "73b09164",
+          "title": "用隐状态给自己「看病」：EvoRea",
+          "title_en": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率",
+          "summary_zh": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率",
+          "publishedAt": "2026-12-16T19:02:47Z",
+          "published_at": "2026-12-16T19:02:47Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "7252d832",
+      "title": "产品更新：G-MOS",
+      "title_en": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Create self-updating ad creatives from your pr",
+      "summary_zh": "Create self-updating ad creatives from your pr",
+      "publishedAt": "2026-12-16T08:01:00Z",
+      "published_at": "2026-12-16T08:01:00Z",
+      "votes_count": 244,
+      "featured": true,
+      "topics": [
+        {
+          "id": "207",
+          "name": "Advertising",
+          "slug": "advertising"
+        },
+        {
+          "id": "278",
+          "name": "E-Commerce",
+          "slug": "e-commerce"
+        },
+        {
+          "id": "839",
+          "name": "Marketing automation",
+          "slug": "marketing-automation"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "b8c3c80f",
+      "title": "产品更新：Kea by Heard La",
+      "title_en": "Kea by Heard Labs",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "The platform for real-time conversational agen",
+      "summary_zh": "The platform for real-time conversational agen",
+      "publishedAt": "2026-12-16T08:01:00Z",
+      "published_at": "2026-12-16T08:01:00Z",
+      "votes_count": 221,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "1142bd24",
+      "title": "产品更新：Willow Notetake",
+      "title_en": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Take meeting notes without inviting a bot Will",
+      "summary_zh": "Take meeting notes without inviting a bot Will",
+      "publishedAt": "2026-12-16T08:01:00Z",
+      "published_at": "2026-12-16T08:01:00Z",
+      "votes_count": 180,
+      "featured": true,
+      "topics": [
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "471",
+          "name": "Audio",
+          "slug": "audio"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "b0073fb2",
+      "title": "产品更新：SparrowCRM",
+      "title_en": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Unified context AI CRM to research, reach & re",
+      "summary_zh": "Unified context AI CRM to research, reach & re",
+      "publishedAt": "2026-12-16T08:01:00Z",
+      "published_at": "2026-12-16T08:01:00Z",
+      "votes_count": 169,
+      "featured": true,
+      "topics": [
+        {
+          "id": "71",
+          "name": "Sales",
+          "slug": "sales"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "c7656f70",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/517503.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "重塑算力分配  过去十年，大模型习惯用堆叠参数回答一切。 参数量，似乎就是一切。 但如今，随着Scaling边际成本逐渐增加，一些藏在神经网络底层的Trick开始浮出水面。 2026年，OpenAI在GPT-6 Astra中引入循环深度；智谱也在11月23日发布的GLM-5.4中，将LoopTransformer放进750B模型。 Loop，已然成为影响LLM智能的重要变量。 在这个架构转向的节点上，FaceMind开发者生态负责人钱金阳，在MEET2027智能未来大会现场给出了一个核心判断： 大模型Scaling正在把算力重心放到计算深度上，通过权重复用与隐空间迭代，智能增长第一次有机会与参数规模解绑。  从1750亿参数的GPT-3到如今的数万亿参数模型，传统堆叠参数、数据与算力的增长曲线正变得越发昂贵缓慢。 显存与电力，成为了新的硬性瓶颈。 循环计算（Loop）正是破局手段之一。 它只保留一组中间循环块权重并反复计算次，将模型的深度从「堆了多少层」改写为「算了多少遍」，并让推理过程从显式写出思维链，转向在隐状态内部完成计算。 在HBM价格预计同比增长的背景下，向计算深度要效率，将",
+      "summary_zh": "重塑算力分配  过去十年，大模型习惯用堆叠参数回答一切。 参数量，似乎就是一切。 但如今，随着Scaling边际成本逐渐增加，一些藏在神经网络底层的Trick开始浮出水面。 2026年，OpenAI在GPT-6 Astra中引入循环深度；智谱也在11月23日发布的GLM-5.4中，将LoopTransformer放进750B模型。 Loop，已然成为影响LLM智能的重要变量。 在这个架构转向的节点上，FaceMind开发者生态负责人钱金阳，在MEET2027智能未来大会现场给出了一个核心判断： 大模型Scaling正在把算力重心放到计算深度上，通过权重复用与隐空间迭代，智能增长第一次有机会与参数规模解绑。  从1750亿参数的GPT-3到如今的数万亿参数模型，传统堆叠参数、数据与算力的增长曲线正变得越发昂贵缓慢。 显存与电力，成为了新的硬性瓶颈。 循环计算（Loop）正是破局手段之一。 它只保留一组中间循环块权重并反复计算次，将模型的深度从「堆了多少层」改写为「算了多少遍」，并让推理过程从显式写出思维链，转向在隐状态内部完成计算。 在HBM价格预计同比增长的背景下，向计算深度要效率，将",
+      "publishedAt": "2026-12-16T00:30:35Z",
+      "published_at": "2026-12-16T00:30:35Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "d2da9223",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/517511.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "“每瓦吞吐量就是收入。”  OpenAI自研芯片，性能真超过英伟达了。 刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño（墨西哥辣椒）的首份AgentX成绩。 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。 但在这个延迟水平下，按数据中心每兆瓦供电容量折算，OpenAI每秒能处理2210万Token，英伟达Vera Rubin NVL72则是129万。 就是说，Jalapeño的每瓦性能最高可达Vera Rubin NVL72的17倍。  此前，黄仁勋曾表示：每瓦吞吐量就是收入。 现在，OpenAI的最新战绩意味着，在老黄最看重的这项指标上，OpenAI靠自己造的芯片，也能跟英伟达掰一掰手腕了。 每瓦性能高达英伟达17倍 今年6月，OpenAI和博通合作亮出了首款自研推理芯片Jalapeño。 OpenAI从头设计芯片，博通负责芯片实现和网络等技术，Celestica参与板卡和机架系统集成。从最初设计到流片，整个过程只用了9个月。 发布之初，OpenAI就称此款芯片的每瓦性能刷新SOTA。2个",
+      "summary_zh": "“每瓦吞吐量就是收入。”  OpenAI自研芯片，性能真超过英伟达了。 刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño（墨西哥辣椒）的首份AgentX成绩。 在Meta的8160亿参数模型Muse Spark Open上，两套系统的P90端到端延迟只差了0.03秒。 但在这个延迟水平下，按数据中心每兆瓦供电容量折算，OpenAI每秒能处理2210万Token，英伟达Vera Rubin NVL72则是129万。 就是说，Jalapeño的每瓦性能最高可达Vera Rubin NVL72的17倍。  此前，黄仁勋曾表示：每瓦吞吐量就是收入。 现在，OpenAI的最新战绩意味着，在老黄最看重的这项指标上，OpenAI靠自己造的芯片，也能跟英伟达掰一掰手腕了。 每瓦性能高达英伟达17倍 今年6月，OpenAI和博通合作亮出了首款自研推理芯片Jalapeño。 OpenAI从头设计芯片，博通负责芯片实现和网络等技术，Celestica参与板卡和机架系统集成。从最初设计到流片，整个过程只用了9个月。 发布之初，OpenAI就称此款芯片的每瓦性能刷新SOTA。2个",
+      "publishedAt": "2026-12-16T01:18:27Z",
+      "published_at": "2026-12-16T01:18:27Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "0c7a7141",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/517519.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "怎么开的？没准你也能自己搓一个  Skydive：计算机操控被我解决了！ 一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI发布全新电脑操作Agent Skydive 刚爆火不到24小之际，复制忍者们就火速到达现场了： 有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替—— Freefall！  你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版Skydive还在不断涌现。 比如，就有直接在名字上就给OpenAI原地“Open（打开）”的Opensky。  它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。 什么动动嘴帮你在网页上买东西、逛购物网站了： 替你翻浏览器、接管整个桌面操作了，全都能搞定： 乖乖，人OpenAI为了明年上市冲估值放大招，大伙倒好，反手就是一顿狠开。 只能说，建议",
+      "summary_zh": "怎么开的？没准你也能自己搓一个  Skydive：计算机操控被我解决了！ 一个新时代——能实时听你说话、看你屏幕、替你操作电脑的AI智能体——钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿，OpenAI发布全新电脑操作Agent Skydive 刚爆火不到24小之际，复制忍者们就火速到达现场了： 有老哥直接用Skydive自己逆向了Skydive，花了30分钟就搓出一个完全开源的平替—— Freefall！  你说话还没说完，它看着屏幕就已经开始动手了。 背后用 Astra 6.3 和 Fable 5.2 驱动，不仅全开源，还支持随便换任意模型。 而且还不光这一款，更多的开源版Skydive还在不断涌现。 比如，就有直接在名字上就给OpenAI原地“Open（打开）”的Opensky。  它不仅逻辑跟Skydive一模一样，而且完全开放，能直接在 Mac、Windows 和 Linux 三端跑起来。 什么动动嘴帮你在网页上买东西、逛购物网站了： 替你翻浏览器、接管整个桌面操作了，全都能搞定： 乖乖，人OpenAI为了明年上市冲估值放大招，大伙倒好，反手就是一顿狠开。 只能说，建议",
+      "publishedAt": "2026-12-16T01:45:06Z",
+      "published_at": "2026-12-16T01:45:06Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "73b09164",
+      "title": "用隐状态给自己「看病」：EvoRea",
+      "title_en": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率降近七成",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率",
+      "summary_zh": "用隐状态给自己「看病」：EvoReasoner靠PCA几何孵化专家级联，推理步数减半、错误率",
+      "publishedAt": "2026-12-16T19:02:47Z",
+      "published_at": "2026-12-16T19:02:47Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
