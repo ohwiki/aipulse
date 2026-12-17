@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-17T15:16:28Z",
-  "generatedAt": "2026-12-17T15:16:28Z",
-  "count": 219,
-  "total": 219,
+  "generated_at": "2026-12-17T23:43:47Z",
+  "generatedAt": "2026-12-17T23:43:47Z",
+  "count": 220,
+  "total": 220,
   "entries": [
+    {
+      "date": "2026-12-18",
+      "generated_at": "2026-12-17T23:43:47Z",
+      "generatedAt": "2026-12-17T23:43:47Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "7163e4fe",
+          "title": "产品更新：LayerPx",
+          "title_en": "LayerPx",
+          "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "From messy ideas to a plan tree for solo or te",
+          "summary_zh": "From messy ideas to a plan tree for solo or te",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 478,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4b6726e2",
+          "title": "产品更新：Vocci",
+          "title_en": "Vocci",
+          "url": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Turn conversations into tasks for Claude or Co",
+          "summary_zh": "Turn conversations into tasks for Claude or Co",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 279,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "261",
+              "name": "Wearables",
+              "slug": "wearables"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "a041f626",
+          "title": "产品更新：Aina Ring",
+          "title_en": "Aina Ring",
+          "url": "https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "AI ring that knows what you need. Control apps",
+          "summary_zh": "AI ring that knows what you need. Control apps",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 245,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "261",
+              "name": "Wearables",
+              "slug": "wearables"
+            },
+            {
+              "id": "352",
+              "name": "Tech",
+              "slug": "tech"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "generated_at": "2026-12-17T15:16:28Z",
