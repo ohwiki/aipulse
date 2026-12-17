@@ -1,72 +1,34 @@
 {
-  "generated_at": "2026-12-17T01:29:34Z",
-  "generatedAt": "2026-12-17T01:29:34Z",
+  "generated_at": "2026-12-17T15:16:28Z",
+  "generatedAt": "2026-12-17T15:16:28Z",
   "count": 219,
   "total": 219,
   "entries": [
     {
       "date": "2026-12-17",
-      "generated_at": "2026-12-17T01:29:34Z",
-      "generatedAt": "2026-12-17T01:29:34Z",
+      "generated_at": "2026-12-17T15:16:28Z",
+      "generatedAt": "2026-12-17T15:16:28Z",
       "total": 8,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "7252d832",
-          "title": "产品更新：G-MOS",
-          "title_en": "G-MOS",
-          "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "7163e4fe",
+          "title": "产品更新：LayerPx",
+          "title_en": "LayerPx",
+          "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Create self-updating ad creatives from your pr",
-          "summary_zh": "Create self-updating ad creatives from your pr",
-          "publishedAt": "2026-12-16T08:01:00Z",
-          "published_at": "2026-12-16T08:01:00Z",
-          "votes_count": 269,
-          "featured": true,
-          "topics": [
-            {
-              "id": "207",
-              "name": "Advertising",
-              "slug": "advertising"
-            },
-            {
-              "id": "278",
-              "name": "E-Commerce",
-              "slug": "e-commerce"
-            },
-            {
-              "id": "839",
-              "name": "Marketing automation",
-              "slug": "marketing-automation"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "b8c3c80f",
-          "title": "产品更新：Kea by Heard La",
-          "title_en": "Kea by Heard Labs",
-          "url": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/kea-by-heard-labs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Your AI teammate who gets stuff done Build age",
-          "summary_zh": "Your AI teammate who gets stuff done Build age",
-          "publishedAt": "2026-12-16T08:01:00Z",
-          "published_at": "2026-12-16T08:01:00Z",
-          "votes_count": 249,
+          "summary": "From messy ideas to a plan tree for solo or te",
+          "summary_zh": "From messy ideas to a plan tree for solo or te",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 334,
           "featured": true,
           "topics": [
             {
@@ -75,9 +37,9 @@
               "slug": "productivity"
             },
             {
-              "id": "252",
-              "name": "Meetings",
-              "slug": "meetings"
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
             },
             {
               "id": "268",
@@ -88,39 +50,77 @@
           "score_details": null
         },
         {
-          "id": "1142bd24",
-          "title": "产品更新：Willow Notetake",
-          "title_en": "Willow Notetaker",
-          "url": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "4b6726e2",
+          "title": "产品更新：Vocci",
+          "title_en": "Vocci",
+          "url": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Take meeting notes without inviting a bot Will",
-          "summary_zh": "Take meeting notes without inviting a bot Will",
-          "publishedAt": "2026-12-16T08:01:00Z",
-          "published_at": "2026-12-16T08:01:00Z",
-          "votes_count": 214,
+          "summary": "Turn conversations into tasks for Claude or Co",
+          "summary_zh": "Turn conversations into tasks for Claude or Co",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 233,
           "featured": true,
           "topics": [
             {
-              "id": "252",
-              "name": "Meetings",
-              "slug": "meetings"
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
             },
+            {
+              "id": "261",
+              "name": "Wearables",
+              "slug": "wearables"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "89c01a10",
+          "title": "产品更新：Clueso AI",
+          "title_en": "Clueso AI",
+          "url": "https://www.producthunt.com/products/clueso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/clueso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Edit any video by chatting Every company needs",
+          "summary_zh": "Edit any video by chatting Every company needs",
+          "publishedAt": "2026-12-17T08:01:00Z",
+          "published_at": "2026-12-17T08:01:00Z",
+          "votes_count": 198,
+          "featured": true,
+          "topics": [
             {
               "id": "268",
               "name": "Artificial Intelligence",
               "slug": "artificial-intelligence"
             },
             {
-              "id": "471",
-              "name": "Audio",
-              "slug": "audio"
+              "id": "811",
+              "name": "Animation",
+              "slug": "animation"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
             }
           ],
           "score_details": null
