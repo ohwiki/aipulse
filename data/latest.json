@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T15:12:00Z",
-  "generatedAt": "2026-12-18T15:12:00Z",
+  "generated_at": "2026-12-18T23:46:21Z",
+  "generatedAt": "2026-12-18T23:46:21Z",
   "days": 7,
-  "total": 4,
-  "count": 4,
+  "total": 7,
+  "count": 7,
   "items": [
     {
       "id": "d11a1337",
@@ -22,7 +22,7 @@
       "summary_zh": "Your always-on software factory. You approve w",
       "publishedAt": "2026-12-18T08:01:00Z",
       "published_at": "2026-12-18T08:01:00Z",
-      "votes_count": 216,
+      "votes_count": 328,
       "featured": true,
       "topics": [
         {
@@ -34,6 +34,44 @@
           "id": "267",
           "name": "Developer Tools",
           "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "1491",
+          "name": "OpenAI Day",
+          "slug": "openai-day"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ddc3af36",
+      "title": "产品更新：Inflow AI",
+      "title_en": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Bring AI to every text field for context aware",
+      "summary_zh": "Bring AI to every text field for context aware",
+      "publishedAt": "2026-12-18T08:01:00Z",
+      "published_at": "2026-12-18T08:01:00Z",
+      "votes_count": 294,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
         },
         {
           "id": "268",
@@ -65,7 +103,7 @@
       "summary_zh": "Your AI agents join meetings and speak 90+ lan",
       "publishedAt": "2026-12-18T08:01:00Z",
       "published_at": "2026-12-18T08:01:00Z",
-      "votes_count": 205,
+      "votes_count": 294,
       "featured": true,
       "topics": [
         {
@@ -97,44 +135,6 @@
       "score_details": null
     },
     {
-      "id": "ddc3af36",
-      "title": "产品更新：Inflow AI",
-      "title_en": "Inflow AI",
-      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Bring AI to every text field for context aware",
-      "summary_zh": "Bring AI to every text field for context aware",
-      "publishedAt": "2026-12-18T08:01:00Z",
-      "published_at": "2026-12-18T08:01:00Z",
-      "votes_count": 205,
-      "featured": true,
-      "topics": [
-        {
-          "id": "46",
-          "name": "Productivity",
-          "slug": "productivity"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        },
-        {
-          "id": "1491",
-          "name": "OpenAI Day",
-          "slug": "openai-day"
-        }
-      ],
-      "score_details": null
-    },
-    {
       "id": "8a71c4b7",
       "title": "产品更新：Wandeo",
       "title_en": "Wandeo",
@@ -151,7 +151,7 @@
       "summary_zh": "Your end-to-end AI director for product videos",
       "publishedAt": "2026-12-18T08:01:00Z",
       "published_at": "2026-12-18T08:01:00Z",
-      "votes_count": 173,
+      "votes_count": 240,
       "featured": true,
       "topics": [
         {
@@ -175,6 +175,72 @@
           "slug": "openai-day"
         }
       ],
+      "score_details": null
+    },
+    {
+      "id": "ad46868c",
+      "title": "GPT-6.3 Astra刚刚及格，",
+      "title_en": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天机器人「送咖啡、拿药瓶、收餐台」，6个不到7分",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天",
+      "summary_zh": "GPT-6.3 Astra刚刚及格，GPT-6.2只有31分！这份考卷让9个大模型连当10天",
+      "publishedAt": "2026-12-18T23:46:02Z",
+      "published_at": "2026-12-18T23:46:02Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "29405aa9",
+      "title": "「逼走」Jeff Dean，布林豪赌",
+      "title_en": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+      "summary_zh": "「逼走」Jeff Dean，布林豪赌RSI，谷歌内部算力争夺战曝光",
+      "publishedAt": "2026-12-18T23:46:02Z",
+      "published_at": "2026-12-18T23:46:02Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "7a2d9382",
+      "title": "GPT-6.3 Astra封神视频，",
+      "title_en": "GPT-6.3 Astra封神视频，被打假了？",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "GPT-6.3 Astra封神视频，被打假了？",
+      "summary_zh": "GPT-6.3 Astra封神视频，被打假了？",
+      "publishedAt": "2026-12-18T23:46:02Z",
+      "published_at": "2026-12-18T23:46:02Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
       "score_details": null
     }
   ]
