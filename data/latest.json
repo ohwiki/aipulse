@@ -1,28 +1,119 @@
 {
-  "generated_at": "2026-12-17T23:43:47Z",
-  "generatedAt": "2026-12-17T23:43:47Z",
+  "generated_at": "2026-12-18T15:12:00Z",
+  "generatedAt": "2026-12-18T15:12:00Z",
   "days": 7,
-  "total": 8,
-  "count": 8,
+  "total": 4,
+  "count": 4,
   "items": [
     {
-      "id": "7163e4fe",
-      "title": "产品更新：LayerPx",
-      "title_en": "LayerPx",
-      "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "id": "d11a1337",
+      "title": "AI资讯更新：Revolte 2.0",
+      "title_en": "Revolte 2.0",
+      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
       "source": "Product Hunt AI",
       "source_type": null,
       "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "sourceUrl": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
       "category": "ai-products",
       "score": 7,
       "rank_score": 8.0,
       "rankingScore": 8.0,
-      "summary": "From messy ideas to a plan tree for solo or te",
-      "summary_zh": "From messy ideas to a plan tree for solo or te",
-      "publishedAt": "2026-12-17T08:01:00Z",
-      "published_at": "2026-12-17T08:01:00Z",
-      "votes_count": 478,
+      "summary": "Your always-on software factory. You approve w",
+      "summary_zh": "Your always-on software factory. You approve w",
+      "publishedAt": "2026-12-18T08:01:00Z",
+      "published_at": "2026-12-18T08:01:00Z",
+      "votes_count": 216,
+      "featured": true,
+      "topics": [
+        {
+          "id": "247",
+          "name": "Software Engineering",
+          "slug": "software-engineering"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "1491",
+          "name": "OpenAI Day",
+          "slug": "openai-day"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "5b5a5ce6",
+      "title": "产品更新：Agentcall",
+      "title_en": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your AI agents join meetings and speak 90+ lan",
+      "summary_zh": "Your AI agents join meetings and speak 90+ lan",
+      "publishedAt": "2026-12-18T08:01:00Z",
+      "published_at": "2026-12-18T08:01:00Z",
+      "votes_count": 205,
+      "featured": true,
+      "topics": [
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        },
+        {
+          "id": "1491",
+          "name": "OpenAI Day",
+          "slug": "openai-day"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ddc3af36",
+      "title": "产品更新：Inflow AI",
+      "title_en": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Bring AI to every text field for context aware",
+      "summary_zh": "Bring AI to every text field for context aware",
+      "publishedAt": "2026-12-18T08:01:00Z",
+      "published_at": "2026-12-18T08:01:00Z",
+      "votes_count": 205,
       "featured": true,
       "topics": [
         {
@@ -31,218 +122,59 @@
           "slug": "productivity"
         },
         {
-          "id": "237",
-          "name": "SaaS",
-          "slug": "saas"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "4b6726e2",
-      "title": "产品更新：Vocci",
-      "title_en": "Vocci",
-      "url": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/vocci?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Turn conversations into tasks for Claude or Co",
-      "summary_zh": "Turn conversations into tasks for Claude or Co",
-      "publishedAt": "2026-12-17T08:01:00Z",
-      "published_at": "2026-12-17T08:01:00Z",
-      "votes_count": 279,
-      "featured": true,
-      "topics": [
-        {
-          "id": "46",
-          "name": "Productivity",
-          "slug": "productivity"
-        },
-        {
-          "id": "261",
-          "name": "Wearables",
-          "slug": "wearables"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "a041f626",
-      "title": "产品更新：Aina Ring",
-      "title_en": "Aina Ring",
-      "url": "https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/dune-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "AI ring that knows what you need. Control apps",
-      "summary_zh": "AI ring that knows what you need. Control apps",
-      "publishedAt": "2026-12-17T08:01:00Z",
-      "published_at": "2026-12-17T08:01:00Z",
-      "votes_count": 245,
-      "featured": true,
-      "topics": [
-        {
-          "id": "46",
-          "name": "Productivity",
-          "slug": "productivity"
-        },
-        {
-          "id": "261",
-          "name": "Wearables",
-          "slug": "wearables"
-        },
-        {
-          "id": "352",
-          "name": "Tech",
-          "slug": "tech"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "89c01a10",
-      "title": "产品更新：Clueso AI",
-      "title_en": "Clueso AI",
-      "url": "https://www.producthunt.com/products/clueso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/clueso?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Edit any video by chatting Every company needs",
-      "summary_zh": "Edit any video by chatting Every company needs",
-      "publishedAt": "2026-12-17T08:01:00Z",
-      "published_at": "2026-12-17T08:01:00Z",
-      "votes_count": 243,
-      "featured": true,
-      "topics": [
-        {
           "id": "268",
           "name": "Artificial Intelligence",
           "slug": "artificial-intelligence"
         },
         {
-          "id": "811",
-          "name": "Animation",
-          "slug": "animation"
+          "id": "1491",
+          "name": "OpenAI Day",
+          "slug": "openai-day"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "8a71c4b7",
+      "title": "产品更新：Wandeo",
+      "title_en": "Wandeo",
+      "url": "https://www.producthunt.com/products/wandeo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/wandeo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your end-to-end AI director for product videos",
+      "summary_zh": "Your end-to-end AI director for product videos",
+      "publishedAt": "2026-12-18T08:01:00Z",
+      "published_at": "2026-12-18T08:01:00Z",
+      "votes_count": 173,
+      "featured": true,
+      "topics": [
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
         },
         {
           "id": "857",
           "name": "Video",
           "slug": "video"
+        },
+        {
+          "id": "1491",
+          "name": "OpenAI Day",
+          "slug": "openai-day"
         }
       ],
-      "score_details": null
-    },
-    {
-      "id": "5fb27732",
-      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-      "title_en": null,
-      "url": "https://www.qbitai.com/2026/12/517636.html",
-      "source": "量子位",
-      "source_type": null,
-      "sourceName": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517636.html",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "任务时间跨度提升10倍  奶奶，您等的Physical Intelligence（以下简称PI）终于发新模型了！ 今晨，硅谷具身智能明星公司PI发布了新一代机器人基础模型π₁。这一次，PI对沿用两年多的VLA训练范式动了刀。  在π₁这儿，机器人动作被直接纳入多模态预训练阶段，与文本、图像、视频一起参与模型的知识学习；而此前几代模型均以预训练好的视觉语言模型（VLM）为基础，再进一步训练机器人动作生成能力。 伴随此次技术路线的变化，PI连基础模型都换了，从谷歌Gemma系列换成了阿里Qwen3-8B。 注意哦，PI团队选择的不是Qwen的VL版本，而是纯语言模型版本，也就是说，视觉、视频和机器人动作能力，均由PI在后续联合训练过程中让π₁习得。  △图片由AI生成 新训练范式带来的能力变化也相当可观。 上一代模型π₀.₇（20260416）能完成的物理任务时间跨度为39秒，而π₁直接干到了6分53秒。 8个月时间，PI将机器人的物理任务时间跨度拉长了10倍以上。  面对这条曲线，ViT论文作者之一Lucas Beyer都没忍住： 我勒个去，机器人领域也出现指数增长曲线了！  具体到实际",
-      "summary_zh": "任务时间跨度提升10倍  奶奶，您等的Physical Intelligence（以下简称PI）终于发新模型了！ 今晨，硅谷具身智能明星公司PI发布了新一代机器人基础模型π₁。这一次，PI对沿用两年多的VLA训练范式动了刀。  在π₁这儿，机器人动作被直接纳入多模态预训练阶段，与文本、图像、视频一起参与模型的知识学习；而此前几代模型均以预训练好的视觉语言模型（VLM）为基础，再进一步训练机器人动作生成能力。 伴随此次技术路线的变化，PI连基础模型都换了，从谷歌Gemma系列换成了阿里Qwen3-8B。 注意哦，PI团队选择的不是Qwen的VL版本，而是纯语言模型版本，也就是说，视觉、视频和机器人动作能力，均由PI在后续联合训练过程中让π₁习得。  △图片由AI生成 新训练范式带来的能力变化也相当可观。 上一代模型π₀.₇（20260416）能完成的物理任务时间跨度为39秒，而π₁直接干到了6分53秒。 8个月时间，PI将机器人的物理任务时间跨度拉长了10倍以上。  面对这条曲线，ViT论文作者之一Lucas Beyer都没忍住： 我勒个去，机器人领域也出现指数增长曲线了！  具体到实际",
-      "publishedAt": "2026-12-16T23:59:06Z",
-      "published_at": "2026-12-16T23:59:06Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "6f42c795",
-      "title": "强化学习学到的知识，真的只存在于模型",
-      "title_en": "强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案",
-      "url": "https://www.jiqizhixin.com/articles",
-      "source": "机器之心",
-      "source_type": null,
-      "sourceName": "机器之心",
-      "sourceUrl": "https://www.jiqizhixin.com/articles",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案",
-      "summary_zh": "强化学习学到的知识，真的只存在于模型权重中吗？CMU新研究给出答案",
-      "publishedAt": "2026-12-17T23:42:16Z",
-      "published_at": "2026-12-17T23:42:16Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "72a57461",
-      "title": "这届国产视频模型太卷了，拿下全球第一",
-      "title_en": "这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成",
-      "url": "https://www.jiqizhixin.com/articles",
-      "source": "机器之心",
-      "source_type": null,
-      "sourceName": "机器之心",
-      "sourceUrl": "https://www.jiqizhixin.com/articles",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成",
-      "summary_zh": "这届国产视频模型太卷了，拿下全球第一还要把推理成本砍六成",
-      "publishedAt": "2026-12-17T23:42:16Z",
-      "published_at": "2026-12-17T23:42:16Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "27539f6a",
-      "title": "AIROB消费级四足机器人Brio首",
-      "title_en": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.jiqizhixin.com/articles",
-      "source": "机器之心",
-      "source_type": null,
-      "sourceName": "机器之心",
-      "sourceUrl": "https://www.jiqizhixin.com/articles",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "AIROB消费级四足机器人Brio首次公开亮相",
-      "summary_zh": "AIROB消费级四足机器人Brio首次公开亮相",
-      "publishedAt": "2026-12-17T23:42:16Z",
-      "published_at": "2026-12-17T23:42:16Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
       "score_details": null
     }
   ]
