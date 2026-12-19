@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-18T23:46:21Z",
-  "generatedAt": "2026-12-18T23:46:21Z",
+  "generated_at": "2026-12-19T14:29:51Z",
+  "generatedAt": "2026-12-19T14:29:51Z",
   "count": 221,
   "total": 221,
   "entries": [
     {
       "date": "2026-12-19",
-      "generated_at": "2026-12-18T23:46:21Z",
-      "generatedAt": "2026-12-18T23:46:21Z",
-      "total": 7,
+      "generated_at": "2026-12-19T14:29:51Z",
+      "generatedAt": "2026-12-19T14:29:51Z",
+      "total": 5,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "d11a1337",
-          "title": "AI资讯更新：Revolte 2.0",
-          "title_en": "Revolte 2.0",
-          "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "7a7ba9c1",
+          "title": "产品更新：polystatus.dev",
+          "title_en": "polystatus.dev",
+          "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Your always-on software factory. You approve w",
-          "summary_zh": "Your always-on software factory. You approve w",
-          "publishedAt": "2026-12-18T08:01:00Z",
-          "published_at": "2026-12-18T08:01:00Z",
-          "votes_count": 328,
+          "summary": "A free status page for your site in seconds En",
+          "summary_zh": "A free status page for your site in seconds En",
+          "publishedAt": "2026-12-19T08:01:00Z",
+          "published_at": "2026-12-19T08:01:00Z",
+          "votes_count": 124,
           "featured": true,
           "topics": [
             {
-              "id": "247",
-              "name": "Software Engineering",
-              "slug": "software-engineering"
+              "id": "88",
+              "name": "API",
+              "slug": "api-1"
             },
             {
               "id": "267",
@@ -45,99 +45,52 @@
               "id": "268",
               "name": "Artificial Intelligence",
               "slug": "artificial-intelligence"
-            },
-            {
-              "id": "1491",
-              "name": "OpenAI Day",
-              "slug": "openai-day"
             }
           ],
           "score_details": null
         },
         {
-          "id": "ddc3af36",
-          "title": "产品更新：Inflow AI",
-          "title_en": "Inflow AI",
-          "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "4ddfbdf5",
+          "title": "美股全线大涨，纳指涨超4%；科技股爆",
+          "title_en": "美股全线大涨，纳指涨超4%；科技股爆发，英伟达市值一夜大增2.4万亿元；半导体狂飙，AMD涨超11% ；存储芯片拉升，西部数据涨超9%",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ%3D%3D&chksm=ccf4dde0c2c1bf1f595ad2d763a3e95e693450f4078933ae90b8554bcaa6c8cd5e04aa2a29aa&idx=1&mid=2248628926&scene=126&sessionid=1797568736&sn=d76494572cf1e30a49d2c80797b84cf0&wxdesk_comment_id=4831083242072195074",
+          "source": "微信10w+热文",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Bring AI to every text field for context aware",
-          "summary_zh": "Bring AI to every text field for context aware",
-          "publishedAt": "2026-12-18T08:01:00Z",
-          "published_at": "2026-12-18T08:01:00Z",
-          "votes_count": 294,
-          "featured": true,
-          "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "1491",
-              "name": "OpenAI Day",
-              "slug": "openai-day"
-            }
-          ],
+          "sourceName": "微信10w+热文",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ%3D%3D&chksm=ccf4dde0c2c1bf1f595ad2d763a3e95e693450f4078933ae90b8554bcaa6c8cd5e04aa2a29aa&idx=1&mid=2248628926&scene=126&sessionid=1797568736&sn=d76494572cf1e30a49d2c80797b84cf0&wxdesk_comment_id=4831083242072195074",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "美股全线大涨，纳指涨超4%；科技股爆发，英伟达市值一夜大增2.4万亿元；半导体狂飙，AMD涨",
+          "summary_zh": "美股全线大涨，纳指涨超4%；科技股爆发，英伟达市值一夜大增2.4万亿元；半导体狂飙，AMD涨",
+          "publishedAt": "2026-12-19T14:26:25Z",
+          "published_at": "2026-12-19T14:26:25Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         },
         {
-          "id": "5b5a5ce6",
-          "title": "产品更新：Agentcall",
-          "title_en": "Agentcall",
-          "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "b1c03b9b",
+          "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/517995.html",
+          "source": "量子位",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Your AI agents join meetings and speak 90+ lan",
-          "summary_zh": "Your AI agents join meetings and speak 90+ lan",
-          "publishedAt": "2026-12-18T08:01:00Z",
-          "published_at": "2026-12-18T08:01:00Z",
-          "votes_count": 294,
-          "featured": true,
-          "topics": [
-            {
-              "id": "252",
-              "name": "Meetings",
-              "slug": "meetings"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "272",
-              "name": "GitHub",
-              "slug": "github"
-            },
-            {
-              "id": "1491",
-              "name": "OpenAI Day",
-              "slug": "openai-day"
-            }
-          ],
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/517995.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "未来数学论文的价值更多体现在叙事上  菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。 研究的都是他当年摘得菲尔兹奖的数学领域。 但这次，这三篇论文的「人类理解程度」一栏，却全都标注上了「Some parts」（部分理解）。 菲尔兹奖得主，AI论文三连发 Manjul Bhargava（曼朱尔·巴尔加瓦）现任普林斯顿大学数学教授，是当代数论领域的领军人物。 他1974年出生，师从证明费马大定理的安德鲁·怀尔斯，2014年凭借在数的几何领域开发出强大的新方法，并将其应用于低秩环的计数以及限定椭圆曲线的平均秩，斩获数学界最高荣誉菲尔兹奖。  △图源普林斯顿官网 简单来说，Bhargava擅长将难以直接处理的数论问题转化为几何空间中的计数问题，再借助几何工具揭示这些数学对象的分布规律。这次他一天连发的三篇论文，也都在自己最核心、最擅长的算术统计与代数数论领域。  第一篇",
+          "summary_zh": "未来数学论文的价值更多体现在叙事上  菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文。 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargava一天内接连上传了三篇由Claude Fable和ChatGPT辅助完成的数学论文。 研究的都是他当年摘得菲尔兹奖的数学领域。 但这次，这三篇论文的「人类理解程度」一栏，却全都标注上了「Some parts」（部分理解）。 菲尔兹奖得主，AI论文三连发 Manjul Bhargava（曼朱尔·巴尔加瓦）现任普林斯顿大学数学教授，是当代数论领域的领军人物。 他1974年出生，师从证明费马大定理的安德鲁·怀尔斯，2014年凭借在数的几何领域开发出强大的新方法，并将其应用于低秩环的计数以及限定椭圆曲线的平均秩，斩获数学界最高荣誉菲尔兹奖。  △图源普林斯顿官网 简单来说，Bhargava擅长将难以直接处理的数论问题转化为几何空间中的计数问题，再借助几何工具揭示这些数学对象的分布规律。这次他一天连发的三篇论文，也都在自己最核心、最擅长的算术统计与代数数论领域。  第一篇",
+          "publishedAt": "2026-12-19T00:44:48Z",
+          "published_at": "2026-12-19T00:44:48Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
