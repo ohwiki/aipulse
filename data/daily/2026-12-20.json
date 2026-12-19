@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-19T23:14:02Z",
+  "generatedAt": "2026-12-19T23:14:02Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "7a7ba9c1",
+          "title": "产品更新：polystatus.dev",
+          "title_en": "polystatus.dev",
+          "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "A free status page for your site in seconds En",
+          "summary_zh": "A free status page for your site in seconds En",
+          "publishedAt": "2026-12-19T08:01:00Z",
+          "published_at": "2026-12-19T08:01:00Z",
+          "votes_count": 185,
+          "featured": true,
+          "topics": [
+            {
+              "id": "88",
+              "name": "API",
+              "slug": "api-1"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "bb5b750b",
+          "title": "产品更新：Botato",
+          "title_en": "Botato",
+          "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Bring your AI agent (Instinct, Hermes etc) to",
+          "summary_zh": "Bring your AI agent (Instinct, Hermes etc) to",
+          "publishedAt": "2026-12-19T08:01:00Z",
+          "published_at": "2026-12-19T08:01:00Z",
+          "votes_count": 150,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "199c90d5",
+          "title": "产品更新：Helix GTM",
+          "title_en": "Helix GTM",
+          "url": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Each GTM task as an AI tool For founders, CMOs",
+          "summary_zh": "Each GTM task as an AI tool For founders, CMOs",
+          "publishedAt": "2026-12-19T08:01:00Z",
+          "published_at": "2026-12-19T08:01:00Z",
+          "votes_count": 135,
+          "featured": true,
+          "topics": [
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "206",
+              "name": "Growth Hacking",
+              "slug": "growth-hacking"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "18aad408",
+          "title": "产品更新：Agentrail",
+          "title_en": "Agentrail",
+          "url": "https://www.producthunt.com/products/agentrail-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/agentrail-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Analytics, Evals & Gateway for AI Agent Users",
+          "summary_zh": "Analytics, Evals & Gateway for AI Agent Users",
+          "publishedAt": "2026-12-19T08:01:00Z",
+          "published_at": "2026-12-19T08:01:00Z",
+          "votes_count": 133,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "a18b7b13",
+          "title": "让AI为芯片「降温」：Discove",
+          "title_en": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+          "summary_zh": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+          "publishedAt": "2026-12-19T23:13:24Z",
+          "published_at": "2026-12-19T23:13:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "fdf14eff",
+          "title": "AI资讯更新：AI for Scienc",
+          "title_en": "AI for Science（AI4S）",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "AI for Science（AI4S）",
+          "summary_zh": "AI for Science（AI4S）",
+          "publishedAt": "2026-12-19T23:13:24Z",
+          "published_at": "2026-12-19T23:13:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "7ca22919",
+          "title": "告别长序列OOM与动态拖尾！浙大等将",
+          "title_en": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+          "summary_zh": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+          "publishedAt": "2026-12-19T23:13:24Z",
+          "published_at": "2026-12-19T23:13:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "77b3fd92",
+          "title": "特朗普：我们不生产芯片，芯片是中国制",
+          "title_en": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzAwOTQwMTYzNQ%3D%3D&chksm=8196a309a215d99b8a9166cbc1c5bc1811d38046cfa01524ebbbdb382caf8085690895594799&idx=1&mid=2654019307&scene=126&sessionid=1797696895&sn=4a0822c7ab74cc3e7133687c04df993a&wxdesk_comment_id=4833045914233552896",
+          "source": "微信10w+热文",
+          "source_type": null,
+          "sourceName": "微信10w+热文",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzAwOTQwMTYzNQ%3D%3D&chksm=8196a309a215d99b8a9166cbc1c5bc1811d38046cfa01524ebbbdb382caf8085690895594799&idx=1&mid=2654019307&scene=126&sessionid=1797696895&sn=4a0822c7ab74cc3e7133687c04df993a&wxdesk_comment_id=4833045914233552896",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的",
+          "summary_zh": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的",
+          "publishedAt": "2026-12-19T23:13:24Z",
+          "published_at": "2026-12-19T23:13:24Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "7a7ba9c1",
+      "title": "产品更新：polystatus.dev",
+      "title_en": "polystatus.dev",
+      "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A free status page for your site in seconds En",
+      "summary_zh": "A free status page for your site in seconds En",
+      "publishedAt": "2026-12-19T08:01:00Z",
+      "published_at": "2026-12-19T08:01:00Z",
+      "votes_count": 185,
+      "featured": true,
+      "topics": [
+        {
+          "id": "88",
+          "name": "API",
+          "slug": "api-1"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "bb5b750b",
+      "title": "产品更新：Botato",
+      "title_en": "Botato",
+      "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Bring your AI agent (Instinct, Hermes etc) to",
+      "summary_zh": "Bring your AI agent (Instinct, Hermes etc) to",
+      "publishedAt": "2026-12-19T08:01:00Z",
+      "published_at": "2026-12-19T08:01:00Z",
+      "votes_count": 150,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "199c90d5",
+      "title": "产品更新：Helix GTM",
+      "title_en": "Helix GTM",
+      "url": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Each GTM task as an AI tool For founders, CMOs",
+      "summary_zh": "Each GTM task as an AI tool For founders, CMOs",
+      "publishedAt": "2026-12-19T08:01:00Z",
+      "published_at": "2026-12-19T08:01:00Z",
+      "votes_count": 135,
+      "featured": true,
+      "topics": [
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "206",
+          "name": "Growth Hacking",
+          "slug": "growth-hacking"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "18aad408",
+      "title": "产品更新：Agentrail",
+      "title_en": "Agentrail",
+      "url": "https://www.producthunt.com/products/agentrail-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/agentrail-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Analytics, Evals & Gateway for AI Agent Users",
+      "summary_zh": "Analytics, Evals & Gateway for AI Agent Users",
+      "publishedAt": "2026-12-19T08:01:00Z",
+      "published_at": "2026-12-19T08:01:00Z",
+      "votes_count": 133,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "a18b7b13",
+      "title": "让AI为芯片「降温」：Discove",
+      "title_en": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+      "summary_zh": "让AI为芯片「降温」：Discovered Materials缩短材料研发周期",
+      "publishedAt": "2026-12-19T23:13:24Z",
+      "published_at": "2026-12-19T23:13:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "fdf14eff",
+      "title": "AI资讯更新：AI for Scienc",
+      "title_en": "AI for Science（AI4S）",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "AI for Science（AI4S）",
+      "summary_zh": "AI for Science（AI4S）",
+      "publishedAt": "2026-12-19T23:13:24Z",
+      "published_at": "2026-12-19T23:13:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "7ca22919",
+      "title": "告别长序列OOM与动态拖尾！浙大等将",
+      "title_en": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+      "summary_zh": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+      "publishedAt": "2026-12-19T23:13:24Z",
+      "published_at": "2026-12-19T23:13:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "77b3fd92",
+      "title": "特朗普：我们不生产芯片，芯片是中国制",
+      "title_en": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwOTQwMTYzNQ%3D%3D&chksm=8196a309a215d99b8a9166cbc1c5bc1811d38046cfa01524ebbbdb382caf8085690895594799&idx=1&mid=2654019307&scene=126&sessionid=1797696895&sn=4a0822c7ab74cc3e7133687c04df993a&wxdesk_comment_id=4833045914233552896",
+      "source": "微信10w+热文",
+      "source_type": null,
+      "sourceName": "微信10w+热文",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzAwOTQwMTYzNQ%3D%3D&chksm=8196a309a215d99b8a9166cbc1c5bc1811d38046cfa01524ebbbdb382caf8085690895594799&idx=1&mid=2654019307&scene=126&sessionid=1797696895&sn=4a0822c7ab74cc3e7133687c04df993a&wxdesk_comment_id=4833045914233552896",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的",
+      "summary_zh": "特朗普：我们不生产芯片，芯片是中国制造的，确切来说是中国台湾；讨论不把芯片卖给那个生产芯片的",
+      "publishedAt": "2026-12-19T23:13:24Z",
+      "published_at": "2026-12-19T23:13:24Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
