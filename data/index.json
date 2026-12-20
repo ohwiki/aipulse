@@ -1,9 +1,137 @@
 {
-  "generated_at": "2026-12-20T14:43:24Z",
-  "generatedAt": "2026-12-20T14:43:24Z",
-  "count": 222,
-  "total": 222,
+  "generated_at": "2026-12-20T23:43:31Z",
+  "generatedAt": "2026-12-20T23:43:31Z",
+  "count": 223,
+  "total": 223,
   "entries": [
+    {
+      "date": "2026-12-21",
+      "generated_at": "2026-12-20T23:43:31Z",
+      "generatedAt": "2026-12-20T23:43:31Z",
+      "total": 6,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "89eb29fb",
+          "title": "AI资讯更新：ZizkaDB",
+          "title_en": "ZizkaDB",
+          "url": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open-source compliance database for AI agents",
+          "summary_zh": "Open-source compliance database for AI agents",
+          "publishedAt": "2026-12-20T08:01:00Z",
+          "published_at": "2026-12-20T08:01:00Z",
+          "votes_count": 194,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b22a9255",
+          "title": "产品更新：Morgen MCP",
+          "title_en": "Morgen MCP",
+          "url": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Plan your day by asking Claude or ChatGPT Morg",
+          "summary_zh": "Plan your day by asking Claude or ChatGPT Morg",
+          "publishedAt": "2026-12-20T08:01:00Z",
+          "published_at": "2026-12-20T08:01:00Z",
+          "votes_count": 162,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "256",
+              "name": "Calendar",
+              "slug": "calendar"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "cec4f8a1",
+          "title": "产品更新：Aureum",
+          "title_en": "Aureum",
+          "url": "https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/aureum-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Talk to satellites. Track what’s really happen",
+          "summary_zh": "Talk to satellites. Track what’s really happen",
+          "publishedAt": "2026-12-20T08:01:00Z",
+          "published_at": "2026-12-20T08:01:00Z",
+          "votes_count": 129,
+          "featured": true,
+          "topics": [
+            {
+              "id": "108",
+              "name": "Analytics",
+              "slug": "analytics"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "308",
+              "name": "Maps",
+              "slug": "maps"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "generated_at": "2026-12-20T14:43:24Z",
