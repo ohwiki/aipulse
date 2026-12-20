@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-19T23:14:02Z",
-  "generatedAt": "2026-12-19T23:14:02Z",
+  "generated_at": "2026-12-20T14:43:24Z",
+  "generatedAt": "2026-12-20T14:43:24Z",
   "count": 222,
   "total": 222,
   "entries": [
     {
       "date": "2026-12-20",
-      "generated_at": "2026-12-19T23:14:02Z",
-      "generatedAt": "2026-12-19T23:14:02Z",
-      "total": 8,
+      "generated_at": "2026-12-20T14:43:24Z",
+      "generatedAt": "2026-12-20T14:43:24Z",
+      "total": 6,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "7a7ba9c1",
-          "title": "产品更新：polystatus.dev",
-          "title_en": "polystatus.dev",
-          "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "89eb29fb",
+          "title": "AI资讯更新：ZizkaDB",
+          "title_en": "ZizkaDB",
+          "url": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/zizka-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "A free status page for your site in seconds En",
-          "summary_zh": "A free status page for your site in seconds En",
-          "publishedAt": "2026-12-19T08:01:00Z",
-          "published_at": "2026-12-19T08:01:00Z",
-          "votes_count": 185,
+          "summary": "Open-source compliance database for AI agents",
+          "summary_zh": "Open-source compliance database for AI agents",
+          "publishedAt": "2026-12-20T08:01:00Z",
+          "published_at": "2026-12-20T08:01:00Z",
+          "votes_count": 149,
           "featured": true,
           "topics": [
             {
-              "id": "88",
-              "name": "API",
-              "slug": "api-1"
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
             },
             {
               "id": "267",
@@ -45,28 +45,33 @@
               "id": "268",
               "name": "Artificial Intelligence",
               "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
             }
           ],
           "score_details": null
         },
         {
-          "id": "bb5b750b",
-          "title": "产品更新：Botato",
-          "title_en": "Botato",
-          "url": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "b22a9255",
+          "title": "产品更新：Morgen MCP",
+          "title_en": "Morgen MCP",
+          "url": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/botato-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/morgen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Bring your AI agent (Instinct, Hermes etc) to",
-          "summary_zh": "Bring your AI agent (Instinct, Hermes etc) to",
-          "publishedAt": "2026-12-19T08:01:00Z",
-          "published_at": "2026-12-19T08:01:00Z",
-          "votes_count": 150,
+          "summary": "Plan your day by asking Claude or ChatGPT Morg",
+          "summary_zh": "Plan your day by asking Claude or ChatGPT Morg",
+          "publishedAt": "2026-12-20T08:01:00Z",
+          "published_at": "2026-12-20T08:01:00Z",
+          "votes_count": 126,
           "featured": true,
           "topics": [
             {
@@ -75,9 +80,9 @@
               "slug": "productivity"
             },
             {
-              "id": "252",
-              "name": "Meetings",
-              "slug": "meetings"
+              "id": "256",
+              "name": "Calendar",
+              "slug": "calendar"
             },
             {
               "id": "268",
@@ -88,41 +93,25 @@
           "score_details": null
         },
         {
-          "id": "199c90d5",
-          "title": "产品更新：Helix GTM",
-          "title_en": "Helix GTM",
-          "url": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "545dba7c",
+          "title": "答对了未必找全，看全了未必答对：RO",
+          "title_en": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/helix-gtm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Each GTM task as an AI tool For founders, CMOs",
-          "summary_zh": "Each GTM task as an AI tool For founders, CMOs",
-          "publishedAt": "2026-12-19T08:01:00Z",
-          "published_at": "2026-12-19T08:01:00Z",
-          "votes_count": 135,
-          "featured": true,
-          "topics": [
-            {
-              "id": "164",
-              "name": "Marketing",
-              "slug": "marketing"
-            },
-            {
-              "id": "206",
-              "name": "Growth Hacking",
-              "slug": "growth-hacking"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
+          "summary_zh": "答对了未必找全，看全了未必答对：ROAM-Bench揭开具身空间智能的「侥幸」与困境",
+          "publishedAt": "2026-12-20T14:42:49Z",
+          "published_at": "2026-12-20T14:42:49Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
