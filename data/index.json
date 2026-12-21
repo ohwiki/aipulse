@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-20T23:43:31Z",
-  "generatedAt": "2026-12-20T23:43:31Z",
-  "count": 223,
-  "total": 223,
+  "generated_at": "2026-12-21T18:07:36Z",
+  "generatedAt": "2026-12-21T18:07:36Z",
+  "count": 224,
+  "total": 224,
   "entries": [
+    {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-21T18:07:36Z",
+      "generatedAt": "2026-12-21T18:07:36Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "182116d1",
+          "title": "产品更新：Koji",
+          "title_en": "Koji",
+          "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Talk to 100 customers this week without bookin",
+          "summary_zh": "Talk to 100 customers this week without bookin",
+          "publishedAt": "2026-12-21T08:01:00Z",
+          "published_at": "2026-12-21T08:01:00Z",
+          "votes_count": 160,
+          "featured": true,
+          "topics": [
+            {
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "1194",
+              "name": "Vibe coding",
+              "slug": "vibe-coding"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "1a600dba",
+          "title": "产品更新：Raycast Agents",
+          "title_en": "Raycast Agents",
+          "url": "https://www.producthunt.com/products/raycast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/raycast?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Run Claude Code and Codex in one Mac app Rayca",
+          "summary_zh": "Run Claude Code and Codex in one Mac app Rayca",
+          "publishedAt": "2026-12-21T08:01:00Z",
+          "published_at": "2026-12-21T08:01:00Z",
+          "votes_count": 145,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "9b7196a5",
+          "title": "产品更新：Boski",
+          "title_en": "Boski",
+          "url": "https://www.producthunt.com/products/boski?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/boski?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Text a shopper that buys, tracks and handles y",
+          "summary_zh": "Text a shopper that buys, tracks and handles y",
+          "publishedAt": "2026-12-21T08:01:00Z",
+          "published_at": "2026-12-21T08:01:00Z",
+          "votes_count": 135,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "665",
+              "name": "Lifestyle",
+              "slug": "lifestyle"
+            },
+            {
+              "id": "713",
+              "name": "Shopping",
+              "slug": "shopping"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "generated_at": "2026-12-20T23:43:31Z",
