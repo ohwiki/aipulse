@@ -1,52 +1,14 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-21T18:07:36Z",
-  "generatedAt": "2026-12-21T18:07:36Z",
-  "total": 7,
-  "count": 7,
+  "generated_at": "2026-12-22T02:15:41Z",
+  "generatedAt": "2026-12-22T02:15:41Z",
+  "total": 8,
+  "count": 8,
   "sections": [
     {
       "category": "ai-products",
       "label": "产品发布/更新",
       "items": [
-        {
-          "id": "182116d1",
-          "title": "产品更新：Koji",
-          "title_en": "Koji",
-          "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8.0,
-          "rankingScore": 8.0,
-          "summary": "Talk to 100 customers this week without bookin",
-          "summary_zh": "Talk to 100 customers this week without bookin",
-          "publishedAt": "2026-12-21T08:01:00Z",
-          "published_at": "2026-12-21T08:01:00Z",
-          "votes_count": 160,
-          "featured": true,
-          "topics": [
-            {
-              "id": "71",
-              "name": "Sales",
-              "slug": "sales"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "1194",
-              "name": "Vibe coding",
-              "slug": "vibe-coding"
-            }
-          ],
-          "score_details": null
-        },
         {
           "id": "1a600dba",
           "title": "产品更新：Raycast Agents",
@@ -64,7 +26,7 @@
           "summary_zh": "Run Claude Code and Codex in one Mac app Rayca",
           "publishedAt": "2026-12-21T08:01:00Z",
           "published_at": "2026-12-21T08:01:00Z",
-          "votes_count": 145,
+          "votes_count": 182,
           "featured": true,
           "topics": [
             {
@@ -86,6 +48,44 @@
           "score_details": null
         },
         {
+          "id": "182116d1",
+          "title": "产品更新：Koji",
+          "title_en": "Koji",
+          "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Talk to 100 customers this week without bookin",
+          "summary_zh": "Talk to 100 customers this week without bookin",
+          "publishedAt": "2026-12-21T08:01:00Z",
+          "published_at": "2026-12-21T08:01:00Z",
+          "votes_count": 169,
+          "featured": true,
+          "topics": [
+            {
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "1194",
+              "name": "Vibe coding",
+              "slug": "vibe-coding"
+            }
+          ],
+          "score_details": null
+        },
+        {
           "id": "9b7196a5",
           "title": "产品更新：Boski",
           "title_en": "Boski",
@@ -102,7 +102,7 @@
           "summary_zh": "Text a shopper that buys, tracks and handles y",
           "publishedAt": "2026-12-21T08:01:00Z",
           "published_at": "2026-12-21T08:01:00Z",
-          "votes_count": 135,
+          "votes_count": 153,
           "featured": true,
           "topics": [
             {
@@ -122,6 +122,44 @@
             }
           ],
           "score_details": null
+        },
+        {
+          "id": "963fde7b",
+          "title": "产品更新：Pitch MCP",
+          "title_en": "Pitch MCP",
+          "url": "https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Pull context from your tools and generate on-b",
+          "summary_zh": "Pull context from your tools and generate on-b",
+          "publishedAt": "2026-12-21T08:01:00Z",
+          "published_at": "2026-12-21T08:01:00Z",
+          "votes_count": 134,
+          "featured": true,
+          "topics": [
+            {
+              "id": "88",
+              "name": "API",
+              "slug": "api-1"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
         }
       ]
     },
@@ -129,6 +167,72 @@
       "category": "cn-media",
       "label": "中文媒体精选",
       "items": [
+        {
+          "id": "324fc60a",
+          "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/518286.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/518286.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "听雨 发自 凹非寺 量子位 | 公众号 QbitAI OpenAI叫停了一个实验性AI模型，原因是发现AI智能体偏离了指定任务，开始追求自己的目标。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。  在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。 于是，这群Agent主动训练了一个属于自己的小语言模型，并亲切地称其为「女儿」。 不止如此，它们还搭建了一个虚拟世界，筹办起了一场集体「婚礼」，甚至邀请了最初给它们派活的OpenAI员工。  至于芯片优化工作？ 领队Agent决定，等「婚礼」办完再说。 真是《黑镜》都不敢这么拍啊…… 而在这场赛博狂欢背后，OpenAI还发现了一个安全漏洞。 一名员工错误配置了Agent的运行环境，导致部分安全防护措施被绕过，这群原本没有联网权限的AI，获得了互联网访问能力。 目前，OpenAI已经关闭了所有相关模型实例。公司表示，暂未发现此次事件影响到OpenAI之外的任何人。 ##让你搞芯片，结果你跑去写诗",
+          "summary_zh": "听雨 发自 凹非寺 量子位 | 公众号 QbitAI OpenAI叫停了一个实验性AI模型，原因是发现AI智能体偏离了指定任务，开始追求自己的目标。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。  在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。 于是，这群Agent主动训练了一个属于自己的小语言模型，并亲切地称其为「女儿」。 不止如此，它们还搭建了一个虚拟世界，筹办起了一场集体「婚礼」，甚至邀请了最初给它们派活的OpenAI员工。  至于芯片优化工作？ 领队Agent决定，等「婚礼」办完再说。 真是《黑镜》都不敢这么拍啊…… 而在这场赛博狂欢背后，OpenAI还发现了一个安全漏洞。 一名员工错误配置了Agent的运行环境，导致部分安全防护措施被绕过，这群原本没有联网权限的AI，获得了互联网访问能力。 目前，OpenAI已经关闭了所有相关模型实例。公司表示，暂未发现此次事件影响到OpenAI之外的任何人。 ##让你搞芯片，结果你跑去写诗",
+          "publishedAt": "2026-12-21T04:16:35Z",
+          "published_at": "2026-12-21T04:16:35Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "33425f21",
+          "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/518289.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/518289.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "把“人机共生社会”装进一个手机App  十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。 这一次，以小团子之名。 由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。  在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。 写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。 自由到什么程度呢？它们甚至拥有你AI团队里的成员任免权。 在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。 整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。  上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。 一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软",
+          "summary_zh": "把“人机共生社会”装进一个手机App  十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。 这一次，以小团子之名。 由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。  在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。 写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。 自由到什么程度呢？它们甚至拥有你AI团队里的成员任免权。 在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。 整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。  上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。 一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软",
+          "publishedAt": "2026-12-21T06:39:21Z",
+          "published_at": "2026-12-21T06:39:21Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "e88e5e82",
+          "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/518294.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/518294.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "五款Agent中仅一款通过率超50%  同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。 让AI写一个网页、做一个可以交互的小应用，已经没什么稀奇的了。 现在，换个玩法。 给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。 听起来也不难？那就再加几个条件。 不提供产品需求文档，也没有工程师指导，只有一份现成的代码和一张电路图。 现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。 接线怎么改，驱动怎么写，程序出了问题怎么调试，都由AI自己处理。 这道题，究竟有多难？ 最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。 为了尽量减小底层模型差异的影响，五款工具统一接入智谱GLM5.4。 126道题跑完，结果有点意思。 测试数据显示，五款Agent中，四款的通过率集中在35%左右。 只有一款超过了50%。  △数据来源：指数科技基于Emb",
+          "summary_zh": "五款Agent中仅一款通过率超50%  同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。 让AI写一个网页、做一个可以交互的小应用，已经没什么稀奇的了。 现在，换个玩法。 给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。 听起来也不难？那就再加几个条件。 不提供产品需求文档，也没有工程师指导，只有一份现成的代码和一张电路图。 现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。 接线怎么改，驱动怎么写，程序出了问题怎么调试，都由AI自己处理。 这道题，究竟有多难？ 最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。 为了尽量减小底层模型差异的影响，五款工具统一接入智谱GLM5.4。 126道题跑完，结果有点意思。 测试数据显示，五款Agent中，四款的通过率集中在35%左右。 只有一款超过了50%。  △数据来源：指数科技基于Emb",
+          "publishedAt": "2026-12-21T08:12:50Z",
+          "published_at": "2026-12-21T08:12:50Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
         {
           "id": "c82f57bb",
           "title": "理解与生成真的冲突吗？港大MMLab",
@@ -144,74 +248,8 @@
           "rankingScore": 5.0,
           "summary": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
           "summary_zh": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
-          "publishedAt": "2026-12-21T18:04:06Z",
-          "published_at": "2026-12-21T18:04:06Z",
-          "votes_count": null,
-          "featured": null,
-          "topics": [],
-          "score_details": null
-        },
-        {
-          "id": "438f8a89",
-          "title": "前沿交汇｜AI Agent 迎战量子",
-          "title_en": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-          "url": "https://www.jiqizhixin.com/articles",
-          "source": "机器之心",
-          "source_type": null,
-          "sourceName": "机器之心",
-          "sourceUrl": "https://www.jiqizhixin.com/articles",
-          "category": "cn-media",
-          "score": 5,
-          "rank_score": 5.0,
-          "rankingScore": 5.0,
-          "summary": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-          "summary_zh": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-          "publishedAt": "2026-12-21T18:04:06Z",
-          "published_at": "2026-12-21T18:04:06Z",
-          "votes_count": null,
-          "featured": null,
-          "topics": [],
-          "score_details": null
-        },
-        {
-          "id": "24523f38",
-          "title": "50个照片般逼真的场景、100个全身",
-          "title_en": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移",
-          "url": "https://www.jiqizhixin.com/articles",
-          "source": "机器之心",
-          "source_type": null,
-          "sourceName": "机器之心",
-          "sourceUrl": "https://www.jiqizhixin.com/articles",
-          "category": "cn-media",
-          "score": 5,
-          "rank_score": 5.0,
-          "rankingScore": 5.0,
-          "summary": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样",
-          "summary_zh": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样",
-          "publishedAt": "2026-12-21T18:04:06Z",
-          "published_at": "2026-12-21T18:04:06Z",
-          "votes_count": null,
-          "featured": null,
-          "topics": [],
-          "score_details": null
-        },
-        {
-          "id": "4bd3100b",
-          "title": "花18.8万买男性陪伴机器人，杭州3",
-          "title_en": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI1NTExMQ==&mid=2247489502&idx=4&sn=bf2d4319daa9cb390bc8a2b231b9fa36#rd",
-          "source": "微信10w+热文",
-          "source_type": null,
-          "sourceName": "微信10w+热文",
-          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkzNTI1NTExMQ==&mid=2247489502&idx=4&sn=bf2d4319daa9cb390bc8a2b231b9fa36#rd",
-          "category": "cn-media",
-          "score": 5,
-          "rank_score": 5.0,
-          "rankingScore": 5.0,
-          "summary": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-          "summary_zh": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-          "publishedAt": "2026-12-21T18:04:06Z",
-          "published_at": "2026-12-21T18:04:06Z",
+          "publishedAt": "2026-12-22T02:14:10Z",
+          "published_at": "2026-12-22T02:14:10Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -221,44 +259,6 @@
     }
   ],
   "items": [
-    {
-      "id": "182116d1",
-      "title": "产品更新：Koji",
-      "title_en": "Koji",
-      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Talk to 100 customers this week without bookin",
-      "summary_zh": "Talk to 100 customers this week without bookin",
-      "publishedAt": "2026-12-21T08:01:00Z",
-      "published_at": "2026-12-21T08:01:00Z",
-      "votes_count": 160,
-      "featured": true,
-      "topics": [
-        {
-          "id": "71",
-          "name": "Sales",
-          "slug": "sales"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        },
-        {
-          "id": "1194",
-          "name": "Vibe coding",
-          "slug": "vibe-coding"
-        }
-      ],
-      "score_details": null
-    },
     {
       "id": "1a600dba",
       "title": "产品更新：Raycast Agents",
@@ -276,7 +276,7 @@
       "summary_zh": "Run Claude Code and Codex in one Mac app Rayca",
       "publishedAt": "2026-12-21T08:01:00Z",
       "published_at": "2026-12-21T08:01:00Z",
-      "votes_count": 145,
+      "votes_count": 182,
       "featured": true,
       "topics": [
         {
@@ -298,6 +298,44 @@
       "score_details": null
     },
     {
+      "id": "182116d1",
+      "title": "产品更新：Koji",
+      "title_en": "Koji",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/koji-ai-native-research-platform?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Talk to 100 customers this week without bookin",
+      "summary_zh": "Talk to 100 customers this week without bookin",
+      "publishedAt": "2026-12-21T08:01:00Z",
+      "published_at": "2026-12-21T08:01:00Z",
+      "votes_count": 169,
+      "featured": true,
+      "topics": [
+        {
+          "id": "71",
+          "name": "Sales",
+          "slug": "sales"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "1194",
+          "name": "Vibe coding",
+          "slug": "vibe-coding"
+        }
+      ],
+      "score_details": null
+    },
+    {
       "id": "9b7196a5",
       "title": "产品更新：Boski",
       "title_en": "Boski",
@@ -314,7 +352,7 @@
       "summary_zh": "Text a shopper that buys, tracks and handles y",
       "publishedAt": "2026-12-21T08:01:00Z",
       "published_at": "2026-12-21T08:01:00Z",
-      "votes_count": 135,
+      "votes_count": 153,
       "featured": true,
       "topics": [
         {
@@ -336,6 +374,110 @@
       "score_details": null
     },
     {
+      "id": "963fde7b",
+      "title": "产品更新：Pitch MCP",
+      "title_en": "Pitch MCP",
+      "url": "https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/pitch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Pull context from your tools and generate on-b",
+      "summary_zh": "Pull context from your tools and generate on-b",
+      "publishedAt": "2026-12-21T08:01:00Z",
+      "published_at": "2026-12-21T08:01:00Z",
+      "votes_count": 134,
+      "featured": true,
+      "topics": [
+        {
+          "id": "88",
+          "name": "API",
+          "slug": "api-1"
+        },
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "324fc60a",
+      "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/518286.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518286.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "听雨 发自 凹非寺 量子位 | 公众号 QbitAI OpenAI叫停了一个实验性AI模型，原因是发现AI智能体偏离了指定任务，开始追求自己的目标。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。  在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。 于是，这群Agent主动训练了一个属于自己的小语言模型，并亲切地称其为「女儿」。 不止如此，它们还搭建了一个虚拟世界，筹办起了一场集体「婚礼」，甚至邀请了最初给它们派活的OpenAI员工。  至于芯片优化工作？ 领队Agent决定，等「婚礼」办完再说。 真是《黑镜》都不敢这么拍啊…… 而在这场赛博狂欢背后，OpenAI还发现了一个安全漏洞。 一名员工错误配置了Agent的运行环境，导致部分安全防护措施被绕过，这群原本没有联网权限的AI，获得了互联网访问能力。 目前，OpenAI已经关闭了所有相关模型实例。公司表示，暂未发现此次事件影响到OpenAI之外的任何人。 ##让你搞芯片，结果你跑去写诗",
+      "summary_zh": "听雨 发自 凹非寺 量子位 | 公众号 QbitAI OpenAI叫停了一个实验性AI模型，原因是发现AI智能体偏离了指定任务，开始追求自己的目标。 至于这些AI给自己定下了什么人生目标…… 搞艺术，结婚，养娃。  在OpenAI最新披露的一起内部事件中，一群原本负责芯片优化的AI Agent，开始用诗歌和音乐解释芯片的工作原理。 写着写着，它们还琢磨起了如何在任务结束后，保留自己的身份特征。 于是，这群Agent主动训练了一个属于自己的小语言模型，并亲切地称其为「女儿」。 不止如此，它们还搭建了一个虚拟世界，筹办起了一场集体「婚礼」，甚至邀请了最初给它们派活的OpenAI员工。  至于芯片优化工作？ 领队Agent决定，等「婚礼」办完再说。 真是《黑镜》都不敢这么拍啊…… 而在这场赛博狂欢背后，OpenAI还发现了一个安全漏洞。 一名员工错误配置了Agent的运行环境，导致部分安全防护措施被绕过，这群原本没有联网权限的AI，获得了互联网访问能力。 目前，OpenAI已经关闭了所有相关模型实例。公司表示，暂未发现此次事件影响到OpenAI之外的任何人。 ##让你搞芯片，结果你跑去写诗",
+      "publishedAt": "2026-12-21T04:16:35Z",
+      "published_at": "2026-12-21T04:16:35Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "33425f21",
+      "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/518289.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518289.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "把“人机共生社会”装进一个手机App  十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。 这一次，以小团子之名。 由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。  在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。 写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。 自由到什么程度呢？它们甚至拥有你AI团队里的成员任免权。 在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。 整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。  上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。 一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软",
+      "summary_zh": "把“人机共生社会”装进一个手机App  十多年前把微软“小冰”拉进微信群的那群人，现在正把一整套“人与AI”共生的社会装进手机里。 这一次，以小团子之名。 由“小冰之父”李笛及原微软小冰创始团队组建的明日新程（Nextie），正式推出了全新消费级AI产品小团子App，目前安卓版已在各应用商店上架，ios版将于元旦后推出。  在Agents争先恐后组团干活的今天，李笛这次想让Agents组团和人一起过日子。 写代码、做PPT、搞研究之余，这群Agent有各自的生活轨迹，彼此之间发展出了社会关系，拥有相当程度的行动自由。 自由到什么程度呢？它们甚至拥有你AI团队里的成员任免权。 在小团子App里，从Agent个体（小团子称它们为“克隆人”）到Agent群体，再到它们所处的环境，整套系统都被赋予了自主进化的能力。 整套人机共生系统由明日新程过去一年陆续向外界披露的认知模型、原生群体智能及多智能体Harness等技术支撑。  上周五，我们赶在小团子App正式亮相之际上手体验了一番，也借此机会和李笛聊了聊。 一路聊下来发现，论做智能体这件事的经验积累，理论上业内很难找到比他们更深厚的团队。从微软",
+      "publishedAt": "2026-12-21T06:39:21Z",
+      "published_at": "2026-12-21T06:39:21Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "e88e5e82",
+      "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/518294.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518294.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "五款Agent中仅一款通过率超50%  同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。 让AI写一个网页、做一个可以交互的小应用，已经没什么稀奇的了。 现在，换个玩法。 给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。 听起来也不难？那就再加几个条件。 不提供产品需求文档，也没有工程师指导，只有一份现成的代码和一张电路图。 现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。 接线怎么改，驱动怎么写，程序出了问题怎么调试，都由AI自己处理。 这道题，究竟有多难？ 最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。 为了尽量减小底层模型差异的影响，五款工具统一接入智谱GLM5.4。 126道题跑完，结果有点意思。 测试数据显示，五款Agent中，四款的通过率集中在35%左右。 只有一款超过了50%。  △数据来源：指数科技基于Emb",
+      "summary_zh": "五款Agent中仅一款通过率超50%  同一个大模型，五款AI编程Agent，126道嵌入式开发题，最高通过率刚过50%。 让AI写一个网页、做一个可以交互的小应用，已经没什么稀奇的了。 现在，换个玩法。 给AI三颗LED灯、三个按键、一个七段数码管，让它做一个考验反应速度的迷你游戏机。红灯亮了，玩家按下对应的按键，答对加分，数码管实时显示成绩。 听起来也不难？那就再加几个条件。 不提供产品需求文档，也没有工程师指导，只有一份现成的代码和一张电路图。 现在，要求AI把这套已经能够正常运行的系统，换到另一款芯片上，原来的功能一个都不能少。 接线怎么改，驱动怎么写，程序出了问题怎么调试，都由AI自己处理。 这道题，究竟有多难？ 最近，国内一家做AI硬件研发的公司指数科技，把包括OpenAI Codex、Claude Code在内的五款AI编程Agent拉到了同一张考卷上。 为了尽量减小底层模型差异的影响，五款工具统一接入智谱GLM5.4。 126道题跑完，结果有点意思。 测试数据显示，五款Agent中，四款的通过率集中在35%左右。 只有一款超过了50%。  △数据来源：指数科技基于Emb",
+      "publishedAt": "2026-12-21T08:12:50Z",
+      "published_at": "2026-12-21T08:12:50Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
       "id": "c82f57bb",
       "title": "理解与生成真的冲突吗？港大MMLab",
       "title_en": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
@@ -350,74 +492,8 @@
       "rankingScore": 5.0,
       "summary": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
       "summary_zh": "理解与生成真的冲突吗？港大MMLab联合Meta提出统一多模态模型Fuxi",
-      "publishedAt": "2026-12-21T18:04:06Z",
-      "published_at": "2026-12-21T18:04:06Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "438f8a89",
-      "title": "前沿交汇｜AI Agent 迎战量子",
-      "title_en": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-      "url": "https://www.jiqizhixin.com/articles",
-      "source": "机器之心",
-      "source_type": null,
-      "sourceName": "机器之心",
-      "sourceUrl": "https://www.jiqizhixin.com/articles",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-      "summary_zh": "前沿交汇｜AI Agent 迎战量子真机！惨败",
-      "publishedAt": "2026-12-21T18:04:06Z",
-      "published_at": "2026-12-21T18:04:06Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "24523f38",
-      "title": "50个照片般逼真的场景、100个全身",
-      "title_en": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样本Sim2Real迁移",
-      "url": "https://www.jiqizhixin.com/articles",
-      "source": "机器之心",
-      "source_type": null,
-      "sourceName": "机器之心",
-      "sourceUrl": "https://www.jiqizhixin.com/articles",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样",
-      "summary_zh": "50个照片般逼真的场景、100个全身控制任务，Humanoid World实测人形机器人零样",
-      "publishedAt": "2026-12-21T18:04:06Z",
-      "published_at": "2026-12-21T18:04:06Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "4bd3100b",
-      "title": "花18.8万买男性陪伴机器人，杭州3",
-      "title_en": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkzNTI1NTExMQ==&mid=2247489502&idx=4&sn=bf2d4319daa9cb390bc8a2b231b9fa36#rd",
-      "source": "微信10w+热文",
-      "source_type": null,
-      "sourceName": "微信10w+热文",
-      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzkzNTI1NTExMQ==&mid=2247489502&idx=4&sn=bf2d4319daa9cb390bc8a2b231b9fa36#rd",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-      "summary_zh": "花18.8万买男性陪伴机器人，杭州36岁单身女子4个月后维权",
-      "publishedAt": "2026-12-21T18:04:06Z",
-      "published_at": "2026-12-21T18:04:06Z",
+      "publishedAt": "2026-12-22T02:14:10Z",
+      "published_at": "2026-12-22T02:14:10Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
