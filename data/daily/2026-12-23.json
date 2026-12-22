@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T16:02:07Z",
+  "generatedAt": "2026-12-22T16:02:07Z",
+  "total": 7,
+  "count": 7,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "5912bf3d",
+          "title": "产品更新：Shop Honestly",
+          "title_en": "Shop Honestly",
+          "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Honest reviews from social media, right where",
+          "summary_zh": "Honest reviews from social media, right where",
+          "publishedAt": "2026-12-22T08:00:01Z",
+          "published_at": "2026-12-22T08:00:01Z",
+          "votes_count": 202,
+          "featured": true,
+          "topics": [
+            {
+              "id": "34",
+              "name": "Chrome Extensions",
+              "slug": "chrome-extensions"
+            },
+            {
+              "id": "278",
+              "name": "E-Commerce",
+              "slug": "e-commerce"
+            },
+            {
+              "id": "713",
+              "name": "Shopping",
+              "slug": "shopping"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Opus 5.6",
+          "title_en": "Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Anthropic's new model for coding, design and 3",
+          "summary_zh": "Anthropic's new model for coding, design and 3",
+          "publishedAt": "2026-12-22T08:01:00Z",
+          "published_at": "2026-12-22T08:01:00Z",
+          "votes_count": 176,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "01a49d90",
+          "title": "产品更新：Tinct AI",
+          "title_en": "Tinct AI",
+          "url": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Same ads, more conversions. Tinct builds the p",
+          "summary_zh": "Same ads, more conversions. Tinct builds the p",
+          "publishedAt": "2026-12-22T08:01:00Z",
+          "published_at": "2026-12-22T08:01:00Z",
+          "votes_count": 154,
+          "featured": true,
+          "topics": [
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "eb55644d",
+          "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/518393.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/518393.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "聚焦物理世界感知和本体控制  讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的「笔杆轨迹还原」。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。     不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。   视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ  这一次，握笔的是机械臂。 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5.1-4B。 更让人意外的是，这颗能直接指挥机器人干活的「大脑」，只有4B参数。 要知道，从看懂物理世界，到真正上手干活，中间可隔着好几道坎： 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。 如今，紫东太初把空间理解、长程自主决策、真机控制和自主纠错这些能力，统统装进了一个端侧",
+          "summary_zh": "聚焦物理世界感知和本体控制  讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的「笔杆轨迹还原」。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。     不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。   视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ  这一次，握笔的是机械臂。 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5.1-4B。 更让人意外的是，这颗能直接指挥机器人干活的「大脑」，只有4B参数。 要知道，从看懂物理世界，到真正上手干活，中间可隔着好几道坎： 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。 如今，紫东太初把空间理解、长程自主决策、真机控制和自主纠错这些能力，统统装进了一个端侧",
+          "publishedAt": "2026-12-21T18:26:18Z",
+          "published_at": "2026-12-21T18:26:18Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "059b7d5c",
+          "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+          "title_en": null,
+          "url": "https://www.qbitai.com/2026/12/518444.html",
+          "source": "量子位",
+          "source_type": null,
+          "sourceName": "量子位",
+          "sourceUrl": "https://www.qbitai.com/2026/12/518444.html",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "“把AI当外挂换不来生产力”  过去四年，企业界掀起了密集的AI转型潮—— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。 中欧国际工商学院AI与管理创新研究中心主任、深圳市硅基管理创新研究院创始执行院长方跃教授，从买单方与应用方的视角，点出了企业AI落地卡壳的根源：  技术并不等于价值，我们说技术会带来生产力，但是并不等于生产力。要想让生产力得到真正的发挥释放，需要企业在中间做很多工作。      过去的组织架构，建立在劳动力、技术工具与生产资料三者泾渭分明的假设之上：HR管人，IT管技术。 如今，AI第一次同时跨入了这三个维度，直接冲击了原有的金字塔分权结构、绩效考核与权责边界。 个人赋能跑在了组织前面。 如何把员工脑子里的个人经验转化为像大模型一样进化的组织智慧，如何将AI当作真正的员工来培养，甚至在一场伤筋动骨的组织手术中完成“大象转身”，成了企业一把手必须面对的新",
+          "summary_zh": "“把AI当外挂换不来生产力”  过去四年，企业界掀起了密集的AI转型潮—— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。 中欧国际工商学院AI与管理创新研究中心主任、深圳市硅基管理创新研究院创始执行院长方跃教授，从买单方与应用方的视角，点出了企业AI落地卡壳的根源：  技术并不等于价值，我们说技术会带来生产力，但是并不等于生产力。要想让生产力得到真正的发挥释放，需要企业在中间做很多工作。      过去的组织架构，建立在劳动力、技术工具与生产资料三者泾渭分明的假设之上：HR管人，IT管技术。 如今，AI第一次同时跨入了这三个维度，直接冲击了原有的金字塔分权结构、绩效考核与权责边界。 个人赋能跑在了组织前面。 如何把员工脑子里的个人经验转化为像大模型一样进化的组织智慧，如何将AI当作真正的员工来培养，甚至在一场伤筋动骨的组织手术中完成“大象转身”，成了企业一把手必须面对的新",
+          "publishedAt": "2026-12-21T18:42:33Z",
+          "published_at": "2026-12-21T18:42:33Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "1c957b69",
+          "title": "厘清智能发布 Litchi Worl",
+          "title_en": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理",
+          "summary_zh": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理",
+          "publishedAt": "2026-12-22T16:01:00Z",
+          "published_at": "2026-12-22T16:01:00Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "d36654fe",
+          "title": "让机器人先验证再执行！MMLab@N",
+          "title_en": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+          "summary_zh": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+          "publishedAt": "2026-12-22T16:01:00Z",
+          "published_at": "2026-12-22T16:01:00Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "5912bf3d",
+      "title": "产品更新：Shop Honestly",
+      "title_en": "Shop Honestly",
+      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Honest reviews from social media, right where",
+      "summary_zh": "Honest reviews from social media, right where",
+      "publishedAt": "2026-12-22T08:00:01Z",
+      "published_at": "2026-12-22T08:00:01Z",
+      "votes_count": 202,
+      "featured": true,
+      "topics": [
+        {
+          "id": "34",
+          "name": "Chrome Extensions",
+          "slug": "chrome-extensions"
+        },
+        {
+          "id": "278",
+          "name": "E-Commerce",
+          "slug": "e-commerce"
+        },
+        {
+          "id": "713",
+          "name": "Shopping",
+          "slug": "shopping"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "dd71eb86",
+      "title": "产品更新：Claude Opus 5.6",
+      "title_en": "Claude Opus 5.6",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Anthropic's new model for coding, design and 3",
+      "summary_zh": "Anthropic's new model for coding, design and 3",
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "published_at": "2026-12-22T08:01:00Z",
+      "votes_count": 176,
+      "featured": true,
+      "topics": [
+        {
+          "id": "44",
+          "name": "Design Tools",
+          "slug": "design-tools"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "01a49d90",
+      "title": "产品更新：Tinct AI",
+      "title_en": "Tinct AI",
+      "url": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Same ads, more conversions. Tinct builds the p",
+      "summary_zh": "Same ads, more conversions. Tinct builds the p",
+      "publishedAt": "2026-12-22T08:01:00Z",
+      "published_at": "2026-12-22T08:01:00Z",
+      "votes_count": 154,
+      "featured": true,
+      "topics": [
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "237",
+          "name": "SaaS",
+          "slug": "saas"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "eb55644d",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/518393.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518393.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "聚焦物理世界感知和本体控制  讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的「笔杆轨迹还原」。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。     不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。   视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ  这一次，握笔的是机械臂。 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5.1-4B。 更让人意外的是，这颗能直接指挥机器人干活的「大脑」，只有4B参数。 要知道，从看懂物理世界，到真正上手干活，中间可隔着好几道坎： 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。 如今，紫东太初把空间理解、长程自主决策、真机控制和自主纠错这些能力，统统装进了一个端侧",
+      "summary_zh": "聚焦物理世界感知和本体控制  讲真，这几天GPT-6.3 Astra对多模态的冲击也太强了。 一众新玩法随之走红，比如最近刷屏的「笔杆轨迹还原」。 哪怕笔尖和纸面完全处于视野盲区，仅凭笔杆末端的细微晃动，模型就能推断出人究竟写了什么。     不过，看到这儿，我们倒是冒出了一个更大胆的想法—— 刚才是人写，AI猜。 那要是把笔递给AI，让它亲自动手呢？ 巧了，最近国内一家大模型厂商，还真晒出了一段这样的真机演示。   视频链接：https://mp.weixin.qq.com/s/84zo6zSi-7wKJto2d-6YCQ  这一次，握笔的是机械臂。 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5.1-4B。 更让人意外的是，这颗能直接指挥机器人干活的「大脑」，只有4B参数。 要知道，从看懂物理世界，到真正上手干活，中间可隔着好几道坎： 既要看懂眼前的环境，又要自己拆解任务、规划动作，还得时刻盯着执行结果。万一哪一步出了岔子，要能自己发现、自己纠正，再接着往下干。 如今，紫东太初把空间理解、长程自主决策、真机控制和自主纠错这些能力，统统装进了一个端侧",
+      "publishedAt": "2026-12-21T18:26:18Z",
+      "published_at": "2026-12-21T18:26:18Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "059b7d5c",
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "title_en": null,
+      "url": "https://www.qbitai.com/2026/12/518444.html",
+      "source": "量子位",
+      "source_type": null,
+      "sourceName": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518444.html",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "“把AI当外挂换不来生产力”  过去四年，企业界掀起了密集的AI转型潮—— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。 中欧国际工商学院AI与管理创新研究中心主任、深圳市硅基管理创新研究院创始执行院长方跃教授，从买单方与应用方的视角，点出了企业AI落地卡壳的根源：  技术并不等于价值，我们说技术会带来生产力，但是并不等于生产力。要想让生产力得到真正的发挥释放，需要企业在中间做很多工作。      过去的组织架构，建立在劳动力、技术工具与生产资料三者泾渭分明的假设之上：HR管人，IT管技术。 如今，AI第一次同时跨入了这三个维度，直接冲击了原有的金字塔分权结构、绩效考核与权责边界。 个人赋能跑在了组织前面。 如何把员工脑子里的个人经验转化为像大模型一样进化的组织智慧，如何将AI当作真正的员工来培养，甚至在一场伤筋动骨的组织手术中完成“大象转身”，成了企业一把手必须面对的新",
+      "summary_zh": "“把AI当外挂换不来生产力”  过去四年，企业界掀起了密集的AI转型潮—— 成立专项领导小组、推进局部场景试点、喊出All-in-AI与AI First的口号，几乎成了所有公司的标准动作。 技术投入与芯片采购在持续加码，但多数企业真正看重的财务指标，依然没有出现明显的增长曲线。 简单来说，把AI当成外挂工具，换不来组织层面的真实生产力。 中欧国际工商学院AI与管理创新研究中心主任、深圳市硅基管理创新研究院创始执行院长方跃教授，从买单方与应用方的视角，点出了企业AI落地卡壳的根源：  技术并不等于价值，我们说技术会带来生产力，但是并不等于生产力。要想让生产力得到真正的发挥释放，需要企业在中间做很多工作。      过去的组织架构，建立在劳动力、技术工具与生产资料三者泾渭分明的假设之上：HR管人，IT管技术。 如今，AI第一次同时跨入了这三个维度，直接冲击了原有的金字塔分权结构、绩效考核与权责边界。 个人赋能跑在了组织前面。 如何把员工脑子里的个人经验转化为像大模型一样进化的组织智慧，如何将AI当作真正的员工来培养，甚至在一场伤筋动骨的组织手术中完成“大象转身”，成了企业一把手必须面对的新",
+      "publishedAt": "2026-12-21T18:42:33Z",
+      "published_at": "2026-12-21T18:42:33Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "1c957b69",
+      "title": "厘清智能发布 Litchi Worl",
+      "title_en": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理",
+      "summary_zh": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理",
+      "publishedAt": "2026-12-22T16:01:00Z",
+      "published_at": "2026-12-22T16:01:00Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "d36654fe",
+      "title": "让机器人先验证再执行！MMLab@N",
+      "title_en": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+      "summary_zh": "让机器人先验证再执行！MMLab@NTU提出LEAP，用Lean 4表达可行动作集合",
+      "publishedAt": "2026-12-22T16:01:00Z",
+      "published_at": "2026-12-22T16:01:00Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}

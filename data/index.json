@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-22T02:15:41Z",
-  "generatedAt": "2026-12-22T02:15:41Z",
-  "count": 224,
-  "total": 224,
+  "generated_at": "2026-12-22T16:02:07Z",
+  "generatedAt": "2026-12-22T16:02:07Z",
+  "count": 225,
+  "total": 225,
   "entries": [
+    {
+      "date": "2026-12-23",
+      "generated_at": "2026-12-22T16:02:07Z",
+      "generatedAt": "2026-12-22T16:02:07Z",
+      "total": 7,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Opus 5.6",
+          "title_en": "Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Anthropic's new model for coding, design and 3",
+          "summary_zh": "Anthropic's new model for coding, design and 3",
+          "publishedAt": "2026-12-22T08:01:00Z",
+          "published_at": "2026-12-22T08:01:00Z",
+          "votes_count": 176,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "01a49d90",
+          "title": "产品更新：Tinct AI",
+          "title_en": "Tinct AI",
+          "url": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Same ads, more conversions. Tinct builds the p",
+          "summary_zh": "Same ads, more conversions. Tinct builds the p",
+          "publishedAt": "2026-12-22T08:01:00Z",
+          "published_at": "2026-12-22T08:01:00Z",
+          "votes_count": 154,
+          "featured": true,
+          "topics": [
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "5912bf3d",
+          "title": "产品更新：Shop Honestly",
+          "title_en": "Shop Honestly",
+          "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Honest reviews from social media, right where",
+          "summary_zh": "Honest reviews from social media, right where",
+          "publishedAt": "2026-12-22T08:00:01Z",
+          "published_at": "2026-12-22T08:00:01Z",
+          "votes_count": 202,
+          "featured": true,
+          "topics": [
+            {
+              "id": "34",
+              "name": "Chrome Extensions",
+              "slug": "chrome-extensions"
+            },
+            {
+              "id": "278",
+              "name": "E-Commerce",
+              "slug": "e-commerce"
+            },
+            {
+              "id": "713",
+              "name": "Shopping",
+              "slug": "shopping"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "generated_at": "2026-12-22T02:15:41Z",
