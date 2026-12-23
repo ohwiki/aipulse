@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-23T00:35:52Z",
-  "generatedAt": "2026-12-23T00:35:52Z",
+  "generated_at": "2026-12-23T15:56:21Z",
+  "generatedAt": "2026-12-23T15:56:21Z",
   "count": 225,
   "total": 225,
   "entries": [
     {
       "date": "2026-12-23",
-      "generated_at": "2026-12-23T00:35:52Z",
-      "generatedAt": "2026-12-23T00:35:52Z",
-      "total": 8,
+      "generated_at": "2026-12-23T15:56:21Z",
+      "generatedAt": "2026-12-23T15:56:21Z",
+      "total": 7,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "dd71eb86",
-          "title": "产品更新：Claude Opus 5.6",
-          "title_en": "Claude Opus 5.6",
-          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "f3750184",
+          "title": "产品更新：Playyy",
+          "title_en": "Playyy",
+          "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Anthropic's new model for coding, design and 3",
-          "summary_zh": "Anthropic's new model for coding, design and 3",
-          "publishedAt": "2026-12-22T08:01:00Z",
-          "published_at": "2026-12-22T08:01:00Z",
-          "votes_count": 228,
+          "summary": "Create editable designs, decks & sites on one",
+          "summary_zh": "Create editable designs, decks & sites on one",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 206,
           "featured": true,
           "topics": [
             {
@@ -36,48 +36,43 @@
               "name": "Design Tools",
               "slug": "design-tools"
             },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "01a49d90",
-          "title": "产品更新：Tinct AI",
-          "title_en": "Tinct AI",
-          "url": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/tinct-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Same ads, more conversions. Tinct builds the p",
-          "summary_zh": "Same ads, more conversions. Tinct builds the p",
-          "publishedAt": "2026-12-22T08:01:00Z",
-          "published_at": "2026-12-22T08:01:00Z",
-          "votes_count": 186,
-          "featured": true,
-          "topics": [
             {
               "id": "164",
               "name": "Marketing",
               "slug": "marketing"
             },
             {
-              "id": "237",
-              "name": "SaaS",
-              "slug": "saas"
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4e450eff",
+          "title": "产品更新：Mistral 5",
+          "title_en": "Mistral 5",
+          "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open-weight frontier models for agentic and co",
+          "summary_zh": "Open-weight frontier models for agentic and co",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 168,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
             },
             {
               "id": "268",
@@ -88,39 +83,39 @@
           "score_details": null
         },
         {
-          "id": "ed77d08e",
-          "title": "AI资讯更新：MotionUIKit",
-          "title_en": "MotionUIKit",
-          "url": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "eae8a1cf",
+          "title": "产品更新：RunEvr Collabor",
+          "title_en": "RunEvr Collaborative Boards",
+          "url": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "The design engineer’s eye your AI agent never",
-          "summary_zh": "The design engineer’s eye your AI agent never",
-          "publishedAt": "2026-12-22T08:01:00Z",
-          "published_at": "2026-12-22T08:01:00Z",
-          "votes_count": 125,
+          "summary": "Interactive Boards for calls, review and colla",
+          "summary_zh": "Interactive Boards for calls, review and colla",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 147,
           "featured": true,
           "topics": [
             {
-              "id": "44",
-              "name": "Design Tools",
-              "slug": "design-tools"
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
             },
             {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
             },
             {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
             }
           ],
           "score_details": null
