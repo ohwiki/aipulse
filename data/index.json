@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T16:02:07Z",
-  "generatedAt": "2026-12-22T16:02:07Z",
+  "generated_at": "2026-12-23T00:35:52Z",
+  "generatedAt": "2026-12-23T00:35:52Z",
   "count": 225,
   "total": 225,
   "entries": [
     {
       "date": "2026-12-23",
-      "generated_at": "2026-12-22T16:02:07Z",
-      "generatedAt": "2026-12-22T16:02:07Z",
-      "total": 7,
+      "generated_at": "2026-12-23T00:35:52Z",
+      "generatedAt": "2026-12-23T00:35:52Z",
+      "total": 8,
       "sectionCount": 2,
       "highlights": [
         {
@@ -28,7 +28,7 @@
           "summary_zh": "Anthropic's new model for coding, design and 3",
           "publishedAt": "2026-12-22T08:01:00Z",
           "published_at": "2026-12-22T08:01:00Z",
-          "votes_count": 176,
+          "votes_count": 228,
           "featured": true,
           "topics": [
             {
@@ -66,7 +66,7 @@
           "summary_zh": "Same ads, more conversions. Tinct builds the p",
           "publishedAt": "2026-12-22T08:01:00Z",
           "published_at": "2026-12-22T08:01:00Z",
-          "votes_count": 154,
+          "votes_count": 186,
           "featured": true,
           "topics": [
             {
@@ -88,39 +88,39 @@
           "score_details": null
         },
         {
-          "id": "5912bf3d",
-          "title": "产品更新：Shop Honestly",
-          "title_en": "Shop Honestly",
-          "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "ed77d08e",
+          "title": "AI资讯更新：MotionUIKit",
+          "title_en": "MotionUIKit",
+          "url": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/motionuikit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Honest reviews from social media, right where",
-          "summary_zh": "Honest reviews from social media, right where",
-          "publishedAt": "2026-12-22T08:00:01Z",
-          "published_at": "2026-12-22T08:00:01Z",
-          "votes_count": 202,
+          "summary": "The design engineer’s eye your AI agent never",
+          "summary_zh": "The design engineer’s eye your AI agent never",
+          "publishedAt": "2026-12-22T08:01:00Z",
+          "published_at": "2026-12-22T08:01:00Z",
+          "votes_count": 125,
           "featured": true,
           "topics": [
             {
-              "id": "34",
-              "name": "Chrome Extensions",
-              "slug": "chrome-extensions"
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
             },
             {
-              "id": "278",
-              "name": "E-Commerce",
-              "slug": "e-commerce"
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
             },
             {
-              "id": "713",
-              "name": "Shopping",
-              "slug": "shopping"
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
             }
           ],
           "score_details": null
