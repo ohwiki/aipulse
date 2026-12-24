@@ -1,9 +1,127 @@
 {
-  "generated_at": "2026-12-23T15:56:21Z",
-  "generatedAt": "2026-12-23T15:56:21Z",
-  "count": 225,
-  "total": 225,
+  "generated_at": "2026-12-24T00:32:02Z",
+  "generatedAt": "2026-12-24T00:32:02Z",
+  "count": 226,
+  "total": 226,
   "entries": [
+    {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-24T00:32:02Z",
+      "generatedAt": "2026-12-24T00:32:02Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "f3750184",
+          "title": "产品更新：Playyy",
+          "title_en": "Playyy",
+          "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Create editable designs, decks & sites on one",
+          "summary_zh": "Create editable designs, decks & sites on one",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 250,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4e450eff",
+          "title": "产品更新：Mistral 5",
+          "title_en": "Mistral 5",
+          "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open-weight frontier models for agentic and co",
+          "summary_zh": "Open-weight frontier models for agentic and co",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "eae8a1cf",
+          "title": "产品更新：RunEvr Collabor",
+          "title_en": "RunEvr Collaborative Boards",
+          "url": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Interactive Boards for calls, review and colla",
+          "summary_zh": "Interactive Boards for calls, review and colla",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 175,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "generated_at": "2026-12-23T15:56:21Z",

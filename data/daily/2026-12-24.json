@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T00:32:02Z",
+  "generatedAt": "2026-12-24T00:32:02Z",
+  "total": 8,
+  "count": 8,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "f3750184",
+          "title": "产品更新：Playyy",
+          "title_en": "Playyy",
+          "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Create editable designs, decks & sites on one",
+          "summary_zh": "Create editable designs, decks & sites on one",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 250,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "4e450eff",
+          "title": "产品更新：Mistral 5",
+          "title_en": "Mistral 5",
+          "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Open-weight frontier models for agentic and co",
+          "summary_zh": "Open-weight frontier models for agentic and co",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 212,
+          "featured": true,
+          "topics": [
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "eae8a1cf",
+          "title": "产品更新：RunEvr Collabor",
+          "title_en": "RunEvr Collaborative Boards",
+          "url": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Interactive Boards for calls, review and colla",
+          "summary_zh": "Interactive Boards for calls, review and colla",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 175,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "252",
+              "name": "Meetings",
+              "slug": "meetings"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ccf3a479",
+          "title": "产品更新：Devin for iPhon",
+          "title_en": "Devin for iPhone and iPad",
+          "url": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Start, steer and merge coding agent work from",
+          "summary_zh": "Start, steer and merge coding agent work from",
+          "publishedAt": "2026-12-23T08:01:00Z",
+          "published_at": "2026-12-23T08:01:00Z",
+          "votes_count": 127,
+          "featured": true,
+          "topics": [
+            {
+              "id": "8",
+              "name": "iOS",
+              "slug": "ios"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "1e68fee0",
+          "title": "Claude能发现暗物质吗？物理学家",
+          "title_en": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+          "summary_zh": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+          "publishedAt": "2026-12-24T00:31:30Z",
+          "published_at": "2026-12-24T00:31:30Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "fdf14eff",
+          "title": "AI资讯更新：AI for Scienc",
+          "title_en": "AI for Science（AI4S）",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "AI for Science（AI4S）",
+          "summary_zh": "AI for Science（AI4S）",
+          "publishedAt": "2026-12-24T00:31:30Z",
+          "published_at": "2026-12-24T00:31:30Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "86fc81da",
+          "title": "物原科技发布 TensorAxiom",
+          "title_en": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "summary_zh": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+          "publishedAt": "2026-12-24T00:31:30Z",
+          "published_at": "2026-12-24T00:31:30Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "6bc055eb",
+          "title": "李乃文公开批评“很多演员不对词不走戏",
+          "title_en": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同行们都为AI冲击感到焦虑",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc14c579bf38c09a57e7f6f3369b09b9eacc04440ea1eafd12043b59da6b32f299d8c8c742bd&idx=1&mid=2655413465&scene=126&sessionid=1798042657&sn=6746ccdc0fc5f7670663ca8756694281&wxdesk_comment_id=4838938671171174406",
+          "source": "微信10w+热文",
+          "source_type": null,
+          "sourceName": "微信10w+热文",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc14c579bf38c09a57e7f6f3369b09b9eacc04440ea1eafd12043b59da6b32f299d8c8c742bd&idx=1&mid=2655413465&scene=126&sessionid=1798042657&sn=6746ccdc0fc5f7670663ca8756694281&wxdesk_comment_id=4838938671171174406",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同",
+          "summary_zh": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同",
+          "publishedAt": "2026-12-24T00:31:30Z",
+          "published_at": "2026-12-24T00:31:30Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "f3750184",
+      "title": "产品更新：Playyy",
+      "title_en": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/playyy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Create editable designs, decks & sites on one",
+      "summary_zh": "Create editable designs, decks & sites on one",
+      "publishedAt": "2026-12-23T08:01:00Z",
+      "published_at": "2026-12-23T08:01:00Z",
+      "votes_count": 250,
+      "featured": true,
+      "topics": [
+        {
+          "id": "44",
+          "name": "Design Tools",
+          "slug": "design-tools"
+        },
+        {
+          "id": "164",
+          "name": "Marketing",
+          "slug": "marketing"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "4e450eff",
+      "title": "产品更新：Mistral 5",
+      "title_en": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/mistral-7b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Open-weight frontier models for agentic and co",
+      "summary_zh": "Open-weight frontier models for agentic and co",
+      "publishedAt": "2026-12-23T08:01:00Z",
+      "published_at": "2026-12-23T08:01:00Z",
+      "votes_count": 212,
+      "featured": true,
+      "topics": [
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "eae8a1cf",
+      "title": "产品更新：RunEvr Collabor",
+      "title_en": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/runevr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Interactive Boards for calls, review and colla",
+      "summary_zh": "Interactive Boards for calls, review and colla",
+      "publishedAt": "2026-12-23T08:01:00Z",
+      "published_at": "2026-12-23T08:01:00Z",
+      "votes_count": 175,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "252",
+          "name": "Meetings",
+          "slug": "meetings"
+        },
+        {
+          "id": "857",
+          "name": "Video",
+          "slug": "video"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ccf3a479",
+      "title": "产品更新：Devin for iPhon",
+      "title_en": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/devin-by-cognition?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Start, steer and merge coding agent work from",
+      "summary_zh": "Start, steer and merge coding agent work from",
+      "publishedAt": "2026-12-23T08:01:00Z",
+      "published_at": "2026-12-23T08:01:00Z",
+      "votes_count": 127,
+      "featured": true,
+      "topics": [
+        {
+          "id": "8",
+          "name": "iOS",
+          "slug": "ios"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "1e68fee0",
+      "title": "Claude能发现暗物质吗？物理学家",
+      "title_en": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+      "summary_zh": "Claude能发现暗物质吗？物理学家用AI把实验成本减半",
+      "publishedAt": "2026-12-24T00:31:30Z",
+      "published_at": "2026-12-24T00:31:30Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "fdf14eff",
+      "title": "AI资讯更新：AI for Scienc",
+      "title_en": "AI for Science（AI4S）",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "AI for Science（AI4S）",
+      "summary_zh": "AI for Science（AI4S）",
+      "publishedAt": "2026-12-24T00:31:30Z",
+      "published_at": "2026-12-24T00:31:30Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "86fc81da",
+      "title": "物原科技发布 TensorAxiom",
+      "title_en": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary_zh": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "publishedAt": "2026-12-24T00:31:30Z",
+      "published_at": "2026-12-24T00:31:30Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "6bc055eb",
+      "title": "李乃文公开批评“很多演员不对词不走戏",
+      "title_en": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同行们都为AI冲击感到焦虑",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc14c579bf38c09a57e7f6f3369b09b9eacc04440ea1eafd12043b59da6b32f299d8c8c742bd&idx=1&mid=2655413465&scene=126&sessionid=1798042657&sn=6746ccdc0fc5f7670663ca8756694281&wxdesk_comment_id=4838938671171174406",
+      "source": "微信10w+热文",
+      "source_type": null,
+      "sourceName": "微信10w+热文",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc14c579bf38c09a57e7f6f3369b09b9eacc04440ea1eafd12043b59da6b32f299d8c8c742bd&idx=1&mid=2655413465&scene=126&sessionid=1798042657&sn=6746ccdc0fc5f7670663ca8756694281&wxdesk_comment_id=4838938671171174406",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同",
+      "summary_zh": "李乃文公开批评“很多演员不对词不走戏，我也不敢说名字”；自曝现在不挑戏了，“有剧本就接”，同",
+      "publishedAt": "2026-12-24T00:31:30Z",
+      "published_at": "2026-12-24T00:31:30Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
