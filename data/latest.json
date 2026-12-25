@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T15:49:03Z",
-  "generatedAt": "2026-12-24T15:49:03Z",
+  "generated_at": "2026-12-25T00:25:21Z",
+  "generatedAt": "2026-12-25T00:25:21Z",
   "days": 7,
-  "total": 5,
-  "count": 5,
+  "total": 7,
+  "count": 7,
   "items": [
     {
       "id": "514a8f14",
@@ -22,7 +22,7 @@
       "summary_zh": "Teach your coding agent your design taste Save",
       "publishedAt": "2026-12-24T08:01:00Z",
       "published_at": "2026-12-24T08:01:00Z",
-      "votes_count": 161,
+      "votes_count": 212,
       "featured": true,
       "topics": [
         {
@@ -60,7 +60,7 @@
       "summary_zh": "The best open source dynamic island for Window",
       "publishedAt": "2026-12-24T08:01:00Z",
       "published_at": "2026-12-24T08:01:00Z",
-      "votes_count": 129,
+      "votes_count": 153,
       "featured": true,
       "topics": [
         {
@@ -87,6 +87,49 @@
       "score_details": null
     },
     {
+      "id": "60c86dd0",
+      "title": "产品更新：n8n Werk",
+      "title_en": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Run coding agents and bots in one open-source",
+      "summary_zh": "Run coding agents and bots in one open-source",
+      "publishedAt": "2026-12-24T08:01:00Z",
+      "published_at": "2026-12-24T08:01:00Z",
+      "votes_count": 146,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
       "id": "dc8adc13",
       "title": "DeepSeek Harness首次",
       "title_en": "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了",
@@ -101,8 +144,8 @@
       "rankingScore": 5.0,
       "summary": "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了",
       "summary_zh": "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了",
-      "publishedAt": "2026-12-24T15:48:38Z",
-      "published_at": "2026-12-24T15:48:38Z",
+      "publishedAt": "2026-12-25T00:24:27Z",
+      "published_at": "2026-12-25T00:24:27Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -123,8 +166,8 @@
       "rankingScore": 5.0,
       "summary": "面壁智能MiniCPM-o 5.5亮相，全双工AI迈入原生智能体时代",
       "summary_zh": "面壁智能MiniCPM-o 5.5亮相，全双工AI迈入原生智能体时代",
-      "publishedAt": "2026-12-24T15:48:38Z",
-      "published_at": "2026-12-24T15:48:38Z",
+      "publishedAt": "2026-12-25T00:24:27Z",
+      "published_at": "2026-12-25T00:24:27Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -145,8 +188,30 @@
       "rankingScore": 5.0,
       "summary": "全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三",
       "summary_zh": "全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三",
-      "publishedAt": "2026-12-24T15:48:38Z",
-      "published_at": "2026-12-24T15:48:38Z",
+      "publishedAt": "2026-12-25T00:24:27Z",
+      "published_at": "2026-12-25T00:24:27Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "f47cc60b",
+      "title": "曝AI部门负责人吴永辉将离开字节跳动",
+      "title_en": "曝AI部门负责人吴永辉将离开字节跳动，知情人士透露：或出于个人和家庭方面的考虑，后续将回到美国硅谷工作生活",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc55324d7a708fddc181caeb614219704a13d5daee1f13aacfc8a9c04454c9a8795c57c13d7a&idx=1&mid=2655413981&scene=126&sessionid=1798129168&sn=5d3bab3f8c447f205e2c2dcfc42dacf4&wxdesk_comment_id=4840715695552397319",
+      "source": "微信10w+热文",
+      "source_type": null,
+      "sourceName": "微信10w+热文",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MjA4MjA4MA%3D%3D&chksm=bc55324d7a708fddc181caeb614219704a13d5daee1f13aacfc8a9c04454c9a8795c57c13d7a&idx=1&mid=2655413981&scene=126&sessionid=1798129168&sn=5d3bab3f8c447f205e2c2dcfc42dacf4&wxdesk_comment_id=4840715695552397319",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "曝AI部门负责人吴永辉将离开字节跳动，知情人士透露：或出于个人和家庭方面的考虑，后续将回到美",
+      "summary_zh": "曝AI部门负责人吴永辉将离开字节跳动，知情人士透露：或出于个人和家庭方面的考虑，后续将回到美",
+      "publishedAt": "2026-12-25T00:24:27Z",
+      "published_at": "2026-12-25T00:24:27Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
