@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-25T00:25:21Z",
-  "generatedAt": "2026-12-25T00:25:21Z",
+  "generated_at": "2026-12-25T15:54:35Z",
+  "generatedAt": "2026-12-25T15:54:35Z",
   "count": 227,
   "total": 227,
   "entries": [
     {
       "date": "2026-12-25",
-      "generated_at": "2026-12-25T00:25:21Z",
-      "generatedAt": "2026-12-25T00:25:21Z",
-      "total": 7,
+      "generated_at": "2026-12-25T15:54:35Z",
+      "generatedAt": "2026-12-25T15:54:35Z",
+      "total": 6,
       "sectionCount": 2,
       "highlights": [
         {
-          "id": "514a8f14",
-          "title": "产品更新：21st",
-          "title_en": "21st",
-          "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "9c6b03b6",
+          "title": "产品更新：Pushary",
+          "title_en": "Pushary",
+          "url": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Teach your coding agent your design taste Save",
-          "summary_zh": "Teach your coding agent your design taste Save",
-          "publishedAt": "2026-12-24T08:01:00Z",
-          "published_at": "2026-12-24T08:01:00Z",
-          "votes_count": 212,
+          "summary": "Bring users back when your AI agent needs thei",
+          "summary_zh": "Bring users back when your AI agent needs thei",
+          "publishedAt": "2026-12-25T08:01:00Z",
+          "published_at": "2026-12-25T08:01:00Z",
+          "votes_count": 137,
           "featured": true,
           "topics": [
             {
-              "id": "44",
-              "name": "Design Tools",
-              "slug": "design-tools"
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
             },
             {
               "id": "267",
@@ -50,34 +50,34 @@
           "score_details": null
         },
         {
-          "id": "299cd135",
-          "title": "产品更新：Skylight",
-          "title_en": "Skylight",
-          "url": "https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "109dc544",
+          "title": "产品更新：Bun 1.5",
+          "title_en": "Bun 1.5",
+          "url": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/skylight-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "The best open source dynamic island for Window",
-          "summary_zh": "The best open source dynamic island for Window",
-          "publishedAt": "2026-12-24T08:01:00Z",
-          "published_at": "2026-12-24T08:01:00Z",
-          "votes_count": 153,
+          "summary": "Compile TypeScript and JavaScript to native ex",
+          "summary_zh": "Compile TypeScript and JavaScript to native ex",
+          "publishedAt": "2026-12-25T08:01:00Z",
+          "published_at": "2026-12-25T08:01:00Z",
+          "votes_count": 133,
           "featured": true,
           "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
             {
               "id": "89",
               "name": "Open Source",
               "slug": "open-source"
+            },
+            {
+              "id": "247",
+              "name": "Software Engineering",
+              "slug": "software-engineering"
             },
             {
               "id": "267",
@@ -93,46 +93,25 @@
           "score_details": null
         },
         {
-          "id": "60c86dd0",
-          "title": "产品更新：n8n Werk",
-          "title_en": "n8n Werk",
-          "url": "https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
+          "id": "2e8a990b",
+          "title": "少年锋芒，星光汇聚｜2026云程奖颁",
+          "title_en": "少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
           "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/n8n-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Run coding agents and bots in one open-source",
-          "summary_zh": "Run coding agents and bots in one open-source",
-          "publishedAt": "2026-12-24T08:01:00Z",
-          "published_at": "2026-12-24T08:01:00Z",
-          "votes_count": 146,
-          "featured": true,
-          "topics": [
-            {
-              "id": "89",
-              "name": "Open Source",
-              "slug": "open-source"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "272",
-              "name": "GitHub",
-              "slug": "github"
-            }
-          ],
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行",
+          "summary_zh": "少年锋芒，星光汇聚｜2026云程奖颁奖典礼暨云程After Party举行",
+          "publishedAt": "2026-12-25T15:53:25Z",
+          "published_at": "2026-12-25T15:53:25Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
           "score_details": null
         }
       ]
