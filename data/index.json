@@ -1,9 +1,122 @@
 {
-  "generated_at": "2026-12-26T15:02:58Z",
-  "generatedAt": "2026-12-26T15:02:58Z",
-  "count": 228,
-  "total": 228,
+  "generated_at": "2026-12-26T23:49:49Z",
+  "generatedAt": "2026-12-26T23:49:49Z",
+  "count": 229,
+  "total": 229,
   "entries": [
+    {
+      "date": "2026-12-27",
+      "generated_at": "2026-12-26T23:49:49Z",
+      "generatedAt": "2026-12-26T23:49:49Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "d51a71df",
+          "title": "产品更新：Google Flow Age",
+          "title_en": "Google Flow Agent",
+          "url": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Make a 60-second video with voice and music in",
+          "summary_zh": "Make a 60-second video with voice and music in",
+          "publishedAt": "2026-12-26T08:01:00Z",
+          "published_at": "2026-12-26T08:01:00Z",
+          "votes_count": 190,
+          "featured": true,
+          "topics": [
+            {
+              "id": "164",
+              "name": "Marketing",
+              "slug": "marketing"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "87a776cf",
+          "title": "产品更新：Second Brain fo",
+          "title_en": "Second Brain for AI 4.2",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "One open-source memory for Claude, ChatGPT and",
+          "summary_zh": "One open-source memory for Claude, ChatGPT and",
+          "publishedAt": "2026-12-26T08:01:00Z",
+          "published_at": "2026-12-26T08:01:00Z",
+          "votes_count": 176,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "6e212fcf",
+          "title": "产品更新：GPT-6.2 Cyber",
+          "title_en": "GPT-6.2 Cyber",
+          "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "OpenAI's security model for exploits, patches",
+          "summary_zh": "OpenAI's security model for exploits, patches",
+          "publishedAt": "2026-12-26T08:01:00Z",
+          "published_at": "2026-12-26T08:01:00Z",
+          "votes_count": 152,
+          "featured": true,
+          "topics": [
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "generated_at": "2026-12-26T15:02:58Z",
