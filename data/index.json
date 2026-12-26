@@ -1,9 +1,132 @@
 {
-  "generated_at": "2026-12-25T15:54:35Z",
-  "generatedAt": "2026-12-25T15:54:35Z",
-  "count": 227,
-  "total": 227,
+  "generated_at": "2026-12-26T00:18:13Z",
+  "generatedAt": "2026-12-26T00:18:13Z",
+  "count": 228,
+  "total": 228,
   "entries": [
+    {
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T00:18:13Z",
+      "generatedAt": "2026-12-26T00:18:13Z",
+      "total": 6,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "9c6b03b6",
+          "title": "产品更新：Pushary for Par",
+          "title_en": "Pushary for Partners",
+          "url": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/pushary?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Bring users back when your AI agent needs thei",
+          "summary_zh": "Bring users back when your AI agent needs thei",
+          "publishedAt": "2026-12-25T08:01:00Z",
+          "published_at": "2026-12-25T08:01:00Z",
+          "votes_count": 178,
+          "featured": true,
+          "topics": [
+            {
+              "id": "237",
+              "name": "SaaS",
+              "slug": "saas"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "109dc544",
+          "title": "产品更新：Bun 1.5",
+          "title_en": "Bun 1.5",
+          "url": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/bun-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Compile TypeScript and JavaScript to native ex",
+          "summary_zh": "Compile TypeScript and JavaScript to native ex",
+          "publishedAt": "2026-12-25T08:01:00Z",
+          "published_at": "2026-12-25T08:01:00Z",
+          "votes_count": 171,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "247",
+              "name": "Software Engineering",
+              "slug": "software-engineering"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "a882cfd5",
+          "title": "产品更新：Neutrino-2",
+          "title_en": "Neutrino-2",
+          "url": "https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/neutrino-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Frontier 26B reasoning in 4.8GB Neutrino-2 com",
+          "summary_zh": "Frontier 26B reasoning in 4.8GB Neutrino-2 com",
+          "publishedAt": "2026-12-25T08:01:00Z",
+          "published_at": "2026-12-25T08:01:00Z",
+          "votes_count": 138,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "generated_at": "2026-12-25T15:54:35Z",
