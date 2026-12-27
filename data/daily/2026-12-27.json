@@ -1,171 +1,18 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T23:49:49Z",
-  "generatedAt": "2026-12-26T23:49:49Z",
-  "total": 8,
-  "count": 8,
+  "generated_at": "2026-12-27T15:31:15Z",
+  "generatedAt": "2026-12-27T15:31:15Z",
+  "total": 4,
+  "count": 4,
   "sections": [
-    {
-      "category": "ai-products",
-      "label": "产品发布/更新",
-      "items": [
-        {
-          "id": "d51a71df",
-          "title": "产品更新：Google Flow Age",
-          "title_en": "Google Flow Agent",
-          "url": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8.0,
-          "rankingScore": 8.0,
-          "summary": "Make a 60-second video with voice and music in",
-          "summary_zh": "Make a 60-second video with voice and music in",
-          "publishedAt": "2026-12-26T08:01:00Z",
-          "published_at": "2026-12-26T08:01:00Z",
-          "votes_count": 190,
-          "featured": true,
-          "topics": [
-            {
-              "id": "164",
-              "name": "Marketing",
-              "slug": "marketing"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "857",
-              "name": "Video",
-              "slug": "video"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "87a776cf",
-          "title": "产品更新：Second Brain fo",
-          "title_en": "Second Brain for AI 4.2",
-          "url": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8.0,
-          "rankingScore": 8.0,
-          "summary": "One open-source memory for Claude, ChatGPT and",
-          "summary_zh": "One open-source memory for Claude, ChatGPT and",
-          "publishedAt": "2026-12-26T08:01:00Z",
-          "published_at": "2026-12-26T08:01:00Z",
-          "votes_count": 176,
-          "featured": true,
-          "topics": [
-            {
-              "id": "89",
-              "name": "Open Source",
-              "slug": "open-source"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "6e212fcf",
-          "title": "产品更新：GPT-6.2 Cyber",
-          "title_en": "GPT-6.2 Cyber",
-          "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8.0,
-          "rankingScore": 8.0,
-          "summary": "OpenAI's security model for exploits, patches",
-          "summary_zh": "OpenAI's security model for exploits, patches",
-          "publishedAt": "2026-12-26T08:01:00Z",
-          "published_at": "2026-12-26T08:01:00Z",
-          "votes_count": 152,
-          "featured": true,
-          "topics": [
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "7a7ba9c1",
-          "title": "产品更新：Loglane",
-          "title_en": "Loglane",
-          "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8.0,
-          "rankingScore": 8.0,
-          "summary": "Free Open Source observability for you and you",
-          "summary_zh": "Free Open Source observability for you and you",
-          "publishedAt": "2026-12-26T08:01:00Z",
-          "published_at": "2026-12-26T08:01:00Z",
-          "votes_count": 134,
-          "featured": true,
-          "topics": [
-            {
-              "id": "88",
-              "name": "API",
-              "slug": "api-1"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            },
-            {
-              "id": "272",
-              "name": "GitHub",
-              "slug": "github"
-            }
-          ],
-          "score_details": null
-        }
-      ]
-    },
     {
       "category": "cn-media",
       "label": "中文媒体精选",
       "items": [
         {
-          "id": "f002bce7",
-          "title": "超1亿元种子轮融资，Biowings",
-          "title_en": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
+          "id": "1426b229",
+          "title": "2027 AI进化峰会落幕｜前沿探索",
+          "title_en": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
           "url": "https://www.jiqizhixin.com/articles",
           "source": "机器之心",
           "source_type": null,
@@ -175,19 +22,19 @@
           "score": 5,
           "rank_score": 5.0,
           "rankingScore": 5.0,
-          "summary": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
-          "summary_zh": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
-          "publishedAt": "2026-12-26T23:49:31Z",
-          "published_at": "2026-12-26T23:49:31Z",
+          "summary": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+          "summary_zh": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+          "publishedAt": "2026-12-27T15:30:23Z",
+          "published_at": "2026-12-27T15:30:23Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
           "score_details": null
         },
         {
-          "id": "fdf14eff",
-          "title": "AI资讯更新：AI for Scienc",
-          "title_en": "AI for Science（AI4S）",
+          "id": "0aafc7ac",
+          "title": "从CUA到RUA，清华×流形空间 P",
+          "title_en": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
           "url": "https://www.jiqizhixin.com/articles",
           "source": "机器之心",
           "source_type": null,
@@ -197,19 +44,19 @@
           "score": 5,
           "rank_score": 5.0,
           "rankingScore": 5.0,
-          "summary": "AI for Science（AI4S）",
-          "summary_zh": "AI for Science（AI4S）",
-          "publishedAt": "2026-12-26T23:49:31Z",
-          "published_at": "2026-12-26T23:49:31Z",
+          "summary": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+          "summary_zh": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+          "publishedAt": "2026-12-27T15:30:23Z",
+          "published_at": "2026-12-27T15:30:23Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
           "score_details": null
         },
         {
-          "id": "6b2df45d",
-          "title": "OpenAI翁家翌：Astra 6.",
-          "title_en": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
+          "id": "639d2a44",
+          "title": "Anthropic工程师：做开源模型",
+          "title_en": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
           "url": "https://www.jiqizhixin.com/articles",
           "source": "机器之心",
           "source_type": null,
@@ -219,32 +66,32 @@
           "score": 5,
           "rank_score": 5.0,
           "rankingScore": 5.0,
-          "summary": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
-          "summary_zh": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
-          "publishedAt": "2026-12-26T23:49:31Z",
-          "published_at": "2026-12-26T23:49:31Z",
+          "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "summary_zh": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "publishedAt": "2026-12-27T15:30:23Z",
+          "published_at": "2026-12-27T15:30:23Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
           "score_details": null
         },
         {
-          "id": "684a56ec",
-          "title": "为训练大模型，美国AI公司盯上实体书",
-          "title_en": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-          "url": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7bf54f5d5df826601ec671de8e4266aeac833b009f5f1c62d03b71fadf6087954f612f9072df&idx=1&mid=2658001718&scene=126&sessionid=1798301412&sn=1e14ad8dbc257c3b9739f68dd4c32e69&wxdesk_comment_id=4843134984326594560",
+          "id": "bc9fb544",
+          "title": "对话蔡磊：我可能看不到太阳升起，但我",
+          "title_en": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
           "source": "微信10w+热文",
           "source_type": null,
           "sourceName": "微信10w+热文",
-          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7bf54f5d5df826601ec671de8e4266aeac833b009f5f1c62d03b71fadf6087954f612f9072df&idx=1&mid=2658001718&scene=126&sessionid=1798301412&sn=1e14ad8dbc257c3b9739f68dd4c32e69&wxdesk_comment_id=4843134984326594560",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
           "category": "cn-media",
           "score": 5,
           "rank_score": 5.0,
           "rankingScore": 5.0,
-          "summary": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-          "summary_zh": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-          "publishedAt": "2026-12-26T23:49:31Z",
-          "published_at": "2026-12-26T23:49:31Z",
+          "summary": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+          "summary_zh": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+          "publishedAt": "2026-12-27T15:30:23Z",
+          "published_at": "2026-12-27T15:30:23Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -255,156 +102,9 @@
   ],
   "items": [
     {
-      "id": "d51a71df",
-      "title": "产品更新：Google Flow Age",
-      "title_en": "Google Flow Agent",
-      "url": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/google-flow?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Make a 60-second video with voice and music in",
-      "summary_zh": "Make a 60-second video with voice and music in",
-      "publishedAt": "2026-12-26T08:01:00Z",
-      "published_at": "2026-12-26T08:01:00Z",
-      "votes_count": 190,
-      "featured": true,
-      "topics": [
-        {
-          "id": "164",
-          "name": "Marketing",
-          "slug": "marketing"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        },
-        {
-          "id": "857",
-          "name": "Video",
-          "slug": "video"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "87a776cf",
-      "title": "产品更新：Second Brain fo",
-      "title_en": "Second Brain for AI 4.2",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/second-brain-cloudflare?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "One open-source memory for Claude, ChatGPT and",
-      "summary_zh": "One open-source memory for Claude, ChatGPT and",
-      "publishedAt": "2026-12-26T08:01:00Z",
-      "published_at": "2026-12-26T08:01:00Z",
-      "votes_count": 176,
-      "featured": true,
-      "topics": [
-        {
-          "id": "89",
-          "name": "Open Source",
-          "slug": "open-source"
-        },
-        {
-          "id": "267",
-          "name": "Developer Tools",
-          "slug": "developer-tools"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "6e212fcf",
-      "title": "产品更新：GPT-6.2 Cyber",
-      "title_en": "GPT-6.2 Cyber",
-      "url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "OpenAI's security model for exploits, patches",
-      "summary_zh": "OpenAI's security model for exploits, patches",
-      "publishedAt": "2026-12-26T08:01:00Z",
-      "published_at": "2026-12-26T08:01:00Z",
-      "votes_count": 152,
-      "featured": true,
-      "topics": [
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "7a7ba9c1",
-      "title": "产品更新：Loglane",
-      "title_en": "Loglane",
-      "url": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "source": "Product Hunt AI",
-      "source_type": null,
-      "sourceName": "Product Hunt AI",
-      "sourceUrl": "https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-      "category": "ai-products",
-      "score": 7,
-      "rank_score": 8.0,
-      "rankingScore": 8.0,
-      "summary": "Free Open Source observability for you and you",
-      "summary_zh": "Free Open Source observability for you and you",
-      "publishedAt": "2026-12-26T08:01:00Z",
-      "published_at": "2026-12-26T08:01:00Z",
-      "votes_count": 134,
-      "featured": true,
-      "topics": [
-        {
-          "id": "88",
-          "name": "API",
-          "slug": "api-1"
-        },
-        {
-          "id": "267",
-          "name": "Developer Tools",
-          "slug": "developer-tools"
-        },
-        {
-          "id": "268",
-          "name": "Artificial Intelligence",
-          "slug": "artificial-intelligence"
-        },
-        {
-          "id": "272",
-          "name": "GitHub",
-          "slug": "github"
-        }
-      ],
-      "score_details": null
-    },
-    {
-      "id": "f002bce7",
-      "title": "超1亿元种子轮融资，Biowings",
-      "title_en": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
+      "id": "1426b229",
+      "title": "2027 AI进化峰会落幕｜前沿探索",
+      "title_en": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
       "url": "https://www.jiqizhixin.com/articles",
       "source": "机器之心",
       "source_type": null,
@@ -414,19 +114,19 @@
       "score": 5,
       "rank_score": 5.0,
       "rankingScore": 5.0,
-      "summary": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
-      "summary_zh": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
-      "publishedAt": "2026-12-26T23:49:31Z",
-      "published_at": "2026-12-26T23:49:31Z",
+      "summary": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "summary_zh": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "publishedAt": "2026-12-27T15:30:23Z",
+      "published_at": "2026-12-27T15:30:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
       "score_details": null
     },
     {
-      "id": "fdf14eff",
-      "title": "AI资讯更新：AI for Scienc",
-      "title_en": "AI for Science（AI4S）",
+      "id": "0aafc7ac",
+      "title": "从CUA到RUA，清华×流形空间 P",
+      "title_en": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
       "url": "https://www.jiqizhixin.com/articles",
       "source": "机器之心",
       "source_type": null,
@@ -436,19 +136,19 @@
       "score": 5,
       "rank_score": 5.0,
       "rankingScore": 5.0,
-      "summary": "AI for Science（AI4S）",
-      "summary_zh": "AI for Science（AI4S）",
-      "publishedAt": "2026-12-26T23:49:31Z",
-      "published_at": "2026-12-26T23:49:31Z",
+      "summary": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "summary_zh": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "publishedAt": "2026-12-27T15:30:23Z",
+      "published_at": "2026-12-27T15:30:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
       "score_details": null
     },
     {
-      "id": "6b2df45d",
-      "title": "OpenAI翁家翌：Astra 6.",
-      "title_en": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
+      "id": "639d2a44",
+      "title": "Anthropic工程师：做开源模型",
+      "title_en": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
       "url": "https://www.jiqizhixin.com/articles",
       "source": "机器之心",
       "source_type": null,
@@ -458,32 +158,32 @@
       "score": 5,
       "rank_score": 5.0,
       "rankingScore": 5.0,
-      "summary": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
-      "summary_zh": "OpenAI翁家翌：Astra 6.3手搓AI，代码击败神经网络",
-      "publishedAt": "2026-12-26T23:49:31Z",
-      "published_at": "2026-12-26T23:49:31Z",
+      "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "summary_zh": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "publishedAt": "2026-12-27T15:30:23Z",
+      "published_at": "2026-12-27T15:30:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
       "score_details": null
     },
     {
-      "id": "684a56ec",
-      "title": "为训练大模型，美国AI公司盯上实体书",
-      "title_en": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-      "url": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7bf54f5d5df826601ec671de8e4266aeac833b009f5f1c62d03b71fadf6087954f612f9072df&idx=1&mid=2658001718&scene=126&sessionid=1798301412&sn=1e14ad8dbc257c3b9739f68dd4c32e69&wxdesk_comment_id=4843134984326594560",
+      "id": "bc9fb544",
+      "title": "对话蔡磊：我可能看不到太阳升起，但我",
+      "title_en": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
       "source": "微信10w+热文",
       "source_type": null,
       "sourceName": "微信10w+热文",
-      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ%3D%3D&chksm=7bf54f5d5df826601ec671de8e4266aeac833b009f5f1c62d03b71fadf6087954f612f9072df&idx=1&mid=2658001718&scene=126&sessionid=1798301412&sn=1e14ad8dbc257c3b9739f68dd4c32e69&wxdesk_comment_id=4843134984326594560",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
       "category": "cn-media",
       "score": 5,
       "rank_score": 5.0,
       "rankingScore": 5.0,
-      "summary": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-      "summary_zh": "为训练大模型，美国AI公司盯上实体书，扫描后全部销毁",
-      "publishedAt": "2026-12-26T23:49:31Z",
-      "published_at": "2026-12-26T23:49:31Z",
+      "summary": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+      "summary_zh": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
+      "publishedAt": "2026-12-27T15:30:23Z",
+      "published_at": "2026-12-27T15:30:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
