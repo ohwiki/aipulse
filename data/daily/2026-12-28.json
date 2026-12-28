@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:03:45Z",
+  "generatedAt": "2026-12-28T00:03:45Z",
+  "total": 5,
+  "count": 5,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "cbc6e858",
+          "title": "产品更新：T3 Code v0.1.18",
+          "title_en": "T3 Code v0.1.18",
+          "url": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Run all your coding agents from one open sourc",
+          "summary_zh": "Run all your coding agents from one open sourc",
+          "publishedAt": "2026-12-27T08:01:00Z",
+          "published_at": "2026-12-27T08:01:00Z",
+          "votes_count": 189,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "f8ebace8",
+          "title": "产品更新：Blood Browser",
+          "title_en": "Blood Browser",
+          "url": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "A 26 MB headless browser written from scratch",
+          "summary_zh": "A 26 MB headless browser written from scratch",
+          "publishedAt": "2026-12-27T08:01:00Z",
+          "published_at": "2026-12-27T08:01:00Z",
+          "votes_count": 148,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "1426b229",
+          "title": "2027 AI进化峰会落幕｜前沿探索",
+          "title_en": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+          "summary_zh": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+          "publishedAt": "2026-12-28T00:03:23Z",
+          "published_at": "2026-12-28T00:03:23Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "0aafc7ac",
+          "title": "从CUA到RUA，清华×流形空间 P",
+          "title_en": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+          "summary_zh": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+          "publishedAt": "2026-12-28T00:03:23Z",
+          "published_at": "2026-12-28T00:03:23Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "639d2a44",
+          "title": "Anthropic工程师：做开源模型",
+          "title_en": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "summary_zh": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+          "publishedAt": "2026-12-28T00:03:23Z",
+          "published_at": "2026-12-28T00:03:23Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "cbc6e858",
+      "title": "产品更新：T3 Code v0.1.18",
+      "title_en": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Run all your coding agents from one open sourc",
+      "summary_zh": "Run all your coding agents from one open sourc",
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "published_at": "2026-12-27T08:01:00Z",
+      "votes_count": 189,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "f8ebace8",
+      "title": "产品更新：Blood Browser",
+      "title_en": "Blood Browser",
+      "url": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A 26 MB headless browser written from scratch",
+      "summary_zh": "A 26 MB headless browser written from scratch",
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "published_at": "2026-12-27T08:01:00Z",
+      "votes_count": 148,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "1426b229",
+      "title": "2027 AI进化峰会落幕｜前沿探索",
+      "title_en": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "summary_zh": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "0aafc7ac",
+      "title": "从CUA到RUA，清华×流形空间 P",
+      "title_en": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "summary_zh": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "639d2a44",
+      "title": "Anthropic工程师：做开源模型",
+      "title_en": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "summary_zh": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}

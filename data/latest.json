@@ -1,10 +1,91 @@
 {
-  "generated_at": "2026-12-27T15:31:15Z",
-  "generatedAt": "2026-12-27T15:31:15Z",
+  "generated_at": "2026-12-28T00:03:45Z",
+  "generatedAt": "2026-12-28T00:03:45Z",
   "days": 7,
-  "total": 4,
-  "count": 4,
+  "total": 5,
+  "count": 5,
   "items": [
+    {
+      "id": "cbc6e858",
+      "title": "产品更新：T3 Code v0.1.18",
+      "title_en": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Run all your coding agents from one open sourc",
+      "summary_zh": "Run all your coding agents from one open sourc",
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "published_at": "2026-12-27T08:01:00Z",
+      "votes_count": 189,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "f8ebace8",
+      "title": "产品更新：Blood Browser",
+      "title_en": "Blood Browser",
+      "url": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/blood-browser?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A 26 MB headless browser written from scratch",
+      "summary_zh": "A 26 MB headless browser written from scratch",
+      "publishedAt": "2026-12-27T08:01:00Z",
+      "published_at": "2026-12-27T08:01:00Z",
+      "votes_count": 148,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
     {
       "id": "1426b229",
       "title": "2027 AI进化峰会落幕｜前沿探索",
@@ -20,8 +101,8 @@
       "rankingScore": 5.0,
       "summary": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
       "summary_zh": "2027 AI进化峰会落幕｜前沿探索者眼中的下一轮智能跃迁",
-      "publishedAt": "2026-12-27T15:30:23Z",
-      "published_at": "2026-12-27T15:30:23Z",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -42,8 +123,8 @@
       "rankingScore": 5.0,
       "summary": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
       "summary_zh": "从CUA到RUA，清华×流形空间 Phycoder 如何让大模型学会「编程」物理世界",
-      "publishedAt": "2026-12-27T15:30:23Z",
-      "published_at": "2026-12-27T15:30:23Z",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -64,30 +145,8 @@
       "rankingScore": 5.0,
       "summary": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
       "summary_zh": "Anthropic工程师：做开源模型的人，根本不相信超级智能",
-      "publishedAt": "2026-12-27T15:30:23Z",
-      "published_at": "2026-12-27T15:30:23Z",
-      "votes_count": null,
-      "featured": null,
-      "topics": [],
-      "score_details": null
-    },
-    {
-      "id": "bc9fb544",
-      "title": "对话蔡磊：我可能看不到太阳升起，但我",
-      "title_en": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
-      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
-      "source": "微信10w+热文",
-      "source_type": null,
-      "sourceName": "微信10w+热文",
-      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670406859&idx=1&sn=7f7a2898d5130e5a854b9996222b641c#rd",
-      "category": "cn-media",
-      "score": 5,
-      "rank_score": 5.0,
-      "rankingScore": 5.0,
-      "summary": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
-      "summary_zh": "对话蔡磊：我可能看不到太阳升起，但我感受到了破晓的温度｜我和我的AI搭子",
-      "publishedAt": "2026-12-27T15:30:23Z",
-      "published_at": "2026-12-27T15:30:23Z",
+      "publishedAt": "2026-12-28T00:03:23Z",
+      "published_at": "2026-12-28T00:03:23Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
