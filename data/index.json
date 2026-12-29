@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T19:19:43Z",
-  "generatedAt": "2026-12-28T19:19:43Z",
+  "generated_at": "2026-12-29T03:05:07Z",
+  "generatedAt": "2026-12-29T03:05:07Z",
   "count": 231,
   "total": 231,
   "entries": [
     {
       "date": "2026-12-29",
-      "generated_at": "2026-12-28T19:19:43Z",
-      "generatedAt": "2026-12-28T19:19:43Z",
+      "generated_at": "2026-12-29T03:05:07Z",
+      "generatedAt": "2026-12-29T03:05:07Z",
       "total": 8,
       "sectionCount": 2,
       "highlights": [
@@ -28,7 +28,7 @@
           "summary_zh": "From neural nets to production AI in 542 free",
           "publishedAt": "2026-12-28T08:01:00Z",
           "published_at": "2026-12-28T08:01:00Z",
-          "votes_count": 194,
+          "votes_count": 228,
           "featured": true,
           "topics": [
             {
@@ -55,6 +55,44 @@
           "score_details": null
         },
         {
+          "id": "0c18544d",
+          "title": "产品更新：Conjuro",
+          "title_en": "Conjuro",
+          "url": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Client calls to tasks to invoices, nothing goe",
+          "summary_zh": "Client calls to tasks to invoices, nothing goe",
+          "publishedAt": "2026-12-28T08:01:00Z",
+          "published_at": "2026-12-28T08:01:00Z",
+          "votes_count": 185,
+          "featured": true,
+          "topics": [
+            {
+              "id": "48",
+              "name": "Task Management",
+              "slug": "task-management"
+            },
+            {
+              "id": "72",
+              "name": "Freelance",
+              "slug": "freelance"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
           "id": "98ca8428",
           "title": "产品更新：AIWriteBook",
           "title_en": "AIWriteBook",
@@ -71,7 +109,7 @@
           "summary_zh": "Write, edit, format and distribute books in yo",
           "publishedAt": "2026-12-28T08:01:00Z",
           "published_at": "2026-12-28T08:01:00Z",
-          "votes_count": 169,
+          "votes_count": 179,
           "featured": true,
           "topics": [
             {
@@ -88,44 +126,6 @@
               "id": "354",
               "name": "Books",
               "slug": "books"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "fec8cd62",
-          "title": "AI资讯更新：World Model f",
-          "title_en": "World Model for Agentic Commerce",
-          "url": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Stress-test your store checkout with AI agents",
-          "summary_zh": "Stress-test your store checkout with AI agents",
-          "publishedAt": "2026-12-28T08:01:00Z",
-          "published_at": "2026-12-28T08:01:00Z",
-          "votes_count": 155,
-          "featured": true,
-          "topics": [
-            {
-              "id": "94",
-              "name": "Fintech",
-              "slug": "fintech"
-            },
-            {
-              "id": "119",
-              "name": "Payments",
-              "slug": "payments"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
             }
           ],
           "score_details": null
