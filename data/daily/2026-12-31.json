@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T16:22:36Z",
+  "generatedAt": "2026-12-30T16:22:36Z",
+  "total": 6,
+  "count": 6,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "7513085f",
+          "title": "产品更新：Dingbat",
+          "title_en": "Dingbat",
+          "url": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "A free Mac widget that tells you which app jus",
+          "summary_zh": "A free Mac widget that tells you which app jus",
+          "publishedAt": "2026-12-30T08:01:00Z",
+          "published_at": "2026-12-30T08:01:00Z",
+          "votes_count": 123,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "303",
+              "name": "Menu Bar Apps",
+              "slug": "menu-bar-apps"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "7635eb9c",
+          "title": "产品更新：Wislet",
+          "title_en": "Wislet",
+          "url": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Your weather as a small living 3D island Wisle",
+          "summary_zh": "Your weather as a small living 3D island Wisle",
+          "publishedAt": "2026-12-30T08:01:00Z",
+          "published_at": "2026-12-30T08:01:00Z",
+          "votes_count": 120,
+          "featured": true,
+          "topics": [
+            {
+              "id": "8",
+              "name": "iOS",
+              "slug": "ios"
+            },
+            {
+              "id": "87",
+              "name": "Weather",
+              "slug": "weather"
+            },
+            {
+              "id": "802",
+              "name": "Design",
+              "slug": "design"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "e1272795",
+          "title": "大Bench已死，大Index当立！",
+          "title_en": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+          "summary_zh": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+          "publishedAt": "2026-12-30T16:21:44Z",
+          "published_at": "2026-12-30T16:21:44Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "67a1c45e",
+          "title": "重构AI原生底座：当智能体成为“原住",
+          "title_en": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+          "summary_zh": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+          "publishedAt": "2026-12-30T16:21:44Z",
+          "published_at": "2026-12-30T16:21:44Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "f187a482",
+          "title": "数学「大统一」重大突破？匿名大神18",
+          "title_en": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+          "summary_zh": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+          "publishedAt": "2026-12-30T16:21:44Z",
+          "published_at": "2026-12-30T16:21:44Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "c8e6075b",
+          "title": "DeepSeek网页、API性能下降",
+          "title_en": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641446&idx=1&sn=b2d7bda275d984e24c1bb186bb715c8a&chksm=e84f3bf8f348a223a777d5645c6f9c75fca43a7a9aea248b7dbbbb754e22f5272aae1635eea1#rd",
+          "source": "微信10w+热文",
+          "source_type": null,
+          "sourceName": "微信10w+热文",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641446&idx=1&sn=b2d7bda275d984e24c1bb186bb715c8a&chksm=e84f3bf8f348a223a777d5645c6f9c75fca43a7a9aea248b7dbbbb754e22f5272aae1635eea1#rd",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+          "summary_zh": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+          "publishedAt": "2026-12-30T16:21:44Z",
+          "published_at": "2026-12-30T16:21:44Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "7513085f",
+      "title": "产品更新：Dingbat",
+      "title_en": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/dingbat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A free Mac widget that tells you which app jus",
+      "summary_zh": "A free Mac widget that tells you which app jus",
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "published_at": "2026-12-30T08:01:00Z",
+      "votes_count": 123,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "303",
+          "name": "Menu Bar Apps",
+          "slug": "menu-bar-apps"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "7635eb9c",
+      "title": "产品更新：Wislet",
+      "title_en": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/wislet?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Your weather as a small living 3D island Wisle",
+      "summary_zh": "Your weather as a small living 3D island Wisle",
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "published_at": "2026-12-30T08:01:00Z",
+      "votes_count": 120,
+      "featured": true,
+      "topics": [
+        {
+          "id": "8",
+          "name": "iOS",
+          "slug": "ios"
+        },
+        {
+          "id": "87",
+          "name": "Weather",
+          "slug": "weather"
+        },
+        {
+          "id": "802",
+          "name": "Design",
+          "slug": "design"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "e1272795",
+      "title": "大Bench已死，大Index当立！",
+      "title_en": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+      "summary_zh": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
+      "publishedAt": "2026-12-30T16:21:44Z",
+      "published_at": "2026-12-30T16:21:44Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "67a1c45e",
+      "title": "重构AI原生底座：当智能体成为“原住",
+      "title_en": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+      "summary_zh": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
+      "publishedAt": "2026-12-30T16:21:44Z",
+      "published_at": "2026-12-30T16:21:44Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "f187a482",
+      "title": "数学「大统一」重大突破？匿名大神18",
+      "title_en": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+      "summary_zh": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
+      "publishedAt": "2026-12-30T16:21:44Z",
+      "published_at": "2026-12-30T16:21:44Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "c8e6075b",
+      "title": "DeepSeek网页、API性能下降",
+      "title_en": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641446&idx=1&sn=b2d7bda275d984e24c1bb186bb715c8a&chksm=e84f3bf8f348a223a777d5645c6f9c75fca43a7a9aea248b7dbbbb754e22f5272aae1635eea1#rd",
+      "source": "微信10w+热文",
+      "source_type": null,
+      "sourceName": "微信10w+热文",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641446&idx=1&sn=b2d7bda275d984e24c1bb186bb715c8a&chksm=e84f3bf8f348a223a777d5645c6f9c75fca43a7a9aea248b7dbbbb754e22f5272aae1635eea1#rd",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+      "summary_zh": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
+      "publishedAt": "2026-12-30T16:21:44Z",
+      "published_at": "2026-12-30T16:21:44Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
