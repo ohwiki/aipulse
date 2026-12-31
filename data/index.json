@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T16:22:36Z",
-  "generatedAt": "2026-12-30T16:22:36Z",
+  "generated_at": "2026-12-31T01:10:11Z",
+  "generatedAt": "2026-12-31T01:10:11Z",
   "count": 233,
   "total": 233,
   "entries": [
     {
       "date": "2026-12-31",
-      "generated_at": "2026-12-30T16:22:36Z",
-      "generatedAt": "2026-12-30T16:22:36Z",
-      "total": 6,
+      "generated_at": "2026-12-31T01:10:11Z",
+      "generatedAt": "2026-12-31T01:10:11Z",
+      "total": 8,
       "sectionCount": 2,
       "highlights": [
         {
@@ -28,7 +28,7 @@
           "summary_zh": "A free Mac widget that tells you which app jus",
           "publishedAt": "2026-12-30T08:01:00Z",
           "published_at": "2026-12-30T08:01:00Z",
-          "votes_count": 123,
+          "votes_count": 193,
           "featured": true,
           "topics": [
             {
@@ -66,7 +66,7 @@
           "summary_zh": "Your weather as a small living 3D island Wisle",
           "publishedAt": "2026-12-30T08:01:00Z",
           "published_at": "2026-12-30T08:01:00Z",
-          "votes_count": 120,
+          "votes_count": 159,
           "featured": true,
           "topics": [
             {
@@ -88,25 +88,41 @@
           "score_details": null
         },
         {
-          "id": "e1272795",
-          "title": "大Bench已死，大Index当立！",
-          "title_en": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
-          "url": "https://www.jiqizhixin.com/articles",
-          "source": "机器之心",
+          "id": "24d6c369",
+          "title": "产品更新：Bloodmotion",
+          "title_en": "Bloodmotion",
+          "url": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
           "source_type": null,
-          "sourceName": "机器之心",
-          "sourceUrl": "https://www.jiqizhixin.com/articles",
-          "category": "cn-media",
-          "score": 5,
-          "rank_score": 5,
-          "rankingScore": 5,
-          "summary": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
-          "summary_zh": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
-          "publishedAt": "2026-12-30T16:21:44Z",
-          "published_at": "2026-12-30T16:21:44Z",
-          "votes_count": null,
-          "featured": null,
-          "topics": [],
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open-source software to turn HTML to video wit",
+          "summary_zh": "Open-source software to turn HTML to video wit",
+          "publishedAt": "2026-12-30T08:01:00Z",
+          "published_at": "2026-12-30T08:01:00Z",
+          "votes_count": 138,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "857",
+              "name": "Video",
+              "slug": "video"
+            }
+          ],
           "score_details": null
         }
       ]

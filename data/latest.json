@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T16:22:36Z",
-  "generatedAt": "2026-12-30T16:22:36Z",
+  "generated_at": "2026-12-31T01:10:11Z",
+  "generatedAt": "2026-12-31T01:10:11Z",
   "days": 7,
-  "total": 6,
-  "count": 6,
+  "total": 8,
+  "count": 8,
   "items": [
     {
       "id": "7513085f",
@@ -22,7 +22,7 @@
       "summary_zh": "A free Mac widget that tells you which app jus",
       "publishedAt": "2026-12-30T08:01:00Z",
       "published_at": "2026-12-30T08:01:00Z",
-      "votes_count": 123,
+      "votes_count": 193,
       "featured": true,
       "topics": [
         {
@@ -60,7 +60,7 @@
       "summary_zh": "Your weather as a small living 3D island Wisle",
       "publishedAt": "2026-12-30T08:01:00Z",
       "published_at": "2026-12-30T08:01:00Z",
-      "votes_count": 120,
+      "votes_count": 159,
       "featured": true,
       "topics": [
         {
@@ -82,6 +82,87 @@
       "score_details": null
     },
     {
+      "id": "24d6c369",
+      "title": "产品更新：Bloodmotion",
+      "title_en": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/bloodmotion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Open-source software to turn HTML to video wit",
+      "summary_zh": "Open-source software to turn HTML to video wit",
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "published_at": "2026-12-30T08:01:00Z",
+      "votes_count": 138,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "857",
+          "name": "Video",
+          "slug": "video"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "d515c185",
+      "title": "产品更新：Left on README",
+      "title_en": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/left-on-readme?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "See how you treat your coding agents, and what",
+      "summary_zh": "See how you treat your coding agents, and what",
+      "publishedAt": "2026-12-30T08:01:00Z",
+      "published_at": "2026-12-30T08:01:00Z",
+      "votes_count": 123,
+      "featured": true,
+      "topics": [
+        {
+          "id": "89",
+          "name": "Open Source",
+          "slug": "open-source"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        },
+        {
+          "id": "272",
+          "name": "GitHub",
+          "slug": "github"
+        }
+      ],
+      "score_details": null
+    },
+    {
       "id": "e1272795",
       "title": "大Bench已死，大Index当立！",
       "title_en": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
@@ -96,8 +177,8 @@
       "rankingScore": 5.0,
       "summary": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
       "summary_zh": "大Bench已死，大Index当立！RSI终于有了统一的度量衡",
-      "publishedAt": "2026-12-30T16:21:44Z",
-      "published_at": "2026-12-30T16:21:44Z",
+      "publishedAt": "2026-12-31T01:09:49Z",
+      "published_at": "2026-12-31T01:09:49Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -118,8 +199,8 @@
       "rankingScore": 5.0,
       "summary": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
       "summary_zh": "重构AI原生底座：当智能体成为“原住民”，五位技术专家拆解Agentic OS破局之道",
-      "publishedAt": "2026-12-30T16:21:44Z",
-      "published_at": "2026-12-30T16:21:44Z",
+      "publishedAt": "2026-12-31T01:09:49Z",
+      "published_at": "2026-12-31T01:09:49Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -140,8 +221,8 @@
       "rankingScore": 5.0,
       "summary": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
       "summary_zh": "数学「大统一」重大突破？匿名大神1816万行代码，挑战朗兰兹纲领核心猜想",
-      "publishedAt": "2026-12-30T16:21:44Z",
-      "published_at": "2026-12-30T16:21:44Z",
+      "publishedAt": "2026-12-31T01:09:49Z",
+      "published_at": "2026-12-31T01:09:49Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -162,8 +243,8 @@
       "rankingScore": 5.0,
       "summary": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
       "summary_zh": "DeepSeek网页、API性能下降，最新进展：已定位原因，正在实施修复",
-      "publishedAt": "2026-12-30T16:21:44Z",
-      "published_at": "2026-12-30T16:21:44Z",
+      "publishedAt": "2026-12-31T01:09:49Z",
+      "published_at": "2026-12-31T01:09:49Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
