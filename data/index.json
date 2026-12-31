@@ -1,9 +1,137 @@
 {
-  "generated_at": "2026-12-31T01:10:11Z",
-  "generatedAt": "2026-12-31T01:10:11Z",
-  "count": 233,
-  "total": 233,
+  "generated_at": "2026-12-31T16:37:42Z",
+  "generatedAt": "2026-12-31T16:37:42Z",
+  "count": 234,
+  "total": 234,
   "entries": [
+    {
+      "date": "2027-01-01",
+      "generated_at": "2026-12-31T16:37:42Z",
+      "generatedAt": "2026-12-31T16:37:42Z",
+      "total": 8,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "3b22fa31",
+          "title": "AI资讯更新：Firecrawl Peo",
+          "title_en": "Firecrawl People Search",
+          "url": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/extract-by-firecrawl?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Search 250M+ people directly in ChatGPT and Cl",
+          "summary_zh": "Search 250M+ people directly in ChatGPT and Cl",
+          "publishedAt": "2026-12-31T08:01:00Z",
+          "published_at": "2026-12-31T08:01:00Z",
+          "votes_count": 175,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "71",
+              "name": "Sales",
+              "slug": "sales"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "95698dc7",
+          "title": "AI资讯更新：0security",
+          "title_en": "0security",
+          "url": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/0security?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Open source AI agents that find and fix securi",
+          "summary_zh": "Open source AI agents that find and fix securi",
+          "publishedAt": "2026-12-31T08:01:00Z",
+          "published_at": "2026-12-31T08:01:00Z",
+          "votes_count": 145,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            },
+            {
+              "id": "272",
+              "name": "GitHub",
+              "slug": "github"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "694661b1",
+          "title": "产品更新：blood-dav",
+          "title_en": "blood-dav",
+          "url": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/blood-dav?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "WebDAV in one binary. Written in Blood. blood-",
+          "summary_zh": "WebDAV in one binary. Written in Blood. blood-",
+          "publishedAt": "2026-12-31T08:01:00Z",
+          "published_at": "2026-12-31T08:01:00Z",
+          "votes_count": 133,
+          "featured": true,
+          "topics": [
+            {
+              "id": "89",
+              "name": "Open Source",
+              "slug": "open-source"
+            },
+            {
+              "id": "247",
+              "name": "Software Engineering",
+              "slug": "software-engineering"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "generated_at": "2026-12-31T01:10:11Z",
