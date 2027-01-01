@@ -1,9 +1,116 @@
 {
-  "generated_at": "2027-01-01T01:28:29Z",
-  "generatedAt": "2027-01-01T01:28:29Z",
-  "count": 234,
-  "total": 234,
+  "generated_at": "2027-01-01T16:52:08Z",
+  "generatedAt": "2027-01-01T16:52:08Z",
+  "count": 235,
+  "total": 235,
   "entries": [
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-01T16:52:08Z",
+      "generatedAt": "2027-01-01T16:52:08Z",
+      "total": 6,
+      "sectionCount": 2,
+      "highlights": [
+        {
+          "id": "25a2ac68",
+          "title": "产品更新：Skope",
+          "title_en": "Skope",
+          "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Give your AI agent taste in design Skope is a",
+          "summary_zh": "Give your AI agent taste in design Skope is a",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 162,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Live Tra",
+          "title_en": "Claude Live Translation",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "Turn one phone into a two-way voice translator",
+          "summary_zh": "Turn one phone into a two-way voice translator",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 123,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "209",
+              "name": "Languages",
+              "slug": "languages"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "8f6e22cb",
+          "title": "清华、西湖大学接连采购，合肥这家公司",
+          "title_en": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5,
+          "rankingScore": 5,
+          "summary": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "summary_zh": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "publishedAt": "2027-01-01T16:51:04Z",
+          "published_at": "2027-01-01T16:51:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "generated_at": "2027-01-01T01:28:29Z",

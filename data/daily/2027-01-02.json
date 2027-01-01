@@ -1,0 +1,351 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T16:52:08Z",
+  "generatedAt": "2027-01-01T16:52:08Z",
+  "total": 6,
+  "count": 6,
+  "sections": [
+    {
+      "category": "ai-products",
+      "label": "产品发布/更新",
+      "items": [
+        {
+          "id": "25a2ac68",
+          "title": "产品更新：Skope",
+          "title_en": "Skope",
+          "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Give your AI agent taste in design Skope is a",
+          "summary_zh": "Give your AI agent taste in design Skope is a",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 162,
+          "featured": true,
+          "topics": [
+            {
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "dd71eb86",
+          "title": "产品更新：Claude Live Tra",
+          "title_en": "Claude Live Translation",
+          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Turn one phone into a two-way voice translator",
+          "summary_zh": "Turn one phone into a two-way voice translator",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 123,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "209",
+              "name": "Languages",
+              "slug": "languages"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        }
+      ]
+    },
+    {
+      "category": "cn-media",
+      "label": "中文媒体精选",
+      "items": [
+        {
+          "id": "8f6e22cb",
+          "title": "清华、西湖大学接连采购，合肥这家公司",
+          "title_en": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "summary_zh": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+          "publishedAt": "2027-01-01T16:51:04Z",
+          "published_at": "2027-01-01T16:51:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "456bac15",
+          "title": "多智能体只能拿钱换时间？SMAT让人",
+          "title_en": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+          "summary_zh": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+          "publishedAt": "2027-01-01T16:51:04Z",
+          "published_at": "2027-01-01T16:51:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "8fc34597",
+          "title": "Anthropic管得有多严！Kar",
+          "title_en": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+          "url": "https://www.jiqizhixin.com/articles",
+          "source": "机器之心",
+          "source_type": null,
+          "sourceName": "机器之心",
+          "sourceUrl": "https://www.jiqizhixin.com/articles",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+          "summary_zh": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+          "publishedAt": "2027-01-01T16:51:04Z",
+          "published_at": "2027-01-01T16:51:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        },
+        {
+          "id": "7c882b5b",
+          "title": "腾讯发布全员信：所有核心业务站在AI",
+          "title_en": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641960&idx=1&sn=e3b7412cc8c38e034312920842db4892#rd",
+          "source": "微信10w+热文",
+          "source_type": null,
+          "sourceName": "微信10w+热文",
+          "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641960&idx=1&sn=e3b7412cc8c38e034312920842db4892#rd",
+          "category": "cn-media",
+          "score": 5,
+          "rank_score": 5.0,
+          "rankingScore": 5.0,
+          "summary": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+          "summary_zh": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+          "publishedAt": "2027-01-01T16:51:04Z",
+          "published_at": "2027-01-01T16:51:04Z",
+          "votes_count": null,
+          "featured": null,
+          "topics": [],
+          "score_details": null
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "25a2ac68",
+      "title": "产品更新：Skope",
+      "title_en": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Give your AI agent taste in design Skope is a",
+      "summary_zh": "Give your AI agent taste in design Skope is a",
+      "publishedAt": "2027-01-01T08:01:00Z",
+      "published_at": "2027-01-01T08:01:00Z",
+      "votes_count": 162,
+      "featured": true,
+      "topics": [
+        {
+          "id": "44",
+          "name": "Design Tools",
+          "slug": "design-tools"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "dd71eb86",
+      "title": "产品更新：Claude Live Tra",
+      "title_en": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Turn one phone into a two-way voice translator",
+      "summary_zh": "Turn one phone into a two-way voice translator",
+      "publishedAt": "2027-01-01T08:01:00Z",
+      "published_at": "2027-01-01T08:01:00Z",
+      "votes_count": 123,
+      "featured": true,
+      "topics": [
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "209",
+          "name": "Languages",
+          "slug": "languages"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "8f6e22cb",
+      "title": "清华、西湖大学接连采购，合肥这家公司",
+      "title_en": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+      "summary_zh": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
+      "publishedAt": "2027-01-01T16:51:04Z",
+      "published_at": "2027-01-01T16:51:04Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "456bac15",
+      "title": "多智能体只能拿钱换时间？SMAT让人",
+      "title_en": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+      "summary_zh": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
+      "publishedAt": "2027-01-01T16:51:04Z",
+      "published_at": "2027-01-01T16:51:04Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "8fc34597",
+      "title": "Anthropic管得有多严！Kar",
+      "title_en": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+      "url": "https://www.jiqizhixin.com/articles",
+      "source": "机器之心",
+      "source_type": null,
+      "sourceName": "机器之心",
+      "sourceUrl": "https://www.jiqizhixin.com/articles",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+      "summary_zh": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
+      "publishedAt": "2027-01-01T16:51:04Z",
+      "published_at": "2027-01-01T16:51:04Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    },
+    {
+      "id": "7c882b5b",
+      "title": "腾讯发布全员信：所有核心业务站在AI",
+      "title_en": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641960&idx=1&sn=e3b7412cc8c38e034312920842db4892#rd",
+      "source": "微信10w+热文",
+      "source_type": null,
+      "sourceName": "微信10w+热文",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzI0NDU5OTAzMA==&mid=2247641960&idx=1&sn=e3b7412cc8c38e034312920842db4892#rd",
+      "category": "cn-media",
+      "score": 5,
+      "rank_score": 5.0,
+      "rankingScore": 5.0,
+      "summary": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+      "summary_zh": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
+      "publishedAt": "2027-01-01T16:51:04Z",
+      "published_at": "2027-01-01T16:51:04Z",
+      "votes_count": null,
+      "featured": null,
+      "topics": [],
+      "score_details": null
+    }
+  ]
+}
