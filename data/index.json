@@ -1,110 +1,34 @@
 {
-  "generated_at": "2027-01-02T01:21:57Z",
-  "generatedAt": "2027-01-02T01:21:57Z",
+  "generated_at": "2027-01-02T15:37:43Z",
+  "generatedAt": "2027-01-02T15:37:43Z",
   "count": 235,
   "total": 235,
   "entries": [
     {
       "date": "2027-01-02",
-      "generated_at": "2027-01-02T01:21:57Z",
-      "generatedAt": "2027-01-02T01:21:57Z",
-      "total": 8,
-      "sectionCount": 2,
+      "generated_at": "2027-01-02T15:37:43Z",
+      "generatedAt": "2027-01-02T15:37:43Z",
+      "total": 2,
+      "sectionCount": 1,
       "highlights": [
         {
-          "id": "25a2ac68",
-          "title": "产品更新：Skope",
-          "title_en": "Skope",
-          "url": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "id": "5b826320",
+          "title": "产品更新：Pastry",
+          "title_en": "Pastry",
+          "url": "https://www.producthunt.com/products/pastry-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "source": "Product Hunt AI",
           "source_type": null,
           "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/skope-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "sourceUrl": "https://www.producthunt.com/products/pastry-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
           "category": "ai-products",
           "score": 7,
           "rank_score": 8,
           "rankingScore": 8,
-          "summary": "Give your AI agent taste in design Skope is a",
-          "summary_zh": "Give your AI agent taste in design Skope is a",
-          "publishedAt": "2027-01-01T08:01:00Z",
-          "published_at": "2027-01-01T08:01:00Z",
-          "votes_count": 226,
-          "featured": true,
-          "topics": [
-            {
-              "id": "44",
-              "name": "Design Tools",
-              "slug": "design-tools"
-            },
-            {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "dd71eb86",
-          "title": "产品更新：Claude Live Tra",
-          "title_en": "Claude Live Translation",
-          "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Turn one phone into a two-way voice translator",
-          "summary_zh": "Turn one phone into a two-way voice translator",
-          "publishedAt": "2027-01-01T08:01:00Z",
-          "published_at": "2027-01-01T08:01:00Z",
-          "votes_count": 176,
-          "featured": true,
-          "topics": [
-            {
-              "id": "46",
-              "name": "Productivity",
-              "slug": "productivity"
-            },
-            {
-              "id": "209",
-              "name": "Languages",
-              "slug": "languages"
-            },
-            {
-              "id": "268",
-              "name": "Artificial Intelligence",
-              "slug": "artificial-intelligence"
-            }
-          ],
-          "score_details": null
-        },
-        {
-          "id": "ec14a9fb",
-          "title": "产品更新：Metal",
-          "title_en": "Metal",
-          "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "source": "Product Hunt AI",
-          "source_type": null,
-          "sourceName": "Product Hunt AI",
-          "sourceUrl": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
-          "category": "ai-products",
-          "score": 7,
-          "rank_score": 8,
-          "rankingScore": 8,
-          "summary": "Run coding agents in parallel on your Mac Meta",
-          "summary_zh": "Run coding agents in parallel on your Mac Meta",
-          "publishedAt": "2027-01-01T08:01:00Z",
-          "published_at": "2027-01-01T08:01:00Z",
-          "votes_count": 142,
+          "summary": "A Mac design app you share with Claude, Codex",
+          "summary_zh": "A Mac design app you share with Claude, Codex",
+          "publishedAt": "2027-01-02T08:01:00Z",
+          "published_at": "2027-01-02T08:01:00Z",
+          "votes_count": 153,
           "featured": true,
           "topics": [
             {
@@ -113,9 +37,47 @@
               "slug": "mac"
             },
             {
-              "id": "267",
-              "name": "Developer Tools",
-              "slug": "developer-tools"
+              "id": "44",
+              "name": "Design Tools",
+              "slug": "design-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "b6ae87e5",
+          "title": "产品更新：TypeKite",
+          "title_en": "TypeKite",
+          "url": "https://www.producthunt.com/products/typekite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/typekite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8,
+          "rankingScore": 8,
+          "summary": "The AI keyboard that asks before it changes yo",
+          "summary_zh": "The AI keyboard that asks before it changes yo",
+          "publishedAt": "2027-01-02T08:01:00Z",
+          "published_at": "2027-01-02T08:01:00Z",
+          "votes_count": 122,
+          "featured": true,
+          "topics": [
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "90",
+              "name": "Writing",
+              "slug": "writing"
             },
             {
               "id": "268",
