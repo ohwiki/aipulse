@@ -1,9 +1,9 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-01T16:52:08Z",
-  "generatedAt": "2027-01-01T16:52:08Z",
-  "total": 6,
-  "count": 6,
+  "generated_at": "2027-01-02T01:21:57Z",
+  "generatedAt": "2027-01-02T01:21:57Z",
+  "total": 8,
+  "count": 8,
   "sections": [
     {
       "category": "ai-products",
@@ -26,7 +26,7 @@
           "summary_zh": "Give your AI agent taste in design Skope is a",
           "publishedAt": "2027-01-01T08:01:00Z",
           "published_at": "2027-01-01T08:01:00Z",
-          "votes_count": 162,
+          "votes_count": 226,
           "featured": true,
           "topics": [
             {
@@ -64,7 +64,7 @@
           "summary_zh": "Turn one phone into a two-way voice translator",
           "publishedAt": "2027-01-01T08:01:00Z",
           "published_at": "2027-01-01T08:01:00Z",
-          "votes_count": 123,
+          "votes_count": 176,
           "featured": true,
           "topics": [
             {
@@ -81,6 +81,82 @@
               "id": "268",
               "name": "Artificial Intelligence",
               "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ec14a9fb",
+          "title": "产品更新：Metal",
+          "title_en": "Metal",
+          "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "Run coding agents in parallel on your Mac Meta",
+          "summary_zh": "Run coding agents in parallel on your Mac Meta",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 142,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
+            },
+            {
+              "id": "268",
+              "name": "Artificial Intelligence",
+              "slug": "artificial-intelligence"
+            }
+          ],
+          "score_details": null
+        },
+        {
+          "id": "ec4123f8",
+          "title": "产品更新：Grumbo",
+          "title_en": "Grumbo",
+          "url": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "source": "Product Hunt AI",
+          "source_type": null,
+          "sourceName": "Product Hunt AI",
+          "sourceUrl": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+          "category": "ai-products",
+          "score": 7,
+          "rank_score": 8.0,
+          "rankingScore": 8.0,
+          "summary": "A goblin that forces you back to work when you",
+          "summary_zh": "A goblin that forces you back to work when you",
+          "publishedAt": "2027-01-01T08:01:00Z",
+          "published_at": "2027-01-01T08:01:00Z",
+          "votes_count": 121,
+          "featured": true,
+          "topics": [
+            {
+              "id": "19",
+              "name": "Mac",
+              "slug": "mac"
+            },
+            {
+              "id": "46",
+              "name": "Productivity",
+              "slug": "productivity"
+            },
+            {
+              "id": "267",
+              "name": "Developer Tools",
+              "slug": "developer-tools"
             }
           ],
           "score_details": null
@@ -106,8 +182,8 @@
           "rankingScore": 5.0,
           "summary": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
           "summary_zh": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
-          "publishedAt": "2027-01-01T16:51:04Z",
-          "published_at": "2027-01-01T16:51:04Z",
+          "publishedAt": "2027-01-02T01:21:33Z",
+          "published_at": "2027-01-02T01:21:33Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -128,8 +204,8 @@
           "rankingScore": 5.0,
           "summary": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
           "summary_zh": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
-          "publishedAt": "2027-01-01T16:51:04Z",
-          "published_at": "2027-01-01T16:51:04Z",
+          "publishedAt": "2027-01-02T01:21:33Z",
+          "published_at": "2027-01-02T01:21:33Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -150,8 +226,8 @@
           "rankingScore": 5.0,
           "summary": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
           "summary_zh": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
-          "publishedAt": "2027-01-01T16:51:04Z",
-          "published_at": "2027-01-01T16:51:04Z",
+          "publishedAt": "2027-01-02T01:21:33Z",
+          "published_at": "2027-01-02T01:21:33Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -172,8 +248,8 @@
           "rankingScore": 5.0,
           "summary": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
           "summary_zh": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
-          "publishedAt": "2027-01-01T16:51:04Z",
-          "published_at": "2027-01-01T16:51:04Z",
+          "publishedAt": "2027-01-02T01:21:33Z",
+          "published_at": "2027-01-02T01:21:33Z",
           "votes_count": null,
           "featured": null,
           "topics": [],
@@ -200,7 +276,7 @@
       "summary_zh": "Give your AI agent taste in design Skope is a",
       "publishedAt": "2027-01-01T08:01:00Z",
       "published_at": "2027-01-01T08:01:00Z",
-      "votes_count": 162,
+      "votes_count": 226,
       "featured": true,
       "topics": [
         {
@@ -238,7 +314,7 @@
       "summary_zh": "Turn one phone into a two-way voice translator",
       "publishedAt": "2027-01-01T08:01:00Z",
       "published_at": "2027-01-01T08:01:00Z",
-      "votes_count": 123,
+      "votes_count": 176,
       "featured": true,
       "topics": [
         {
@@ -260,6 +336,82 @@
       "score_details": null
     },
     {
+      "id": "ec14a9fb",
+      "title": "产品更新：Metal",
+      "title_en": "Metal",
+      "url": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/metal-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "Run coding agents in parallel on your Mac Meta",
+      "summary_zh": "Run coding agents in parallel on your Mac Meta",
+      "publishedAt": "2027-01-01T08:01:00Z",
+      "published_at": "2027-01-01T08:01:00Z",
+      "votes_count": 142,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        },
+        {
+          "id": "268",
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence"
+        }
+      ],
+      "score_details": null
+    },
+    {
+      "id": "ec4123f8",
+      "title": "产品更新：Grumbo",
+      "title_en": "Grumbo",
+      "url": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "source": "Product Hunt AI",
+      "source_type": null,
+      "sourceName": "Product Hunt AI",
+      "sourceUrl": "https://www.producthunt.com/products/grumbo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+prohunt+%28ID%3A+197029%29",
+      "category": "ai-products",
+      "score": 7,
+      "rank_score": 8.0,
+      "rankingScore": 8.0,
+      "summary": "A goblin that forces you back to work when you",
+      "summary_zh": "A goblin that forces you back to work when you",
+      "publishedAt": "2027-01-01T08:01:00Z",
+      "published_at": "2027-01-01T08:01:00Z",
+      "votes_count": 121,
+      "featured": true,
+      "topics": [
+        {
+          "id": "19",
+          "name": "Mac",
+          "slug": "mac"
+        },
+        {
+          "id": "46",
+          "name": "Productivity",
+          "slug": "productivity"
+        },
+        {
+          "id": "267",
+          "name": "Developer Tools",
+          "slug": "developer-tools"
+        }
+      ],
+      "score_details": null
+    },
+    {
       "id": "8f6e22cb",
       "title": "清华、西湖大学接连采购，合肥这家公司",
       "title_en": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
@@ -274,8 +426,8 @@
       "rankingScore": 5.0,
       "summary": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
       "summary_zh": "清华、西湖大学接连采购，合肥这家公司卖的是什么「关键部件」？",
-      "publishedAt": "2027-01-01T16:51:04Z",
-      "published_at": "2027-01-01T16:51:04Z",
+      "publishedAt": "2027-01-02T01:21:33Z",
+      "published_at": "2027-01-02T01:21:33Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -296,8 +448,8 @@
       "rankingScore": 5.0,
       "summary": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
       "summary_zh": "多智能体只能拿钱换时间？SMAT让人人当组织者，更强更省",
-      "publishedAt": "2027-01-01T16:51:04Z",
-      "published_at": "2027-01-01T16:51:04Z",
+      "publishedAt": "2027-01-02T01:21:33Z",
+      "published_at": "2027-01-02T01:21:33Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -318,8 +470,8 @@
       "rankingScore": 5.0,
       "summary": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
       "summary_zh": "Anthropic管得有多严！Karpathy被曝不敢聊开源，Adam发明者险遭解雇",
-      "publishedAt": "2027-01-01T16:51:04Z",
-      "published_at": "2027-01-01T16:51:04Z",
+      "publishedAt": "2027-01-02T01:21:33Z",
+      "published_at": "2027-01-02T01:21:33Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
@@ -340,8 +492,8 @@
       "rankingScore": 5.0,
       "summary": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
       "summary_zh": "腾讯发布全员信：所有核心业务站在AI革命最前线，开启新一轮创业；减少不必要的层级和流程",
-      "publishedAt": "2027-01-01T16:51:04Z",
-      "published_at": "2027-01-01T16:51:04Z",
+      "publishedAt": "2027-01-02T01:21:33Z",
+      "published_at": "2027-01-02T01:21:33Z",
       "votes_count": null,
       "featured": null,
       "topics": [],
